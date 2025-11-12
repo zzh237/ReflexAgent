@@ -1,7 +1,0 @@
-INFO 07-25 05:55:29 [__init__.py:244] Automatically detected platform cuda.
-Traceback (most recent call last):
-  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 9, in <module>
-    from llm import generate_llm_output, get_llm
-  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/llm.py", line 4, in <module>
-    from vllm.multimodal import MultiModalData
-ImportError: cannot import name 'MultiModalData' from 'vllm.multimodal' (/home/zzhang12/.local/lib/python3.9/site-packages/vllm/multimodal/__init__.py)

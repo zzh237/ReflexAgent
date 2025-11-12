@@ -1,7 +1,0 @@
-Traceback (most recent call last):
-  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 11, in <module>
-    from data import get_data_fashion, create_temp_csv_for_eva, create_temp_dir_for_eva, create_self_refine_temp_dir # From your existing data.py
-  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/data.py", line 6
-    from description_cleaning import 
-                                     ^
-SyntaxError: invalid syntax

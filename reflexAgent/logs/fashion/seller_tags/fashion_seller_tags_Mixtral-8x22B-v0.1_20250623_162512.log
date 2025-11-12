@@ -1,243 +1,0 @@
-INFO 06-23 16:25:27 [__init__.py:244] Automatically detected platform cuda.
-[GPU 0] Available memory: 139.55 GiB / 140.06 GiB
-[GPU 1] Available memory: 139.55 GiB / 140.06 GiB
-[GPU 0] Available memory: 139.55 GiB / 140.06 GiB
-[GPU 1] Available memory: 139.55 GiB / 140.06 GiB
-Loading data and aspects...
-Raw data file path: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/data/SAMP_ITEM_FASHION_CATG_TAG_DESC_SPEC_1_decoded.csv
-Aspects file path: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/data/FASHION_CATG_FINAL.csv
-check seller aspects         ITEM_ID  ...                                     seller_aspects
-0  316742313271  ...  {'Brand': 'Does Not Apply', 'EAN': 'Does Not A...
-
-[1 rows x 16 columns]
-<class 'pandas.core.frame.DataFrame'>
-RangeIndex: 49323 entries, 0 to 49322
-Data columns (total 6 columns):
- #   Column          Non-Null Count  Dtype 
----  ------          --------------  ----- 
- 0   ITEM_ID         49323 non-null  int64 
- 1   title           49323 non-null  object
- 2   description     49323 non-null  object
- 3   seller_aspects  49323 non-null  object
- 4   category_name   49323 non-null  object
- 5   CATEG_ID        49323 non-null  int64 
-dtypes: int64(2), object(4)
-memory usage: 2.3+ MB
-<class 'pandas.core.frame.DataFrame'>
-RangeIndex: 944 entries, 0 to 943
-Data columns (total 4 columns):
- #   Column            Non-Null Count  Dtype 
----  ------            --------------  ----- 
- 0   CATEG_ID          944 non-null    int64 
- 1   LEAF_CATEG_NAME   944 non-null    object
- 2   TAG_MLT_VAL_YN    944 non-null    object
- 3   TAG_DEF_EXAMPLES  944 non-null    object
-dtypes: int64(1), object(3)
-memory usage: 29.6+ KB
-None None
-DEBUG MODE False
-INFO 06-23 16:25:55 [config.py:823] This model supports multiple tasks: {'score', 'reward', 'generate', 'embed', 'classify'}. Defaulting to 'generate'.
-INFO 06-23 16:25:55 [config.py:3268] Downcasting torch.float32 to torch.bfloat16.
-WARNING 06-23 16:25:55 [arg_utils.py:1642] --guided-decoding-backend=outlines is not supported by the V1 Engine. Falling back to V0. 
-INFO 06-23 16:25:55 [config.py:1946] Defaulting to use mp for distributed inference
-INFO 06-23 16:25:55 [llm_engine.py:230] Initializing a V0 LLM engine (v0.9.1) with config: model='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/mistralai--Mixtral-8x22B-v0.1', speculative_config=None, tokenizer='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/mistralai--Mixtral-8x22B-v0.1', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config={}, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=7168, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(backend='outlines', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/data/ebay-slc-h200/notebooks/zzhang12/model_cache/mistralai--Mixtral-8x22B-v0.1, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=False, use_async_output_proc=True, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":[],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"use_cudagraph":true,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"max_capture_size":256,"local_cache_dir":null}, use_cached_outputs=False, 
-WARNING 06-23 16:25:55 [utils.py:2597] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
-WARNING 06-23 16:25:55 [multiproc_worker_utils.py:307] Reducing Torch parallelism from 112 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
-INFO 06-23 16:25:57 [cuda.py:327] Using Flash Attention backend.
-WARNING 06-23 16:25:57 [env_override.py:17] NCCL_CUMEM_ENABLE is set to 0, skipping override. This may increase memory overhead with cudagraph+allreduce: https://github.com/NVIDIA/nccl/issues/1234
-/opt/conda/lib/python3.9/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
-  warnings.warn(
-INFO 06-23 16:26:09 [__init__.py:244] Automatically detected platform cuda.
-[1;36m(VllmWorkerProcess pid=9190)[0;0m INFO 06-23 16:26:13 [multiproc_worker_utils.py:226] Worker ready; awaiting tasks
-[1;36m(VllmWorkerProcess pid=9190)[0;0m INFO 06-23 16:26:14 [cuda.py:327] Using Flash Attention backend.
-INFO 06-23 16:26:15 [utils.py:1126] Found nccl from library libnccl.so.2
-[1;36m(VllmWorkerProcess pid=9190)[0;0m INFO 06-23 16:26:15 [utils.py:1126] Found nccl from library libnccl.so.2
-INFO 06-23 16:26:15 [pynccl.py:70] vLLM is using nccl==2.26.2
-[1;36m(VllmWorkerProcess pid=9190)[0;0m INFO 06-23 16:26:15 [pynccl.py:70] vLLM is using nccl==2.26.2
-[1;36m(VllmWorkerProcess pid=9190)[0;0m INFO 06-23 16:26:15 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
-INFO 06-23 16:26:15 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
-INFO 06-23 16:26:15 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[1], buffer_handle=(1, 4194304, 6, 'psm_55ae2c64'), local_subscribe_addr='ipc:///tmp/8842c69a-9f48-4501-a0a2-459a903bad9d', remote_subscribe_addr=None, remote_addr_ipv6=False)
-INFO 06-23 16:26:15 [parallel_state.py:1065] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
-[1;36m(VllmWorkerProcess pid=9190)[0;0m INFO 06-23 16:26:15 [parallel_state.py:1065] rank 1 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 1, EP rank 1
-INFO 06-23 16:26:15 [model_runner.py:1171] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/mistralai--Mixtral-8x22B-v0.1...
-[1;36m(VllmWorkerProcess pid=9190)[0;0m INFO 06-23 16:26:15 [model_runner.py:1171] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/mistralai--Mixtral-8x22B-v0.1...
-Loading safetensors checkpoint shards:   0% Completed | 0/117 [00:00<?, ?it/s]
-Loading safetensors checkpoint shards:   1% Completed | 1/117 [00:05<10:13,  5.29s/it]
-Loading safetensors checkpoint shards:   2% Completed | 2/117 [00:10<09:53,  5.16s/it]
-Loading safetensors checkpoint shards:   3% Completed | 3/117 [00:17<11:26,  6.03s/it]
-Loading safetensors checkpoint shards:   3% Completed | 4/117 [00:23<11:37,  6.17s/it]
-Loading safetensors checkpoint shards:   4% Completed | 5/117 [00:30<11:34,  6.20s/it]
-Loading safetensors checkpoint shards:   5% Completed | 6/117 [00:36<11:39,  6.30s/it]
-Loading safetensors checkpoint shards:   6% Completed | 7/117 [00:42<11:37,  6.34s/it]
-Loading safetensors checkpoint shards:   7% Completed | 8/117 [00:49<11:25,  6.29s/it]
-Loading safetensors checkpoint shards:   8% Completed | 9/117 [00:57<12:43,  7.07s/it]
-Loading safetensors checkpoint shards:   9% Completed | 10/117 [01:04<12:18,  6.90s/it]
-Loading safetensors checkpoint shards:   9% Completed | 11/117 [01:11<12:02,  6.81s/it]
-Loading safetensors checkpoint shards:  10% Completed | 12/117 [01:17<11:52,  6.79s/it]
-Loading safetensors checkpoint shards:  11% Completed | 13/117 [01:24<11:28,  6.62s/it]
-Loading safetensors checkpoint shards:  12% Completed | 14/117 [01:31<11:46,  6.86s/it]
-Loading safetensors checkpoint shards:  13% Completed | 15/117 [01:37<11:14,  6.62s/it]
-Loading safetensors checkpoint shards:  14% Completed | 16/117 [01:43<10:49,  6.43s/it]
-Loading safetensors checkpoint shards:  15% Completed | 17/117 [01:54<13:13,  7.93s/it]
-Loading safetensors checkpoint shards:  15% Completed | 18/117 [02:00<11:56,  7.23s/it]
-Loading safetensors checkpoint shards:  16% Completed | 19/117 [02:06<11:05,  6.79s/it]
-Loading safetensors checkpoint shards:  17% Completed | 20/117 [02:12<10:54,  6.75s/it]
-Loading safetensors checkpoint shards:  18% Completed | 21/117 [02:18<10:24,  6.51s/it]
-Loading safetensors checkpoint shards:  19% Completed | 22/117 [02:25<10:17,  6.50s/it]
-Loading safetensors checkpoint shards:  20% Completed | 23/117 [02:31<10:06,  6.45s/it]
-Loading safetensors checkpoint shards:  21% Completed | 24/117 [02:37<09:47,  6.31s/it]
-Loading safetensors checkpoint shards:  21% Completed | 25/117 [02:43<09:30,  6.20s/it]
-Loading safetensors checkpoint shards:  22% Completed | 26/117 [02:49<09:19,  6.15s/it]
-Loading safetensors checkpoint shards:  23% Completed | 27/117 [02:56<09:44,  6.49s/it]
-Loading safetensors checkpoint shards:  24% Completed | 28/117 [03:02<09:23,  6.33s/it]
-Loading safetensors checkpoint shards:  25% Completed | 29/117 [03:09<09:15,  6.31s/it]
-Loading safetensors checkpoint shards:  26% Completed | 30/117 [03:14<08:55,  6.16s/it]
-Loading safetensors checkpoint shards:  26% Completed | 31/117 [03:21<09:03,  6.32s/it]
-Loading safetensors checkpoint shards:  27% Completed | 32/117 [03:27<08:51,  6.26s/it]
-Loading safetensors checkpoint shards:  28% Completed | 33/117 [03:34<08:52,  6.33s/it]
-Loading safetensors checkpoint shards:  29% Completed | 34/117 [03:40<08:38,  6.25s/it]
-Loading safetensors checkpoint shards:  30% Completed | 35/117 [03:46<08:19,  6.09s/it]
-Loading safetensors checkpoint shards:  31% Completed | 36/117 [03:54<09:13,  6.83s/it]
-Loading safetensors checkpoint shards:  32% Completed | 37/117 [04:00<08:49,  6.62s/it]
-Loading safetensors checkpoint shards:  32% Completed | 38/117 [04:06<08:26,  6.41s/it]
-Loading safetensors checkpoint shards:  33% Completed | 39/117 [04:12<07:59,  6.15s/it]
-Loading safetensors checkpoint shards:  34% Completed | 40/117 [04:19<08:08,  6.35s/it]
-Loading safetensors checkpoint shards:  35% Completed | 41/117 [04:25<08:08,  6.43s/it]
-Loading safetensors checkpoint shards:  36% Completed | 42/117 [04:31<07:52,  6.30s/it]
-Loading safetensors checkpoint shards:  37% Completed | 43/117 [04:37<07:45,  6.29s/it]
-Loading safetensors checkpoint shards:  38% Completed | 44/117 [04:43<07:30,  6.18s/it]
-Loading safetensors checkpoint shards:  38% Completed | 45/117 [04:51<07:47,  6.49s/it]
-Loading safetensors checkpoint shards:  39% Completed | 46/117 [04:57<07:34,  6.40s/it]
-Loading safetensors checkpoint shards:  40% Completed | 47/117 [05:03<07:27,  6.39s/it]
-Loading safetensors checkpoint shards:  41% Completed | 48/117 [05:09<07:15,  6.31s/it]
-Loading safetensors checkpoint shards:  42% Completed | 49/117 [05:15<07:06,  6.27s/it]
-Loading safetensors checkpoint shards:  43% Completed | 50/117 [05:22<06:59,  6.27s/it]
-Loading safetensors checkpoint shards:  44% Completed | 51/117 [05:28<06:51,  6.23s/it]
-Loading safetensors checkpoint shards:  44% Completed | 52/117 [05:34<06:37,  6.11s/it]
-Loading safetensors checkpoint shards:  45% Completed | 53/117 [05:39<06:24,  6.01s/it]
-Loading safetensors checkpoint shards:  46% Completed | 54/117 [05:45<06:18,  6.01s/it]
-Loading safetensors checkpoint shards:  47% Completed | 55/117 [05:56<07:31,  7.29s/it]
-Loading safetensors checkpoint shards:  48% Completed | 56/117 [06:02<06:58,  6.86s/it]
-Loading safetensors checkpoint shards:  49% Completed | 57/117 [06:08<06:38,  6.64s/it]
-Loading safetensors checkpoint shards:  50% Completed | 58/117 [06:14<06:20,  6.46s/it]
-Loading safetensors checkpoint shards:  50% Completed | 59/117 [06:20<06:14,  6.46s/it]
-Loading safetensors checkpoint shards:  51% Completed | 60/117 [06:26<05:57,  6.27s/it]
-Loading safetensors checkpoint shards:  52% Completed | 61/117 [06:33<05:55,  6.35s/it]
-Loading safetensors checkpoint shards:  53% Completed | 62/117 [06:39<05:48,  6.34s/it]
-Loading safetensors checkpoint shards:  54% Completed | 63/117 [06:45<05:39,  6.29s/it]
-Loading safetensors checkpoint shards:  55% Completed | 64/117 [06:54<06:08,  6.95s/it]
-Loading safetensors checkpoint shards:  56% Completed | 65/117 [07:00<05:58,  6.89s/it]
-Loading safetensors checkpoint shards:  56% Completed | 66/117 [07:07<05:49,  6.85s/it]
-Loading safetensors checkpoint shards:  57% Completed | 67/117 [07:12<05:19,  6.40s/it]
-Loading safetensors checkpoint shards:  58% Completed | 68/117 [07:19<05:15,  6.44s/it]
-Loading safetensors checkpoint shards:  59% Completed | 69/117 [07:25<04:57,  6.19s/it]
-Loading safetensors checkpoint shards:  60% Completed | 70/117 [07:31<04:50,  6.18s/it]
-Loading safetensors checkpoint shards:  61% Completed | 71/117 [07:36<04:37,  6.04s/it]
-Loading safetensors checkpoint shards:  62% Completed | 72/117 [07:43<04:37,  6.16s/it]
-Loading safetensors checkpoint shards:  62% Completed | 73/117 [07:51<05:02,  6.87s/it]
-Loading safetensors checkpoint shards:  63% Completed | 74/117 [07:58<04:54,  6.84s/it]
-Loading safetensors checkpoint shards:  64% Completed | 75/117 [08:05<04:41,  6.70s/it]
-Loading safetensors checkpoint shards:  65% Completed | 76/117 [08:11<04:31,  6.63s/it]
-Loading safetensors checkpoint shards:  66% Completed | 77/117 [08:17<04:19,  6.48s/it]
-Loading safetensors checkpoint shards:  67% Completed | 78/117 [08:23<04:10,  6.41s/it]
-Loading safetensors checkpoint shards:  68% Completed | 79/117 [08:29<03:56,  6.23s/it]
-Loading safetensors checkpoint shards:  68% Completed | 80/117 [08:35<03:48,  6.16s/it]
-Loading safetensors checkpoint shards:  69% Completed | 81/117 [08:42<03:43,  6.22s/it]
-Loading safetensors checkpoint shards:  70% Completed | 82/117 [08:48<03:37,  6.21s/it]
-Loading safetensors checkpoint shards:  71% Completed | 83/117 [08:56<03:51,  6.81s/it]
-Loading safetensors checkpoint shards:  72% Completed | 84/117 [09:02<03:35,  6.53s/it]
-Loading safetensors checkpoint shards:  73% Completed | 85/117 [09:08<03:21,  6.31s/it]
-Loading safetensors checkpoint shards:  74% Completed | 86/117 [09:14<03:12,  6.21s/it]
-Loading safetensors checkpoint shards:  74% Completed | 87/117 [09:20<03:04,  6.16s/it]
-Loading safetensors checkpoint shards:  75% Completed | 88/117 [09:26<03:01,  6.27s/it]
-Loading safetensors checkpoint shards:  76% Completed | 89/117 [09:32<02:54,  6.23s/it]
-Loading safetensors checkpoint shards:  77% Completed | 90/117 [09:38<02:47,  6.20s/it]
-Loading safetensors checkpoint shards:  78% Completed | 91/117 [09:44<02:39,  6.15s/it]
-Loading safetensors checkpoint shards:  79% Completed | 92/117 [09:52<02:46,  6.64s/it]
-Loading safetensors checkpoint shards:  79% Completed | 93/117 [09:59<02:40,  6.68s/it]
-Loading safetensors checkpoint shards:  80% Completed | 94/117 [10:05<02:31,  6.57s/it]
-Loading safetensors checkpoint shards:  81% Completed | 95/117 [10:12<02:23,  6.51s/it]
-Loading safetensors checkpoint shards:  82% Completed | 96/117 [10:18<02:15,  6.46s/it]
-Loading safetensors checkpoint shards:  83% Completed | 97/117 [10:25<02:09,  6.47s/it]
-Loading safetensors checkpoint shards:  84% Completed | 98/117 [10:31<02:02,  6.44s/it]
-Loading safetensors checkpoint shards:  85% Completed | 99/117 [10:38<01:58,  6.61s/it]
-Loading safetensors checkpoint shards:  85% Completed | 100/117 [10:44<01:47,  6.32s/it]
-Loading safetensors checkpoint shards:  86% Completed | 101/117 [10:54<02:00,  7.51s/it]
-Loading safetensors checkpoint shards:  87% Completed | 102/117 [11:01<01:49,  7.33s/it]
-Loading safetensors checkpoint shards:  88% Completed | 103/117 [11:07<01:36,  6.89s/it]
-Loading safetensors checkpoint shards:  89% Completed | 104/117 [11:13<01:28,  6.79s/it]
-Loading safetensors checkpoint shards:  90% Completed | 105/117 [11:19<01:17,  6.46s/it]
-Loading safetensors checkpoint shards:  91% Completed | 106/117 [11:25<01:08,  6.24s/it]
-Loading safetensors checkpoint shards:  91% Completed | 107/117 [11:30<01:00,  6.09s/it]
-Loading safetensors checkpoint shards:  92% Completed | 108/117 [11:37<00:55,  6.13s/it]
-Loading safetensors checkpoint shards:  93% Completed | 109/117 [11:42<00:48,  6.03s/it]
-Loading safetensors checkpoint shards:  94% Completed | 110/117 [11:48<00:41,  5.98s/it]
-Loading safetensors checkpoint shards:  95% Completed | 111/117 [11:55<00:37,  6.26s/it]
-Loading safetensors checkpoint shards:  96% Completed | 112/117 [12:01<00:30,  6.13s/it]
-Loading safetensors checkpoint shards:  97% Completed | 113/117 [12:07<00:24,  6.04s/it]
-Loading safetensors checkpoint shards:  97% Completed | 114/117 [12:13<00:18,  6.05s/it]
-Loading safetensors checkpoint shards:  98% Completed | 115/117 [12:19<00:12,  6.21s/it]
-Loading safetensors checkpoint shards:  99% Completed | 116/117 [12:25<00:06,  6.09s/it]
-Loading safetensors checkpoint shards: 100% Completed | 117/117 [12:31<00:00,  6.09s/it]
-Loading safetensors checkpoint shards: 100% Completed | 117/117 [12:31<00:00,  6.43s/it]
-
-[1;36m(VllmWorkerProcess pid=9190)[0;0m INFO 06-23 16:38:48 [default_loader.py:272] Loading weights took 751.85 seconds
-INFO 06-23 16:38:48 [default_loader.py:272] Loading weights took 751.87 seconds
-INFO 06-23 16:38:48 [model_runner.py:1203] Model loading took 130.9832 GiB and 752.493883 seconds
-[1;36m(VllmWorkerProcess pid=9190)[0;0m INFO 06-23 16:38:48 [model_runner.py:1203] Model loading took 130.9832 GiB and 752.518819 seconds
-WARNING 06-23 16:38:50 [fused_moe.py:683] Using default MoE config. Performance might be sub-optimal! Config file not found at /home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/layers/fused_moe/configs/E=8,N=8192,device_name=NVIDIA_H200.json
-[1;36m(VllmWorkerProcess pid=9190)[0;0m WARNING 06-23 16:38:50 [fused_moe.py:683] Using default MoE config. Performance might be sub-optimal! Config file not found at /home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/layers/fused_moe/configs/E=8,N=8192,device_name=NVIDIA_H200.json
-INFO 06-23 16:38:53 [worker.py:294] Memory profiling takes 4.03 seconds
-INFO 06-23 16:38:53 [worker.py:294] the current vLLM instance can use total_gpu_memory (140.06GiB) x gpu_memory_utilization (0.90) = 126.06GiB
-INFO 06-23 16:38:53 [worker.py:294] model weights take 130.98GiB; non_torch_memory takes 1.94GiB; PyTorch activation peak memory takes 0.93GiB; the rest of the memory reserved for KV Cache is -7.80GiB.
-[1;36m(VllmWorkerProcess pid=9190)[0;0m INFO 06-23 16:38:53 [worker.py:294] Memory profiling takes 4.06 seconds
-[1;36m(VllmWorkerProcess pid=9190)[0;0m INFO 06-23 16:38:53 [worker.py:294] the current vLLM instance can use total_gpu_memory (140.06GiB) x gpu_memory_utilization (0.90) = 126.06GiB
-[1;36m(VllmWorkerProcess pid=9190)[0;0m INFO 06-23 16:38:53 [worker.py:294] model weights take 130.98GiB; non_torch_memory takes 1.69GiB; PyTorch activation peak memory takes 0.93GiB; the rest of the memory reserved for KV Cache is -7.55GiB.
-INFO 06-23 16:38:53 [executor_base.py:113] # cuda blocks: 0, # CPU blocks: 2340
-INFO 06-23 16:38:53 [executor_base.py:118] Maximum concurrency for 7168 tokens per request: 0.00x
-[1;36m(VllmWorkerProcess pid=9190)[0;0m ERROR 06-23 16:38:53 [multiproc_worker_utils.py:239] Exception in worker VllmWorkerProcess while processing method initialize_cache.
-[1;36m(VllmWorkerProcess pid=9190)[0;0m ERROR 06-23 16:38:53 [multiproc_worker_utils.py:239] Traceback (most recent call last):
-[1;36m(VllmWorkerProcess pid=9190)[0;0m ERROR 06-23 16:38:53 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/executor/multiproc_worker_utils.py", line 233, in _run_worker_process
-[1;36m(VllmWorkerProcess pid=9190)[0;0m ERROR 06-23 16:38:53 [multiproc_worker_utils.py:239]     output = run_method(worker, method, args, kwargs)
-[1;36m(VllmWorkerProcess pid=9190)[0;0m ERROR 06-23 16:38:53 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/utils.py", line 2671, in run_method
-[1;36m(VllmWorkerProcess pid=9190)[0;0m ERROR 06-23 16:38:53 [multiproc_worker_utils.py:239]     return func(*args, **kwargs)
-[1;36m(VllmWorkerProcess pid=9190)[0;0m ERROR 06-23 16:38:53 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/worker/worker.py", line 318, in initialize_cache
-[1;36m(VllmWorkerProcess pid=9190)[0;0m ERROR 06-23 16:38:53 [multiproc_worker_utils.py:239]     raise_if_cache_size_invalid(
-[1;36m(VllmWorkerProcess pid=9190)[0;0m ERROR 06-23 16:38:53 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/worker/worker.py", line 567, in raise_if_cache_size_invalid
-[1;36m(VllmWorkerProcess pid=9190)[0;0m ERROR 06-23 16:38:53 [multiproc_worker_utils.py:239]     raise ValueError("No available memory for the cache blocks. "
-[1;36m(VllmWorkerProcess pid=9190)[0;0m ERROR 06-23 16:38:53 [multiproc_worker_utils.py:239] ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine.
-[rank0]: Traceback (most recent call last):
-[rank0]:   File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main.py", line 326, in <module>
-[rank0]:     main(args)
-[rank0]:   File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main.py", line 90, in main
-[rank0]:     llm, tokenizer = get_llm(
-[rank0]:   File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/llm.py", line 27, in get_llm
-[rank0]:     llm = LLM(
-[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/entrypoints/llm.py", line 243, in __init__
-[rank0]:     self.llm_engine = LLMEngine.from_engine_args(
-[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/engine/llm_engine.py", line 501, in from_engine_args
-[rank0]:     return engine_cls.from_vllm_config(
-[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/engine/llm_engine.py", line 477, in from_vllm_config
-[rank0]:     return cls(
-[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/engine/llm_engine.py", line 268, in __init__
-[rank0]:     self._initialize_kv_caches()
-[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/engine/llm_engine.py", line 426, in _initialize_kv_caches
-[rank0]:     self.model_executor.initialize_cache(num_gpu_blocks, num_cpu_blocks)
-[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/executor/executor_base.py", line 124, in initialize_cache
-[rank0]:     self.collective_rpc("initialize_cache",
-[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/executor/executor_base.py", line 332, in collective_rpc
-[rank0]:     return self._run_workers(method, *args, **(kwargs or {}))
-[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/executor/mp_distributed_executor.py", line 186, in _run_workers
-[rank0]:     driver_worker_output = run_method(self.driver_worker, sent_method,
-[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/utils.py", line 2671, in run_method
-[rank0]:     return func(*args, **kwargs)
-[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/worker/worker.py", line 318, in initialize_cache
-[rank0]:     raise_if_cache_size_invalid(
-[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/worker/worker.py", line 567, in raise_if_cache_size_invalid
-[rank0]:     raise ValueError("No available memory for the cache blocks. "
-[rank0]: ValueError: No available memory for the cache blocks. Try increasing `gpu_memory_utilization` when initializing the engine.
-[rank0]:[W623 16:38:54.168239101 ProcessGroupNCCL.cpp:1476] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
-/opt/conda/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
-  warnings.warn('resource_tracker: There appear to be %d '
-/opt/conda/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 1 leaked shared_memory objects to clean up at shutdown
-  warnings.warn('resource_tracker: There appear to be %d '

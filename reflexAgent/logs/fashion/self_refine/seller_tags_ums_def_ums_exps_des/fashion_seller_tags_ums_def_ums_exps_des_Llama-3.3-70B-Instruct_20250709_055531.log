@@ -1,1929 +1,0 @@
-INFO 07-09 05:55:42 [__init__.py:244] Automatically detected platform cuda.
-[2025-07-09 05:55:45] [INFO] Starting Self-Refine Process...
-2025-07-09 05:55:45,908 - INFO - Starting Self-Refine Process...
-[2025-07-09 05:55:46] [INFO] Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_def_ums_exps_des/20250709_055531_Llama-3.3-70B-Instruct
-2025-07-09 05:55:46,216 - INFO - Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_def_ums_exps_des/20250709_055531_Llama-3.3-70B-Instruct
-[2025-07-09 05:55:46] [INFO] Loading base data and aspect definitions...
-2025-07-09 05:55:46,216 - INFO - Loading base data and aspect definitions...
-[2025-07-09 05:55:50] [INFO] Loaded 944 category definitions.
-2025-07-09 05:55:50,795 - INFO - Loaded 944 category definitions.
-[2025-07-09 05:55:50] [INFO] Debug mode: processing 56 samples.
-2025-07-09 05:55:50,797 - INFO - Debug mode: processing 56 samples.
-[2025-07-09 05:55:50] [INFO] Loading LLM: /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct (Llama-3.3-70B-Instruct)
-2025-07-09 05:55:50,808 - INFO - Loading LLM: /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct (Llama-3.3-70B-Instruct)
-[GPU 0] Available memory: 139.55 GiB / 140.06 GiB
-[GPU 1] Available memory: 139.55 GiB / 140.06 GiB
-Transformation complete. Created nested dictionary with 944 categories.
-Transformation complete. Created nested dictionary with 944 categories.
-INFO 07-09 05:56:05 [config.py:823] This model supports multiple tasks: {'generate', 'reward', 'embed', 'score', 'classify'}. Defaulting to 'generate'.
-INFO 07-09 05:56:05 [config.py:3268] Downcasting torch.float32 to torch.bfloat16.
-WARNING 07-09 05:56:05 [arg_utils.py:1642] --guided-decoding-backend=outlines is not supported by the V1 Engine. Falling back to V0. 
-INFO 07-09 05:56:05 [config.py:1946] Defaulting to use mp for distributed inference
-INFO 07-09 05:56:05 [llm_engine.py:230] Initializing a V0 LLM engine (v0.9.1) with config: model='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct', speculative_config=None, tokenizer='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config={}, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(backend='outlines', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=False, use_async_output_proc=True, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":[],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"use_cudagraph":true,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"max_capture_size":256,"local_cache_dir":null}, use_cached_outputs=False, 
-WARNING 07-09 05:56:06 [utils.py:2597] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
-WARNING 07-09 05:56:06 [multiproc_worker_utils.py:307] Reducing Torch parallelism from 112 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
-INFO 07-09 05:56:08 [cuda.py:327] Using Flash Attention backend.
-WARNING 07-09 05:56:08 [env_override.py:17] NCCL_CUMEM_ENABLE is set to 0, skipping override. This may increase memory overhead with cudagraph+allreduce: https://github.com/NVIDIA/nccl/issues/1234
-/opt/conda/lib/python3.9/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
-  warnings.warn(
-INFO 07-09 05:56:17 [__init__.py:244] Automatically detected platform cuda.
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:56:20 [multiproc_worker_utils.py:226] Worker ready; awaiting tasks
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:56:22 [cuda.py:327] Using Flash Attention backend.
-INFO 07-09 05:56:22 [utils.py:1126] Found nccl from library libnccl.so.2
-INFO 07-09 05:56:22 [pynccl.py:70] vLLM is using nccl==2.26.2
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:56:22 [utils.py:1126] Found nccl from library libnccl.so.2
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:56:22 [pynccl.py:70] vLLM is using nccl==2.26.2
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:56:23 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
-INFO 07-09 05:56:23 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
-INFO 07-09 05:56:23 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[1], buffer_handle=(1, 4194304, 6, 'psm_07e6da08'), local_subscribe_addr='ipc:///tmp/a8f4923b-7086-40d6-866d-4c866ef0f20d', remote_subscribe_addr=None, remote_addr_ipv6=False)
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:56:23 [parallel_state.py:1065] rank 1 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 1, EP rank 1
-INFO 07-09 05:56:23 [parallel_state.py:1065] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
-INFO 07-09 05:56:23 [model_runner.py:1171] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct...
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:56:23 [model_runner.py:1171] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct...
-Loading safetensors checkpoint shards:   0% Completed | 0/62 [00:00<?, ?it/s]
-Loading safetensors checkpoint shards:   2% Completed | 1/62 [00:01<01:07,  1.11s/it]
-Loading safetensors checkpoint shards:   3% Completed | 2/62 [00:02<01:10,  1.17s/it]
-Loading safetensors checkpoint shards:   5% Completed | 3/62 [00:03<01:06,  1.13s/it]
-Loading safetensors checkpoint shards:   6% Completed | 4/62 [00:04<01:03,  1.09s/it]
-Loading safetensors checkpoint shards:   8% Completed | 5/62 [00:05<01:00,  1.05s/it]
-Loading safetensors checkpoint shards:  10% Completed | 6/62 [00:06<00:59,  1.06s/it]
-Loading safetensors checkpoint shards:  11% Completed | 7/62 [00:07<01:01,  1.12s/it]
-Loading safetensors checkpoint shards:  13% Completed | 8/62 [00:08<01:00,  1.11s/it]
-Loading safetensors checkpoint shards:  15% Completed | 9/62 [00:09<00:56,  1.06s/it]
-Loading safetensors checkpoint shards:  16% Completed | 10/62 [00:10<00:55,  1.07s/it]
-Loading safetensors checkpoint shards:  18% Completed | 11/62 [00:11<00:52,  1.04s/it]
-Loading safetensors checkpoint shards:  19% Completed | 12/62 [00:12<00:50,  1.01s/it]
-Loading safetensors checkpoint shards:  21% Completed | 13/62 [00:13<00:50,  1.03s/it]
-Loading safetensors checkpoint shards:  23% Completed | 14/62 [00:14<00:47,  1.01it/s]
-Loading safetensors checkpoint shards:  24% Completed | 15/62 [00:15<00:45,  1.04it/s]
-Loading safetensors checkpoint shards:  26% Completed | 16/62 [00:16<00:45,  1.02it/s]
-Loading safetensors checkpoint shards:  27% Completed | 17/62 [00:17<00:43,  1.04it/s]
-Loading safetensors checkpoint shards:  29% Completed | 18/62 [00:18<00:41,  1.06it/s]
-Loading safetensors checkpoint shards:  31% Completed | 19/62 [00:19<00:41,  1.03it/s]
-Loading safetensors checkpoint shards:  32% Completed | 20/62 [00:20<00:40,  1.03it/s]
-Loading safetensors checkpoint shards:  34% Completed | 21/62 [00:21<00:40,  1.02it/s]
-Loading safetensors checkpoint shards:  35% Completed | 22/62 [00:22<00:39,  1.00it/s]
-Loading safetensors checkpoint shards:  37% Completed | 23/62 [00:23<00:37,  1.03it/s]
-Loading safetensors checkpoint shards:  39% Completed | 24/62 [00:24<00:35,  1.06it/s]
-Loading safetensors checkpoint shards:  40% Completed | 25/62 [00:25<00:37,  1.01s/it]
-Loading safetensors checkpoint shards:  42% Completed | 26/62 [00:26<00:36,  1.03s/it]
-Loading safetensors checkpoint shards:  44% Completed | 27/62 [00:27<00:34,  1.01it/s]
-Loading safetensors checkpoint shards:  45% Completed | 28/62 [00:28<00:33,  1.00it/s]
-Loading safetensors checkpoint shards:  47% Completed | 29/62 [00:29<00:32,  1.03it/s]
-Loading safetensors checkpoint shards:  48% Completed | 30/62 [00:30<00:30,  1.05it/s]
-Loading safetensors checkpoint shards:  50% Completed | 31/62 [00:31<00:31,  1.01s/it]
-Loading safetensors checkpoint shards:  52% Completed | 32/62 [00:32<00:29,  1.02it/s]
-Loading safetensors checkpoint shards:  53% Completed | 33/62 [00:33<00:27,  1.05it/s]
-Loading safetensors checkpoint shards:  55% Completed | 34/62 [00:34<00:27,  1.03it/s]
-Loading safetensors checkpoint shards:  56% Completed | 35/62 [00:35<00:26,  1.04it/s]
-Loading safetensors checkpoint shards:  58% Completed | 36/62 [00:36<00:25,  1.03it/s]
-Loading safetensors checkpoint shards:  60% Completed | 37/62 [00:37<00:25,  1.04s/it]
-Loading safetensors checkpoint shards:  61% Completed | 38/62 [00:38<00:24,  1.00s/it]
-Loading safetensors checkpoint shards:  63% Completed | 39/62 [00:39<00:22,  1.01it/s]
-Loading safetensors checkpoint shards:  65% Completed | 40/62 [00:40<00:23,  1.06s/it]
-Loading safetensors checkpoint shards:  66% Completed | 41/62 [00:41<00:22,  1.05s/it]
-Loading safetensors checkpoint shards:  68% Completed | 42/62 [00:42<00:21,  1.05s/it]
-Loading safetensors checkpoint shards:  69% Completed | 43/62 [00:43<00:20,  1.09s/it]
-Loading safetensors checkpoint shards:  71% Completed | 44/62 [00:44<00:19,  1.07s/it]
-Loading safetensors checkpoint shards:  73% Completed | 45/62 [00:45<00:17,  1.02s/it]
-Loading safetensors checkpoint shards:  74% Completed | 46/62 [00:46<00:16,  1.03s/it]
-Loading safetensors checkpoint shards:  76% Completed | 47/62 [00:47<00:15,  1.03s/it]
-Loading safetensors checkpoint shards:  77% Completed | 48/62 [00:48<00:14,  1.03s/it]
-Loading safetensors checkpoint shards:  79% Completed | 49/62 [00:49<00:13,  1.07s/it]
-Loading safetensors checkpoint shards:  81% Completed | 50/62 [00:50<00:12,  1.06s/it]
-Loading safetensors checkpoint shards:  82% Completed | 51/62 [00:51<00:11,  1.04s/it]
-Loading safetensors checkpoint shards:  84% Completed | 52/62 [00:53<00:10,  1.08s/it]
-Loading safetensors checkpoint shards:  85% Completed | 53/62 [00:54<00:09,  1.06s/it]
-Loading safetensors checkpoint shards:  87% Completed | 54/62 [00:55<00:08,  1.03s/it]
-Loading safetensors checkpoint shards:  89% Completed | 55/62 [00:56<00:07,  1.03s/it]
-Loading safetensors checkpoint shards:  90% Completed | 56/62 [00:57<00:05,  1.01it/s]
-Loading safetensors checkpoint shards:  92% Completed | 57/62 [00:58<00:04,  1.01it/s]
-Loading safetensors checkpoint shards:  94% Completed | 58/62 [00:59<00:04,  1.06s/it]
-Loading safetensors checkpoint shards:  95% Completed | 59/62 [01:00<00:03,  1.03s/it]
-Loading safetensors checkpoint shards:  97% Completed | 60/62 [01:01<00:01,  1.01it/s]
-Loading safetensors checkpoint shards:  98% Completed | 61/62 [01:02<00:00,  1.04it/s]
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:57:26 [default_loader.py:272] Loading weights took 62.95 seconds
-Loading safetensors checkpoint shards: 100% Completed | 62/62 [01:02<00:00,  1.08it/s]
-Loading safetensors checkpoint shards: 100% Completed | 62/62 [01:02<00:00,  1.01s/it]
-
-INFO 07-09 05:57:26 [default_loader.py:272] Loading weights took 62.89 seconds
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:57:27 [model_runner.py:1203] Model loading took 65.7410 GiB and 63.314109 seconds
-INFO 07-09 05:57:27 [model_runner.py:1203] Model loading took 65.7410 GiB and 63.227342 seconds
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:57:29 [worker.py:294] Memory profiling takes 2.29 seconds
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:57:29 [worker.py:294] the current vLLM instance can use total_gpu_memory (140.06GiB) x gpu_memory_utilization (0.90) = 126.06GiB
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:57:29 [worker.py:294] model weights take 65.74GiB; non_torch_memory takes 1.69GiB; PyTorch activation peak memory takes 1.06GiB; the rest of the memory reserved for KV Cache is 57.57GiB.
-INFO 07-09 05:57:29 [worker.py:294] Memory profiling takes 2.31 seconds
-INFO 07-09 05:57:29 [worker.py:294] the current vLLM instance can use total_gpu_memory (140.06GiB) x gpu_memory_utilization (0.90) = 126.06GiB
-INFO 07-09 05:57:29 [worker.py:294] model weights take 65.74GiB; non_torch_memory takes 1.94GiB; PyTorch activation peak memory takes 1.32GiB; the rest of the memory reserved for KV Cache is 57.06GiB.
-INFO 07-09 05:57:30 [executor_base.py:113] # cuda blocks: 23371, # CPU blocks: 1638
-INFO 07-09 05:57:30 [executor_base.py:118] Maximum concurrency for 8192 tokens per request: 45.65x
-INFO 07-09 05:57:32 [model_runner.py:1513] Capturing cudagraphs for decoding. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI. If out-of-memory error occurs during cudagraph capture, consider decreasing `gpu_memory_utilization` or switching to eager mode. You can also reduce the `max_num_seqs` as needed to decrease memory usage.
-Capturing CUDA graph shapes:   0%|          | 0/35 [00:00<?, ?it/s][1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:57:32 [model_runner.py:1513] Capturing cudagraphs for decoding. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI. If out-of-memory error occurs during cudagraph capture, consider decreasing `gpu_memory_utilization` or switching to eager mode. You can also reduce the `max_num_seqs` as needed to decrease memory usage.
-Capturing CUDA graph shapes:   3%|▎         | 1/35 [00:00<00:24,  1.40it/s]Capturing CUDA graph shapes:   6%|▌         | 2/35 [00:01<00:23,  1.43it/s]Capturing CUDA graph shapes:   9%|▊         | 3/35 [00:02<00:22,  1.45it/s]Capturing CUDA graph shapes:  11%|█▏        | 4/35 [00:02<00:20,  1.50it/s]Capturing CUDA graph shapes:  14%|█▍        | 5/35 [00:03<00:18,  1.58it/s]Capturing CUDA graph shapes:  17%|█▋        | 6/35 [00:03<00:17,  1.65it/s]Capturing CUDA graph shapes:  20%|██        | 7/35 [00:04<00:16,  1.70it/s]Capturing CUDA graph shapes:  23%|██▎       | 8/35 [00:04<00:15,  1.69it/s]Capturing CUDA graph shapes:  26%|██▌       | 9/35 [00:05<00:16,  1.61it/s]Capturing CUDA graph shapes:  29%|██▊       | 10/35 [00:06<00:15,  1.62it/s]Capturing CUDA graph shapes:  31%|███▏      | 11/35 [00:06<00:14,  1.68it/s]Capturing CUDA graph shapes:  34%|███▍      | 12/35 [00:07<00:13,  1.72it/s]Capturing CUDA graph shapes:  37%|███▋      | 13/35 [00:07<00:12,  1.73it/s]Capturing CUDA graph shapes:  40%|████      | 14/35 [00:08<00:11,  1.75it/s]Capturing CUDA graph shapes:  43%|████▎     | 15/35 [00:09<00:11,  1.77it/s]Capturing CUDA graph shapes:  46%|████▌     | 16/35 [00:09<00:10,  1.78it/s]Capturing CUDA graph shapes:  49%|████▊     | 17/35 [00:10<00:10,  1.75it/s]Capturing CUDA graph shapes:  51%|█████▏    | 18/35 [00:10<00:09,  1.77it/s]Capturing CUDA graph shapes:  54%|█████▍    | 19/35 [00:11<00:09,  1.77it/s]Capturing CUDA graph shapes:  57%|█████▋    | 20/35 [00:11<00:08,  1.78it/s]Capturing CUDA graph shapes:  60%|██████    | 21/35 [00:12<00:07,  1.78it/s]Capturing CUDA graph shapes:  63%|██████▎   | 22/35 [00:13<00:07,  1.78it/s]Capturing CUDA graph shapes:  66%|██████▌   | 23/35 [00:13<00:06,  1.78it/s]Capturing CUDA graph shapes:  69%|██████▊   | 24/35 [00:14<00:06,  1.78it/s]Capturing CUDA graph shapes:  71%|███████▏  | 25/35 [00:14<00:05,  1.78it/s]Capturing CUDA graph shapes:  74%|███████▍  | 26/35 [00:15<00:05,  1.79it/s]Capturing CUDA graph shapes:  77%|███████▋  | 27/35 [00:15<00:04,  1.80it/s]Capturing CUDA graph shapes:  80%|████████  | 28/35 [00:16<00:03,  1.80it/s]Capturing CUDA graph shapes:  83%|████████▎ | 29/35 [00:16<00:03,  1.80it/s]Capturing CUDA graph shapes:  86%|████████▌ | 30/35 [00:17<00:02,  1.79it/s]Capturing CUDA graph shapes:  89%|████████▊ | 31/35 [00:18<00:02,  1.79it/s]Capturing CUDA graph shapes:  91%|█████████▏| 32/35 [00:18<00:01,  1.81it/s][1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:57:51 [custom_all_reduce.py:196] Registering 5635 cuda graph addresses
-Capturing CUDA graph shapes:  94%|█████████▍| 33/35 [00:19<00:01,  1.83it/s]Capturing CUDA graph shapes:  97%|█████████▋| 34/35 [00:19<00:00,  1.91it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:20<00:00,  1.87it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:20<00:00,  1.74it/s]
-INFO 07-09 05:57:53 [custom_all_reduce.py:196] Registering 5635 cuda graph addresses
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 05:57:53 [model_runner.py:1671] Graph capturing finished in 20 secs, took 0.72 GiB
-INFO 07-09 05:57:53 [model_runner.py:1671] Graph capturing finished in 20 secs, took 0.72 GiB
-INFO 07-09 05:57:53 [llm_engine.py:428] init engine (profile, create kv cache, warmup model) took 25.66 seconds
-[2025-07-09 05:57:53] [INFO] Running initial generation (VeritasLLM Steps 0-3)...
-2025-07-09 05:57:53,985 - INFO - Running initial generation (VeritasLLM Steps 0-3)...
-Adding requests:   0%|          | 0/56 [00:00<?, ?it/s]Adding requests:  93%|█████████▎| 52/56 [00:00<00:00, 514.80it/s]Adding requests: 100%|██████████| 56/56 [00:00<00:00, 514.47it/s]
-Processed prompts:   0%|          | 0/56 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   2%|▏         | 1/56 [00:15<13:47, 15.05s/it, est. speed input: 53.09 toks/s, output: 20.73 toks/s]Processed prompts:   4%|▎         | 2/56 [00:16<06:28,  7.19s/it, est. speed input: 95.97 toks/s, output: 40.37 toks/s]Processed prompts:   5%|▌         | 3/56 [00:20<04:49,  5.46s/it, est. speed input: 119.61 toks/s, output: 56.72 toks/s]Processed prompts:   9%|▉         | 5/56 [00:20<02:03,  2.41s/it, est. speed input: 199.66 toks/s, output: 102.54 toks/s]Processed prompts:  11%|█         | 6/56 [00:20<01:34,  1.89s/it, est. speed input: 232.09 toks/s, output: 122.93 toks/s]Processed prompts:  14%|█▍        | 8/56 [00:21<00:52,  1.10s/it, est. speed input: 315.34 toks/s, output: 167.94 toks/s]Processed prompts:  16%|█▌        | 9/56 [00:21<00:42,  1.11it/s, est. speed input: 352.58 toks/s, output: 189.26 toks/s]Processed prompts:  18%|█▊        | 10/56 [00:22<00:37,  1.21it/s, est. speed input: 387.15 toks/s, output: 207.85 toks/s]Processed prompts:  20%|█▉        | 11/56 [00:22<00:29,  1.51it/s, est. speed input: 421.71 toks/s, output: 229.59 toks/s]Processed prompts:  21%|██▏       | 12/56 [00:22<00:24,  1.77it/s, est. speed input: 459.96 toks/s, output: 250.29 toks/s]Processed prompts:  23%|██▎       | 13/56 [00:22<00:19,  2.23it/s, est. speed input: 494.55 toks/s, output: 272.52 toks/s]Processed prompts:  27%|██▋       | 15/56 [00:22<00:11,  3.54it/s, est. speed input: 565.56 toks/s, output: 318.59 toks/s]Processed prompts:  29%|██▊       | 16/56 [00:23<00:13,  3.05it/s, est. speed input: 589.78 toks/s, output: 336.31 toks/s]Processed prompts:  30%|███       | 17/56 [00:23<00:10,  3.60it/s, est. speed input: 635.32 toks/s, output: 358.51 toks/s]Processed prompts:  32%|███▏      | 18/56 [00:23<00:09,  4.09it/s, est. speed input: 684.17 toks/s, output: 380.34 toks/s]Processed prompts:  38%|███▊      | 21/56 [00:23<00:04,  7.09it/s, est. speed input: 817.33 toks/s, output: 450.39 toks/s]Processed prompts:  43%|████▎     | 24/56 [00:23<00:03, 10.30it/s, est. speed input: 922.89 toks/s, output: 520.67 toks/s]Processed prompts:  48%|████▊     | 27/56 [00:24<00:02, 10.59it/s, est. speed input: 1076.80 toks/s, output: 587.26 toks/s]Processed prompts:  52%|█████▏    | 29/56 [00:24<00:02, 11.26it/s, est. speed input: 1166.48 toks/s, output: 632.25 toks/s]Processed prompts:  55%|█████▌    | 31/56 [00:24<00:03,  7.34it/s, est. speed input: 1212.78 toks/s, output: 667.75 toks/s]Processed prompts:  59%|█████▉    | 33/56 [00:25<00:02,  7.68it/s, est. speed input: 1271.62 toks/s, output: 710.58 toks/s]Processed prompts:  62%|██████▎   | 35/56 [00:25<00:02,  9.19it/s, est. speed input: 1349.04 toks/s, output: 756.61 toks/s]Processed prompts:  66%|██████▌   | 37/56 [00:25<00:01,  9.51it/s, est. speed input: 1406.63 toks/s, output: 800.12 toks/s]Processed prompts:  70%|██████▉   | 39/56 [00:25<00:01,  8.76it/s, est. speed input: 1524.83 toks/s, output: 841.06 toks/s]Processed prompts:  73%|███████▎  | 41/56 [00:25<00:01, 10.35it/s, est. speed input: 1585.86 toks/s, output: 887.25 toks/s]Processed prompts:  77%|███████▋  | 43/56 [00:25<00:01, 11.14it/s, est. speed input: 1650.80 toks/s, output: 932.14 toks/s]Processed prompts:  80%|████████  | 45/56 [00:26<00:02,  5.23it/s, est. speed input: 1666.83 toks/s, output: 951.89 toks/s]Processed prompts:  84%|████████▍ | 47/56 [00:26<00:01,  6.22it/s, est. speed input: 1743.89 toks/s, output: 996.55 toks/s]Processed prompts:  89%|████████▉ | 50/56 [00:27<00:01,  4.37it/s, est. speed input: 1817.42 toks/s, output: 1036.19 toks/s]Processed prompts:  93%|█████████▎| 52/56 [00:28<00:00,  4.78it/s, est. speed input: 1878.35 toks/s, output: 1076.81 toks/s]Processed prompts:  95%|█████████▍| 53/56 [00:28<00:00,  5.12it/s, est. speed input: 1915.61 toks/s, output: 1098.47 toks/s]Processed prompts:  96%|█████████▋| 54/56 [00:28<00:00,  3.78it/s, est. speed input: 1910.22 toks/s, output: 1103.78 toks/s]Processed prompts:  98%|█████████▊| 55/56 [00:29<00:00,  3.86it/s, est. speed input: 1925.06 toks/s, output: 1121.49 toks/s]Processed prompts: 100%|██████████| 56/56 [00:29<00:00,  2.81it/s, est. speed input: 1933.21 toks/s, output: 1123.09 toks/s]Processed prompts: 100%|██████████| 56/56 [00:29<00:00,  1.87it/s, est. speed input: 1933.21 toks/s, output: 1123.09 toks/s]
-Adding requests:   0%|          | 0/56 [00:00<?, ?it/s]Adding requests: 100%|██████████| 56/56 [00:00<00:00, 643.29it/s]
-Processed prompts:   0%|          | 0/56 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   2%|▏         | 1/56 [00:06<06:09,  6.73s/it, est. speed input: 108.37 toks/s, output: 12.19 toks/s]Processed prompts:   5%|▌         | 3/56 [00:06<01:34,  1.79s/it, est. speed input: 338.13 toks/s, output: 36.94 toks/s]Processed prompts:  11%|█         | 6/56 [00:07<00:38,  1.31it/s, est. speed input: 652.43 toks/s, output: 72.83 toks/s]Processed prompts:  21%|██▏       | 12/56 [00:07<00:12,  3.41it/s, est. speed input: 1245.30 toks/s, output: 153.08 toks/s]Processed prompts:  34%|███▍      | 19/56 [00:07<00:05,  6.54it/s, est. speed input: 1944.42 toks/s, output: 247.64 toks/s]Processed prompts:  43%|████▎     | 24/56 [00:07<00:03,  9.26it/s, est. speed input: 2432.84 toks/s, output: 316.13 toks/s]Processed prompts:  50%|█████     | 28/56 [00:07<00:02, 11.22it/s, est. speed input: 2788.80 toks/s, output: 369.59 toks/s]Processed prompts:  57%|█████▋    | 32/56 [00:07<00:01, 13.28it/s, est. speed input: 3178.62 toks/s, output: 422.91 toks/s]Processed prompts:  66%|██████▌   | 37/56 [00:08<00:01, 17.56it/s, est. speed input: 3688.47 toks/s, output: 495.39 toks/s]Processed prompts:  73%|███████▎  | 41/56 [00:08<00:00, 19.96it/s, est. speed input: 4060.10 toks/s, output: 551.99 toks/s]Processed prompts:  80%|████████  | 45/56 [00:08<00:00, 19.29it/s, est. speed input: 4351.85 toks/s, output: 604.11 toks/s]Processed prompts:  88%|████████▊ | 49/56 [00:08<00:00, 21.89it/s, est. speed input: 4691.19 toks/s, output: 663.50 toks/s]Processed prompts:  95%|█████████▍| 53/56 [00:09<00:00, 13.14it/s, est. speed input: 4782.87 toks/s, output: 693.27 toks/s]Processed prompts: 100%|██████████| 56/56 [00:09<00:00, 14.87it/s, est. speed input: 5041.11 toks/s, output: 741.43 toks/s]Processed prompts: 100%|██████████| 56/56 [00:09<00:00,  6.06it/s, est. speed input: 5041.11 toks/s, output: 741.43 toks/s]
-Adding requests:   0%|          | 0/56 [00:00<?, ?it/s]Adding requests: 100%|██████████| 56/56 [00:00<00:00, 658.95it/s]
-Processed prompts:   0%|          | 0/56 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   2%|▏         | 1/56 [00:06<06:07,  6.69s/it, est. speed input: 123.92 toks/s, output: 11.96 toks/s]Processed prompts:   5%|▌         | 3/56 [00:07<01:43,  1.95s/it, est. speed input: 331.58 toks/s, output: 36.05 toks/s]Processed prompts:   7%|▋         | 4/56 [00:07<01:10,  1.36s/it, est. speed input: 436.87 toks/s, output: 49.13 toks/s]Processed prompts:   9%|▉         | 5/56 [00:07<00:49,  1.02it/s, est. speed input: 520.77 toks/s, output: 62.55 toks/s]Processed prompts:  11%|█         | 6/56 [00:07<00:36,  1.38it/s, est. speed input: 613.38 toks/s, output: 76.31 toks/s]Processed prompts:  14%|█▍        | 8/56 [00:08<00:19,  2.42it/s, est. speed input: 813.48 toks/s, output: 105.57 toks/s]Processed prompts:  18%|█▊        | 10/56 [00:08<00:13,  3.41it/s, est. speed input: 947.98 toks/s, output: 134.05 toks/s]Processed prompts:  23%|██▎       | 13/56 [00:08<00:07,  5.43it/s, est. speed input: 1205.69 toks/s, output: 179.70 toks/s]Processed prompts:  27%|██▋       | 15/56 [00:08<00:06,  6.67it/s, est. speed input: 1367.33 toks/s, output: 209.65 toks/s]Processed prompts:  30%|███       | 17/56 [00:08<00:04,  8.21it/s, est. speed input: 1539.52 toks/s, output: 240.35 toks/s]Processed prompts:  34%|███▍      | 19/56 [00:08<00:04,  8.68it/s, est. speed input: 1710.53 toks/s, output: 269.57 toks/s]Processed prompts:  41%|████      | 23/56 [00:09<00:02, 12.79it/s, est. speed input: 2009.09 toks/s, output: 334.83 toks/s]Processed prompts:  46%|████▋     | 26/56 [00:09<00:02, 11.26it/s, est. speed input: 2216.81 toks/s, output: 375.51 toks/s]Processed prompts:  50%|█████     | 28/56 [00:09<00:03,  7.44it/s, est. speed input: 2260.00 toks/s, output: 391.68 toks/s]Processed prompts:  54%|█████▎    | 30/56 [00:10<00:03,  8.50it/s, est. speed input: 2393.32 toks/s, output: 424.99 toks/s]Processed prompts:  57%|█████▋    | 32/56 [00:10<00:03,  7.50it/s, est. speed input: 2497.17 toks/s, output: 450.47 toks/s]Processed prompts:  61%|██████    | 34/56 [00:10<00:03,  7.32it/s, est. speed input: 2580.54 toks/s, output: 478.88 toks/s]Processed prompts:  64%|██████▍   | 36/56 [00:10<00:02,  8.29it/s, est. speed input: 2711.78 toks/s, output: 512.71 toks/s]Processed prompts:  68%|██████▊   | 38/56 [00:11<00:01,  9.20it/s, est. speed input: 2832.35 toks/s, output: 546.62 toks/s]Processed prompts:  71%|███████▏  | 40/56 [00:11<00:03,  4.84it/s, est. speed input: 2759.70 toks/s, output: 549.21 toks/s]Processed prompts:  73%|███████▎  | 41/56 [00:12<00:04,  3.75it/s, est. speed input: 2715.14 toks/s, output: 547.63 toks/s]Processed prompts:  77%|███████▋  | 43/56 [00:12<00:02,  4.81it/s, est. speed input: 2810.66 toks/s, output: 585.86 toks/s]Processed prompts:  80%|████████  | 45/56 [00:13<00:02,  4.61it/s, est. speed input: 2855.32 toks/s, output: 611.03 toks/s]Processed prompts:  82%|████████▏ | 46/56 [00:13<00:02,  4.23it/s, est. speed input: 2853.93 toks/s, output: 620.57 toks/s]Processed prompts:  86%|████████▌ | 48/56 [00:13<00:01,  4.11it/s, est. speed input: 2865.21 toks/s, output: 646.10 toks/s]Processed prompts:  88%|████████▊ | 49/56 [00:14<00:01,  3.88it/s, est. speed input: 2871.19 toks/s, output: 656.91 toks/s]Processed prompts:  89%|████████▉ | 50/56 [00:14<00:01,  3.43it/s, est. speed input: 2851.55 toks/s, output: 664.14 toks/s]Processed prompts:  91%|█████████ | 51/56 [00:17<00:04,  1.21it/s, est. speed input: 2485.09 toks/s, output: 594.84 toks/s]Processed prompts:  93%|█████████▎| 52/56 [00:17<00:03,  1.24it/s, est. speed input: 2439.89 toks/s, output: 598.79 toks/s]Processed prompts:  95%|█████████▍| 53/56 [00:19<00:02,  1.07it/s, est. speed input: 2317.60 toks/s, output: 587.80 toks/s]Processed prompts:  96%|█████████▋| 54/56 [00:20<00:02,  1.15s/it, est. speed input: 2171.97 toks/s, output: 570.11 toks/s]Processed prompts:  98%|█████████▊| 55/56 [00:25<00:02,  2.04s/it, est. speed input: 1843.03 toks/s, output: 505.77 toks/s]Processed prompts: 100%|██████████| 56/56 [00:25<00:00,  2.21it/s, est. speed input: 1874.71 toks/s, output: 536.74 toks/s]
-Adding requests:   0%|          | 0/56 [00:00<?, ?it/s]Adding requests:  75%|███████▌  | 42/56 [00:00<00:00, 409.24it/s]Adding requests: 100%|██████████| 56/56 [00:00<00:00, 408.25it/s]
-Processed prompts:   0%|          | 0/56 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   2%|▏         | 1/56 [00:08<07:42,  8.41s/it, est. speed input: 123.88 toks/s, output: 5.23 toks/s]Processed prompts:   7%|▋         | 4/56 [00:08<01:24,  1.62s/it, est. speed input: 547.01 toks/s, output: 21.36 toks/s]Processed prompts:  12%|█▎        | 7/56 [00:08<00:37,  1.29it/s, est. speed input: 998.52 toks/s, output: 38.51 toks/s]Processed prompts:  27%|██▋       | 15/56 [00:08<00:10,  3.78it/s, est. speed input: 2145.93 toks/s, output: 85.85 toks/s]Processed prompts:  39%|███▉      | 22/56 [00:08<00:05,  6.60it/s, est. speed input: 3078.60 toks/s, output: 129.80 toks/s]Processed prompts:  54%|█████▎    | 30/56 [00:09<00:02, 10.41it/s, est. speed input: 4195.57 toks/s, output: 181.19 toks/s]Processed prompts:  62%|██████▎   | 35/56 [00:09<00:01, 12.71it/s, est. speed input: 4948.48 toks/s, output: 214.68 toks/s]Processed prompts:  71%|███████▏  | 40/56 [00:09<00:01, 10.44it/s, est. speed input: 5259.88 toks/s, output: 245.76 toks/s]Processed prompts:  77%|███████▋  | 43/56 [00:10<00:01,  7.38it/s, est. speed input: 5154.30 toks/s, output: 257.90 toks/s]Processed prompts:  82%|████████▏ | 46/56 [00:11<00:01,  5.52it/s, est. speed input: 5092.26 toks/s, output: 277.95 toks/s]Processed prompts:  88%|████████▊ | 49/56 [00:12<00:01,  6.47it/s, est. speed input: 5320.10 toks/s, output: 317.21 toks/s]Processed prompts:  91%|█████████ | 51/56 [00:12<00:00,  6.53it/s, est. speed input: 5408.15 toks/s, output: 340.02 toks/s]Processed prompts:  95%|█████████▍| 53/56 [00:12<00:00,  5.68it/s, est. speed input: 5384.97 toks/s, output: 358.51 toks/s]Processed prompts:  98%|█████████▊| 55/56 [00:13<00:00,  4.57it/s, est. speed input: 5323.78 toks/s, output: 373.48 toks/s]Processed prompts: 100%|██████████| 56/56 [00:14<00:00,  4.06it/s, est. speed input: 5290.60 toks/s, output: 381.21 toks/s]Processed prompts: 100%|██████████| 56/56 [00:14<00:00,  3.99it/s, est. speed input: 5290.60 toks/s, output: 381.21 toks/s]
-Adding requests:   0%|          | 0/56 [00:00<?, ?it/s]Adding requests:   2%|▏         | 1/56 [00:05<04:44,  5.16s/it]Adding requests:   4%|▎         | 2/56 [00:05<02:08,  2.38s/it]Adding requests:   5%|▌         | 3/56 [00:06<01:18,  1.49s/it]Adding requests:   7%|▋         | 4/56 [00:06<00:55,  1.07s/it]Adding requests:   9%|▉         | 5/56 [00:06<00:42,  1.19it/s]Adding requests:  11%|█         | 6/56 [00:07<00:35,  1.42it/s]Adding requests:  12%|█▎        | 7/56 [00:07<00:30,  1.62it/s]Adding requests:  14%|█▍        | 8/56 [00:08<00:26,  1.79it/s]Adding requests:  16%|█▌        | 9/56 [00:08<00:24,  1.93it/s]Adding requests:  18%|█▊        | 10/56 [00:09<00:23,  2.00it/s]Adding requests:  20%|█▉        | 11/56 [00:09<00:21,  2.06it/s]Adding requests:  21%|██▏       | 12/56 [00:09<00:20,  2.14it/s]Adding requests:  23%|██▎       | 13/56 [00:10<00:19,  2.20it/s]Adding requests:  25%|██▌       | 14/56 [00:10<00:18,  2.23it/s]Adding requests:  27%|██▋       | 15/56 [00:11<00:18,  2.25it/s]Adding requests:  29%|██▊       | 16/56 [00:11<00:17,  2.27it/s]Adding requests:  30%|███       | 17/56 [00:12<00:17,  2.27it/s]Adding requests:  32%|███▏      | 18/56 [00:12<00:16,  2.28it/s]Adding requests:  34%|███▍      | 19/56 [00:12<00:16,  2.29it/s]Adding requests:  36%|███▌      | 20/56 [00:13<00:15,  2.29it/s]Adding requests:  38%|███▊      | 21/56 [00:13<00:15,  2.29it/s]Adding requests:  39%|███▉      | 22/56 [00:14<00:14,  2.29it/s]Adding requests:  41%|████      | 23/56 [00:14<00:14,  2.28it/s]Adding requests:  43%|████▎     | 24/56 [00:15<00:13,  2.29it/s]Adding requests:  45%|████▍     | 25/56 [00:15<00:13,  2.30it/s]Adding requests:  46%|████▋     | 26/56 [00:16<00:13,  2.30it/s]Adding requests:  48%|████▊     | 27/56 [00:16<00:12,  2.30it/s]Adding requests:  50%|█████     | 28/56 [00:16<00:12,  2.30it/s]Adding requests:  52%|█████▏    | 29/56 [00:17<00:11,  2.30it/s]Adding requests:  54%|█████▎    | 30/56 [00:17<00:11,  2.30it/s]Adding requests:  55%|█████▌    | 31/56 [00:18<00:10,  2.29it/s]Adding requests:  57%|█████▋    | 32/56 [00:18<00:10,  2.29it/s]Adding requests:  59%|█████▉    | 33/56 [00:19<00:10,  2.28it/s]Adding requests:  61%|██████    | 34/56 [00:19<00:09,  2.28it/s]Adding requests:  62%|██████▎   | 35/56 [00:19<00:09,  2.28it/s]Adding requests:  64%|██████▍   | 36/56 [00:20<00:08,  2.28it/s]Adding requests:  66%|██████▌   | 37/56 [00:20<00:08,  2.28it/s]Adding requests:  68%|██████▊   | 38/56 [00:21<00:08,  2.16it/s]Adding requests:  70%|██████▉   | 39/56 [00:21<00:07,  2.13it/s]Adding requests:  71%|███████▏  | 40/56 [00:22<00:07,  2.08it/s]Adding requests:  73%|███████▎  | 41/56 [00:22<00:07,  2.14it/s]Adding requests:  75%|███████▌  | 42/56 [00:23<00:06,  2.18it/s]Adding requests:  77%|███████▋  | 43/56 [00:23<00:05,  2.20it/s]Adding requests:  79%|███████▊  | 44/56 [00:24<00:05,  2.21it/s]Adding requests:  80%|████████  | 45/56 [00:24<00:04,  2.23it/s]Adding requests:  82%|████████▏ | 46/56 [00:25<00:04,  2.24it/s]Adding requests:  84%|████████▍ | 47/56 [00:25<00:04,  2.24it/s]Adding requests:  86%|████████▌ | 48/56 [00:25<00:03,  2.23it/s]Adding requests:  88%|████████▊ | 49/56 [00:26<00:03,  2.24it/s]Adding requests:  89%|████████▉ | 50/56 [00:26<00:02,  2.25it/s]Adding requests:  91%|█████████ | 51/56 [00:27<00:02,  2.25it/s]Adding requests:  93%|█████████▎| 52/56 [00:27<00:01,  2.25it/s]Adding requests:  95%|█████████▍| 53/56 [00:28<00:01,  2.24it/s]Adding requests:  96%|█████████▋| 54/56 [00:28<00:00,  2.24it/s]Adding requests:  98%|█████████▊| 55/56 [00:29<00:00,  2.25it/s]Adding requests: 100%|██████████| 56/56 [00:29<00:00,  2.25it/s]Adding requests: 100%|██████████| 56/56 [00:29<00:00,  1.90it/s]
-Processed prompts:   0%|          | 0/56 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   2%|▏         | 1/56 [00:05<05:25,  5.93s/it, est. speed input: 35.60 toks/s, output: 1.35 toks/s]Processed prompts:   4%|▎         | 2/56 [00:06<02:42,  3.01s/it, est. speed input: 60.46 toks/s, output: 2.61 toks/s]Processed prompts:   5%|▌         | 3/56 [00:09<02:21,  2.67s/it, est. speed input: 67.86 toks/s, output: 3.50 toks/s]Processed prompts:   7%|▋         | 4/56 [00:09<01:33,  1.79s/it, est. speed input: 91.99 toks/s, output: 4.90 toks/s]Processed prompts:  11%|█         | 6/56 [00:10<00:48,  1.03it/s, est. speed input: 153.53 toks/s, output: 7.73 toks/s]Processed prompts:  12%|█▎        | 7/56 [00:10<00:46,  1.05it/s, est. speed input: 159.56 toks/s, output: 8.73 toks/s]Processed prompts:  14%|█▍        | 8/56 [00:11<00:39,  1.20it/s, est. speed input: 170.57 toks/s, output: 9.98 toks/s]Processed prompts:  16%|█▌        | 9/56 [00:12<00:34,  1.35it/s, est. speed input: 181.38 toks/s, output: 11.21 toks/s]Processed prompts:  18%|█▊        | 10/56 [00:12<00:34,  1.34it/s, est. speed input: 187.51 toks/s, output: 12.27 toks/s]Processed prompts:  32%|███▏      | 18/56 [00:13<00:07,  4.80it/s, est. speed input: 347.46 toks/s, output: 25.36 toks/s]Processed prompts:  41%|████      | 23/56 [00:13<00:05,  6.59it/s, est. speed input: 431.01 toks/s, output: 33.30 toks/s]Processed prompts:  46%|████▋     | 26/56 [00:13<00:04,  7.31it/s, est. speed input: 471.21 toks/s, output: 37.91 toks/s]Processed prompts:  50%|█████     | 28/56 [00:14<00:04,  5.84it/s, est. speed input: 480.85 toks/s, output: 39.95 toks/s]Processed prompts:  52%|█████▏    | 29/56 [00:14<00:05,  5.32it/s, est. speed input: 485.60 toks/s, output: 41.02 toks/s]Processed prompts:  54%|█████▎    | 30/56 [00:15<00:06,  4.30it/s, est. speed input: 484.31 toks/s, output: 41.69 toks/s]Processed prompts:  61%|██████    | 34/56 [00:15<00:03,  6.75it/s, est. speed input: 550.43 toks/s, output: 49.00 toks/s]Processed prompts:  68%|██████▊   | 38/56 [00:15<00:01,  9.34it/s, est. speed input: 609.22 toks/s, output: 56.45 toks/s]Processed prompts:  71%|███████▏  | 40/56 [00:15<00:01,  8.23it/s, est. speed input: 626.25 toks/s, output: 59.44 toks/s]Processed prompts:  75%|███████▌  | 42/56 [00:16<00:01,  9.16it/s, est. speed input: 650.96 toks/s, output: 63.21 toks/s]Processed prompts:  80%|████████  | 45/56 [00:16<00:00, 11.76it/s, est. speed input: 696.76 toks/s, output: 69.31 toks/s]Processed prompts:  84%|████████▍ | 47/56 [00:16<00:00, 11.62it/s, est. speed input: 723.26 toks/s, output: 73.14 toks/s]Processed prompts:  93%|█████████▎| 52/56 [00:16<00:00, 17.68it/s, est. speed input: 799.33 toks/s, output: 84.40 toks/s]Processed prompts: 100%|██████████| 56/56 [00:16<00:00, 14.33it/s, est. speed input: 848.60 toks/s, output: 93.19 toks/s]Processed prompts: 100%|██████████| 56/56 [00:16<00:00,  3.32it/s, est. speed input: 848.60 toks/s, output: 93.19 toks/s]
-2025-07-09 05:59:59,455 - INFO - JSON verification enabled. Verifying outputs...
-Adding requests:   0%|          | 0/56 [00:00<?, ?it/s]Adding requests:   2%|▏         | 1/56 [00:00<00:26,  2.10it/s]Adding requests:   4%|▎         | 2/56 [00:00<00:24,  2.21it/s]Adding requests:   5%|▌         | 3/56 [00:01<00:23,  2.25it/s]Adding requests:   7%|▋         | 4/56 [00:01<00:23,  2.26it/s]Adding requests:   9%|▉         | 5/56 [00:02<00:22,  2.26it/s]Adding requests:  11%|█         | 6/56 [00:02<00:22,  2.26it/s]Adding requests:  12%|█▎        | 7/56 [00:03<00:21,  2.26it/s]Adding requests:  14%|█▍        | 8/56 [00:03<00:21,  2.27it/s]Adding requests:  16%|█▌        | 9/56 [00:03<00:20,  2.27it/s]Adding requests:  18%|█▊        | 10/56 [00:04<00:20,  2.27it/s]Adding requests:  20%|█▉        | 11/56 [00:04<00:19,  2.26it/s]Adding requests:  21%|██▏       | 12/56 [00:05<00:19,  2.26it/s]Adding requests:  23%|██▎       | 13/56 [00:05<00:19,  2.25it/s]Adding requests:  25%|██▌       | 14/56 [00:06<00:19,  2.20it/s]Adding requests:  27%|██▋       | 15/56 [00:06<00:19,  2.12it/s]Adding requests:  29%|██▊       | 16/56 [00:07<00:18,  2.15it/s]Adding requests:  30%|███       | 17/56 [00:07<00:17,  2.18it/s]Adding requests:  32%|███▏      | 18/56 [00:08<00:17,  2.21it/s]Adding requests:  34%|███▍      | 19/56 [00:08<00:16,  2.22it/s]Adding requests:  36%|███▌      | 20/56 [00:08<00:16,  2.23it/s]Adding requests:  38%|███▊      | 21/56 [00:09<00:15,  2.24it/s]Adding requests:  39%|███▉      | 22/56 [00:09<00:15,  2.24it/s]Adding requests:  41%|████      | 23/56 [00:10<00:14,  2.24it/s]Adding requests:  43%|████▎     | 24/56 [00:10<00:14,  2.25it/s]Adding requests:  45%|████▍     | 25/56 [00:11<00:13,  2.25it/s]Adding requests:  46%|████▋     | 26/56 [00:11<00:13,  2.18it/s]Adding requests:  48%|████▊     | 27/56 [00:12<00:13,  2.20it/s]Adding requests:  50%|█████     | 28/56 [00:12<00:12,  2.19it/s]Adding requests:  52%|█████▏    | 29/56 [00:13<00:12,  2.21it/s]Adding requests:  54%|█████▎    | 30/56 [00:13<00:11,  2.22it/s]Adding requests:  55%|█████▌    | 31/56 [00:13<00:11,  2.22it/s]Adding requests:  57%|█████▋    | 32/56 [00:14<00:10,  2.23it/s]Adding requests:  59%|█████▉    | 33/56 [00:14<00:10,  2.23it/s]Adding requests:  61%|██████    | 34/56 [00:15<00:09,  2.24it/s]Adding requests:  62%|██████▎   | 35/56 [00:15<00:09,  2.25it/s]Adding requests:  64%|██████▍   | 36/56 [00:16<00:08,  2.25it/s]Adding requests:  66%|██████▌   | 37/56 [00:16<00:08,  2.24it/s]Adding requests:  68%|██████▊   | 38/56 [00:17<00:08,  2.24it/s]Adding requests:  70%|██████▉   | 39/56 [00:17<00:07,  2.24it/s]Adding requests:  71%|███████▏  | 40/56 [00:17<00:07,  2.25it/s]Adding requests:  73%|███████▎  | 41/56 [00:18<00:06,  2.25it/s]Adding requests:  75%|███████▌  | 42/56 [00:18<00:06,  2.25it/s]Adding requests:  77%|███████▋  | 43/56 [00:19<00:05,  2.25it/s]Adding requests:  79%|███████▊  | 44/56 [00:19<00:05,  2.24it/s]Adding requests:  80%|████████  | 45/56 [00:20<00:04,  2.26it/s]Adding requests:  82%|████████▏ | 46/56 [00:20<00:04,  2.27it/s]Adding requests:  84%|████████▍ | 47/56 [00:21<00:03,  2.26it/s]Adding requests:  86%|████████▌ | 48/56 [00:21<00:03,  2.27it/s]Adding requests:  88%|████████▊ | 49/56 [00:21<00:03,  2.26it/s]Adding requests:  89%|████████▉ | 50/56 [00:22<00:02,  2.20it/s]Adding requests:  91%|█████████ | 51/56 [00:22<00:02,  2.03it/s]Adding requests:  93%|█████████▎| 52/56 [00:23<00:01,  2.01it/s]Adding requests:  95%|█████████▍| 53/56 [00:24<00:01,  1.99it/s]Adding requests:  96%|█████████▋| 54/56 [00:24<00:01,  1.98it/s]Adding requests:  98%|█████████▊| 55/56 [00:24<00:00,  2.05it/s]Adding requests: 100%|██████████| 56/56 [00:25<00:00,  2.11it/s]Adding requests: 100%|██████████| 56/56 [00:25<00:00,  2.20it/s]
-Processed prompts:   0%|          | 0/56 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   2%|▏         | 1/56 [00:13<11:56, 13.03s/it, est. speed input: 28.00 toks/s, output: 1.30 toks/s]Processed prompts:   5%|▌         | 3/56 [00:20<05:15,  5.96s/it, est. speed input: 54.13 toks/s, output: 3.05 toks/s]Processed prompts:   7%|▋         | 4/56 [00:20<03:33,  4.11s/it, est. speed input: 69.95 toks/s, output: 4.32 toks/s]Processed prompts:   9%|▉         | 5/56 [00:21<02:40,  3.15s/it, est. speed input: 85.12 toks/s, output: 5.45 toks/s]Processed prompts:  11%|█         | 6/56 [00:23<02:06,  2.52s/it, est. speed input: 100.11 toks/s, output: 6.56 toks/s]Processed prompts:  14%|█▍        | 8/56 [00:24<01:24,  1.75s/it, est. speed input: 128.71 toks/s, output: 8.78 toks/s]Processed prompts:  16%|█▌        | 9/56 [00:28<01:40,  2.14s/it, est. speed input: 126.52 toks/s, output: 9.17 toks/s]Processed prompts:  18%|█▊        | 10/56 [00:29<01:33,  2.04s/it, est. speed input: 131.49 toks/s, output: 10.07 toks/s]Processed prompts:  25%|██▌       | 14/56 [00:30<00:37,  1.12it/s, est. speed input: 177.07 toks/s, output: 15.57 toks/s]Processed prompts:  30%|███       | 17/56 [00:30<00:23,  1.64it/s, est. speed input: 222.82 toks/s, output: 19.61 toks/s]Processed prompts:  32%|███▏      | 18/56 [00:31<00:21,  1.75it/s, est. speed input: 231.99 toks/s, output: 20.84 toks/s]Processed prompts:  39%|███▉      | 22/56 [00:31<00:11,  2.87it/s, est. speed input: 282.95 toks/s, output: 26.40 toks/s]Processed prompts:  45%|████▍     | 25/56 [00:32<00:08,  3.55it/s, est. speed input: 313.32 toks/s, output: 30.45 toks/s]Processed prompts:  50%|█████     | 28/56 [00:32<00:06,  4.38it/s, est. speed input: 345.16 toks/s, output: 34.57 toks/s]Processed prompts:  52%|█████▏    | 29/56 [00:32<00:06,  4.09it/s, est. speed input: 352.84 toks/s, output: 35.73 toks/s]Processed prompts:  55%|█████▌    | 31/56 [00:34<00:09,  2.70it/s, est. speed input: 367.44 toks/s, output: 37.31 toks/s]Processed prompts:  61%|██████    | 34/56 [00:35<00:07,  2.83it/s, est. speed input: 389.16 toks/s, output: 40.95 toks/s]Processed prompts:  62%|██████▎   | 35/56 [00:35<00:08,  2.52it/s, est. speed input: 392.56 toks/s, output: 41.87 toks/s]Processed prompts:  66%|██████▌   | 37/56 [00:36<00:06,  3.15it/s, est. speed input: 410.21 toks/s, output: 44.85 toks/s]Processed prompts:  70%|██████▉   | 39/56 [00:36<00:04,  3.77it/s, est. speed input: 428.98 toks/s, output: 47.81 toks/s]Processed prompts:  71%|███████▏  | 40/56 [00:36<00:04,  3.88it/s, est. speed input: 436.55 toks/s, output: 49.21 toks/s]Processed prompts:  73%|███████▎  | 41/56 [00:37<00:04,  3.38it/s, est. speed input: 441.41 toks/s, output: 50.34 toks/s]Processed prompts:  75%|███████▌  | 42/56 [00:37<00:03,  3.61it/s, est. speed input: 452.05 toks/s, output: 51.80 toks/s]Processed prompts:  77%|███████▋  | 43/56 [00:37<00:03,  4.22it/s, est. speed input: 463.72 toks/s, output: 53.41 toks/s]Processed prompts:  82%|████████▏ | 46/56 [00:37<00:01,  7.13it/s, est. speed input: 496.28 toks/s, output: 58.50 toks/s]Processed prompts:  86%|████████▌ | 48/56 [00:37<00:01,  7.13it/s, est. speed input: 513.44 toks/s, output: 61.71 toks/s]Processed prompts:  88%|████████▊ | 49/56 [00:38<00:01,  5.41it/s, est. speed input: 520.97 toks/s, output: 62.99 toks/s]Processed prompts:  93%|█████████▎| 52/56 [00:38<00:00,  5.36it/s, est. speed input: 545.47 toks/s, output: 67.87 toks/s]Processed prompts: 100%|██████████| 56/56 [00:39<00:00,  7.89it/s, est. speed input: 587.39 toks/s, output: 75.90 toks/s]Processed prompts: 100%|██████████| 56/56 [00:39<00:00,  1.43it/s, est. speed input: 587.39 toks/s, output: 75.90 toks/s]
-2025-07-09 06:01:03,988 - INFO - JSON verification enabled. Verifying outputs...
-[2025-07-09 06:01:03] [INFO] Restructuring the source JSON into the final nested format...
-2025-07-09 06:01:03,990 - INFO - Restructuring the source JSON into the final nested format...
-[2025-07-09 06:01:03] [INFO] Final JSON restructuring complete.
-2025-07-09 06:01:03,995 - INFO - Final JSON restructuring complete.
-[2025-07-09 06:01:04] [INFO] Initial generation complete.
-2025-07-09 06:01:04,032 - INFO - Initial generation complete.
-[2025-07-09 06:01:04] [INFO] Initial generation step completed (or column renamed).
-2025-07-09 06:01:04,033 - INFO - Initial generation step completed (or column renamed).
-[2025-07-09 06:01:04] [INFO] Extracting reasoning steps from initial raw output...
-2025-07-09 06:01:04,040 - INFO - Extracting reasoning steps from initial raw output...
-[2025-07-09 06:01:04] [INFO] Sample of extracted reasoning steps:
-2025-07-09 06:01:04,043 - INFO - Sample of extracted reasoning steps:
-2025-07-09 06:01:04,043 - INFO - Pre-calculating scores from source-annotated JSON...
-[2025-07-09 06:01:04] [INFO] Found 'generated_gs_json_output', renamed to 'current_gs_json_output' for self-refine loop.
-2025-07-09 06:01:04,050 - INFO - Found 'generated_gs_json_output', renamed to 'current_gs_json_output' for self-refine loop.
-[2025-07-09 06:01:04] [INFO] 
---- Self-Refine Attempt: 1/1 ---
-2025-07-09 06:01:04,050 - INFO - 
---- Self-Refine Attempt: 1/1 ---
-[2025-07-09 06:01:04] [INFO] Generating feedback analysis...
-2025-07-09 06:01:04,084 - INFO - Generating feedback analysis...
-<class 'pandas.core.frame.DataFrame'>
-Int64Index: 56 entries, 2 to 18503
-Data columns (total 20 columns):
- #   Column                            Non-Null Count  Dtype 
----  ------                            --------------  ----- 
- 0   ITEM_ID                           56 non-null     int64 
- 1   title                             56 non-null     object
- 2   description                       50 non-null     object
- 3   seller_aspects                    56 non-null     object
- 4   category_name                     56 non-null     object
- 5   CATEG_ID                          56 non-null     int64 
- 6   identify_prompt                   56 non-null     object
- 7   identify_raw_output               56 non-null     object
- 8   json_prompt_step1                 56 non-null     object
- 9   identify_json_output              56 non-null     object
- 10  json_prompt_step1_source          56 non-null     object
- 11  identify_json_source              56 non-null     object
- 12  generate_prompt                   56 non-null     object
- 13  generated_gs                      56 non-null     object
- 14  generate_gs_json_prompt           56 non-null     object
- 15  generated_gs_json_output          56 non-null     object
- 16  generate_gs_json_prompt_source    56 non-null     object
- 17  generated_gs_json_output_source   56 non-null     object
- 18  final_structured_source_json      56 non-null     object
- 19  initial_generated_gs_json_output  56 non-null     object
-dtypes: int64(2), object(18)
-memory usage: 9.2+ KB
-initial data_df we obtained None
----
-Step 1: Analyze the Title and Description
-The title mentions "paparazzi jewelry Beautiful Silver Hoops With Diamond Accents BNWT," indicating the product is a type of jewelry, specifically earrings. The description further elaborates on the details, mentioning "silver hoops" with "diamond accents," "fishhooks for easy wear," and a "secure hook closure." This confirms the product is indeed earrings, specifically hoop earrings with a luxurious touch due to the diamond accents.
-
-### Step 2: Use Seller-Provided Aspects to Refine Understanding
-The seller-provided aspects state the brand as 'Paparazzi' and the material as 'Mix Metals'. This information aligns with the description's mention of "mix metals" and reinforces the brand identity.
-
-### Step 3: Clearly Identify the Core Product
-Based on the analysis, the core product is "women's silver hoop earrings with diamond accents."
-
-### Step 4: Identify Unreliable Category and Seller-Provided Aspects and Values
-Given the information, there doesn't seem to be a direct conflict that renders any of the provided sources (Category, Seller Aspects, Title, Description) as entirely unreliable. The Category "Jewelry & Watches:Fashion Jewelry:Earrings" accurately reflects the product type. Thus, no source is deemed unreliable based on the provided data.
-
-### Step 5: Generate Relevant Aspects and Values
-Given the product type and information, the following aspects and values can be generated:
-
-- **Brand**: Paparazzi (Source: Seller Aspects, Title)
-- **Type**: Hoop Earrings (Source: Title, Description)
-- **Material**: Mix Metals (Source: Seller Aspects, Description)
-- **Metal Finish**: Silver (Source: Description)
-- **Accents**: Diamond (Source: Title, Description)
-- **Closure Type**: Hook Closure (Source: Description)
-- **Skin Safety**: Lead and Nickel-Free (Source: Description)
-- **Occasion**: Any Occasion (Source: Description)
-- **Style**: Elegant (Source: Inference (based on the description of diamond accents and silver finish))
-
-### Output
----
-aspect is Brand, current value is Paparazzi score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Mix Metals score is 2 and sources are Description, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Godefroy score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is 1504 score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Marquis score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Brittons score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Leather score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Brand, current value is KARA Lashes score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Extensions Adhesive score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 2 and sources are Title, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Cardboard score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Model, current value is ABLIHS010236862US1 score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Kids score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is Waterproof material score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Brand, current value is Free People score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Boulevard score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is 100% Cotton, Cotton, Polyester score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is Tiffany & Co. score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is Elsa Peretti 5 open hearts score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is Elsa Peretti score is 2 and sources are Title, Inference
-status is REASONABLE INFERENCE
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is Translucent Bling score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Brand, current value is Sinful Colors score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is Quick Bliss score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Department, current value is Women score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Goddess score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is GD6090 score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is KEIRA score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Sheer score is 1 and sources are Description
-status is NEED TO CHECK
-aspect is Brand, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men's score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Seiko score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Octagon Watch 1221 5040 score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is Silver, Gold score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Brand, current value is Freddy score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Cotton or Cotton Blend score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Brand, current value is PINK score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is PINK score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is 88% Recycled Polyester, 12% Elastane score is 1 and sources are Description
-status is NEED TO CHECK
-aspect is Brand, current value is Converse score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Chuck Taylor All Star score is 2 and sources are Seller Aspects, Inference
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is Converse Chuck Taylor All Star score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Department, current value is Women score is 3 and sources are Title, Seller Aspects, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Crocs score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Monterey score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 3 and sources are Title, Seller Aspects, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is Thermoplastic score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is Colosseum score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 3 and sources are Title, Seller Aspects, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is Stretch score is 2 and sources are Title, Inference
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Unbranded score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is AT-177 score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Mulberry Silk score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Brand, current value is Roberto Cavalli score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Roberto Cavalli score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Product Line, current value is Roberto Cavalli score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Department, current value is Men score is 3 and sources are Title, Seller Aspects, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is 100% Cotton score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is PureFight4U score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Boostaro score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex, Adult, Men, Women score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Elta score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is UV Facial Broad Spectrum SPF 35 score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is Elta MD Skincare score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Department, current value is Unisex score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is The North Face Purple Label score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is The North Face score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Product Line, current value is The North Face score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Department, current value is Men score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Various score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is BLK DNM score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Low Rise Bootcut score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 3 and sources are Title, Seller Aspects, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is Cotton, Polyester, Spandex score is 2 and sources are Description, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Carrington score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is CT-2010-01 score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is Luella score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Alloy score is 1 and sources are Description
-status is NEED TO CHECK
-aspect is Brand, current value is Authentic Statements Publications score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Machine Made score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is 24K Solid Yellow Gold score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Bisaer score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 3 and sources are Title, Description, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is 925 Silver score is 3 and sources are Title, Description, Seller Aspects
-status is CLEAR CONSENSUS
-aspect is Brand, current value is Ulysse Nardin score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Chronometer score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is Gunmetal score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Brand, current value is Vintage score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Cotton score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is Branded score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is Rapid Ripped Keto+ACV Gummies score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Unbranded score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is SH30/52 score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is Series 3000, 2000, 1000 score is 1 and sources are Description
-status is NEED TO CHECK
-aspect is Department, current value is Unisex Adults score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is Stainless Steel+Plastic score is 1 and sources are Description
-status is NEED TO CHECK
-aspect is Brand, current value is MC Chris score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is The Hellraiser Tour score is 2 and sources are Title, Inference
-status is REASONABLE INFERENCE
-aspect is Department, current value is Men score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Cotton score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is Durgaba score is 2 and sources are Title, Inference
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Leather score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Brand, current value is Unbranded score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is Adjusting Rod Kit score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is Metal score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Maison Martin Margiela score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Ladies score is 2 and sources are Title, Inference
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Or Paz score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is Sterling Silver score is 2 and sources are Description, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Hand Made score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Sterling Silver score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Rolex score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Handmade score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Sterling Silver, Stone score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Logoart score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Stainless Steel score is 2 and sources are Seller Aspects, Inference
-status is REASONABLE INFERENCE
-aspect is Brand, current value is PRADA score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is Triangle Logo score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Product Line, current value is Prada Tote score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Nylon/Leather score is 1 and sources are Description
-status is NEED TO CHECK
-aspect is Brand, current value is Nike score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Shox R4 score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Handmade score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Material, current value is Gemstone score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is SON OF THE CHEESE score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is SC1520-CP08 score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men's score is 2 and sources are Title, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Wool score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Brand, current value is Isatron score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is 220 score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is NYX score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Xtreme Lip Cream score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is Xtreme Lip Cream score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is LOUIS VUITTON score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is GI0372 score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is Leather score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Brand, current value is gloriajewels_03 score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is Simulated Diamond, 14k Yellow Gold Plated score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Unbranded score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Sterling Silver Plated score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Neiman Marcus score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is PORTER score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Stage 2Way Tote Bag score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women's score is 1 and sources are Category
-status is NEED TO CHECK
-aspect is Material, current value is Fabric score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Brand, current value is Just Because score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is Cotton score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Brand, current value is Unbranded score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Title, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Acrylic score is 2 and sources are Description, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Kan Herb Company score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Restore Integrity score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Adult score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is Herbal score is 2 and sources are Description, Category
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Polo Ralph Lauren score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 3 and sources are Title, Seller Aspects, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is Cotton score is 2 and sources are Description, Seller Aspects
-status is REASONABLE INFERENCE
-Adding requests:   0%|          | 0/56 [00:00<?, ?it/s]Adding requests:  25%|██▌       | 14/56 [00:00<00:00, 133.11it/s]Adding requests:  50%|█████     | 28/56 [00:00<00:00, 136.48it/s]Adding requests:  77%|███████▋  | 43/56 [00:00<00:00, 138.45it/s]Adding requests: 100%|██████████| 56/56 [00:00<00:00, 125.58it/s]
-Processed prompts:   0%|          | 0/56 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   2%|▏         | 1/56 [00:35<32:12, 35.13s/it, est. speed input: 93.71 toks/s, output: 16.60 toks/s]Processed prompts:   4%|▎         | 2/56 [00:41<16:12, 18.00s/it, est. speed input: 157.68 toks/s, output: 31.64 toks/s]Processed prompts:   5%|▌         | 3/56 [00:42<09:02, 10.24s/it, est. speed input: 233.80 toks/s, output: 48.47 toks/s]Processed prompts:   7%|▋         | 4/56 [00:44<06:00,  6.94s/it, est. speed input: 299.26 toks/s, output: 64.21 toks/s]Processed prompts:   9%|▉         | 5/56 [00:44<03:49,  4.49s/it, est. speed input: 372.55 toks/s, output: 81.80 toks/s]Processed prompts:  11%|█         | 6/56 [00:44<02:38,  3.16s/it, est. speed input: 436.15 toks/s, output: 98.62 toks/s]Processed prompts:  12%|█▎        | 7/56 [00:45<01:53,  2.32s/it, est. speed input: 502.12 toks/s, output: 115.28 toks/s]Processed prompts:  16%|█▌        | 9/56 [00:46<01:09,  1.47s/it, est. speed input: 631.87 toks/s, output: 147.99 toks/s]Processed prompts:  20%|█▉        | 11/56 [00:46<00:42,  1.07it/s, est. speed input: 785.20 toks/s, output: 182.97 toks/s]Processed prompts:  21%|██▏       | 12/56 [00:47<00:35,  1.25it/s, est. speed input: 849.73 toks/s, output: 199.74 toks/s]Processed prompts:  25%|██▌       | 14/56 [00:47<00:25,  1.62it/s, est. speed input: 978.01 toks/s, output: 233.04 toks/s]Processed prompts:  27%|██▋       | 15/56 [00:48<00:24,  1.70it/s, est. speed input: 1037.09 toks/s, output: 248.95 toks/s]Processed prompts:  29%|██▊       | 16/56 [00:48<00:19,  2.08it/s, est. speed input: 1104.33 toks/s, output: 266.49 toks/s]Processed prompts:  34%|███▍      | 19/56 [00:48<00:09,  3.89it/s, est. speed input: 1331.14 toks/s, output: 320.66 toks/s]Processed prompts:  38%|███▊      | 21/56 [00:48<00:07,  4.49it/s, est. speed input: 1460.21 toks/s, output: 355.22 toks/s]Processed prompts:  39%|███▉      | 22/56 [00:49<00:10,  3.15it/s, est. speed input: 1506.60 toks/s, output: 368.46 toks/s]Processed prompts:  45%|████▍     | 25/56 [00:49<00:06,  5.11it/s, est. speed input: 1731.07 toks/s, output: 422.74 toks/s]Processed prompts:  48%|████▊     | 27/56 [00:49<00:04,  6.13it/s, est. speed input: 1873.30 toks/s, output: 458.24 toks/s]Processed prompts:  52%|█████▏    | 29/56 [00:50<00:04,  5.67it/s, est. speed input: 1990.96 toks/s, output: 491.57 toks/s]Processed prompts:  55%|█████▌    | 31/56 [00:51<00:08,  3.00it/s, est. speed input: 2062.47 toks/s, output: 515.24 toks/s]Processed prompts:  59%|█████▉    | 33/56 [00:51<00:05,  4.01it/s, est. speed input: 2189.50 toks/s, output: 551.97 toks/s]Processed prompts:  62%|██████▎   | 35/56 [00:52<00:05,  4.08it/s, est. speed input: 2312.94 toks/s, output: 585.00 toks/s]Processed prompts:  64%|██████▍   | 36/56 [00:52<00:04,  4.37it/s, est. speed input: 2369.37 toks/s, output: 602.31 toks/s]Processed prompts:  68%|██████▊   | 38/56 [00:53<00:04,  3.79it/s, est. speed input: 2477.03 toks/s, output: 632.72 toks/s]Processed prompts:  70%|██████▉   | 39/56 [00:53<00:04,  3.82it/s, est. speed input: 2526.61 toks/s, output: 648.92 toks/s]Processed prompts:  71%|███████▏  | 40/56 [00:53<00:03,  4.09it/s, est. speed input: 2588.59 toks/s, output: 666.00 toks/s]Processed prompts:  73%|███████▎  | 41/56 [00:53<00:04,  3.60it/s, est. speed input: 2632.49 toks/s, output: 680.61 toks/s]Processed prompts:  77%|███████▋  | 43/56 [00:54<00:03,  4.13it/s, est. speed input: 2747.29 toks/s, output: 714.62 toks/s]Processed prompts:  80%|████████  | 45/56 [00:54<00:02,  5.40it/s, est. speed input: 2875.63 toks/s, output: 751.31 toks/s]Processed prompts:  82%|████████▏ | 46/56 [00:54<00:01,  5.95it/s, est. speed input: 2933.22 toks/s, output: 769.43 toks/s]Processed prompts:  84%|████████▍ | 47/56 [00:54<00:01,  5.09it/s, est. speed input: 2982.91 toks/s, output: 784.98 toks/s]Processed prompts:  89%|████████▉ | 50/56 [00:56<00:01,  3.42it/s, est. speed input: 3118.53 toks/s, output: 827.00 toks/s]Processed prompts:  91%|█████████ | 51/56 [00:56<00:01,  3.15it/s, est. speed input: 3156.11 toks/s, output: 840.94 toks/s]Processed prompts:  93%|█████████▎| 52/56 [00:56<00:01,  3.29it/s, est. speed input: 3217.78 toks/s, output: 857.40 toks/s]Processed prompts:  95%|█████████▍| 53/56 [00:57<00:01,  2.90it/s, est. speed input: 3248.26 toks/s, output: 870.62 toks/s]Processed prompts:  96%|█████████▋| 54/56 [00:58<00:00,  2.14it/s, est. speed input: 3252.08 toks/s, output: 878.73 toks/s]Processed prompts:  98%|█████████▊| 55/56 [00:58<00:00,  1.83it/s, est. speed input: 3273.72 toks/s, output: 888.20 toks/s]Processed prompts: 100%|██████████| 56/56 [00:59<00:00,  1.85it/s, est. speed input: 3303.65 toks/s, output: 901.39 toks/s]Processed prompts: 100%|██████████| 56/56 [00:59<00:00,  1.06s/it, est. speed input: 3303.65 toks/s, output: 901.39 toks/s]
-[2025-07-09 06:02:03] [INFO] Feedback analysis complete.
-2025-07-09 06:02:03,834 - INFO - Feedback analysis complete.
-[2025-07-09 06:02:03] [INFO] Step 2b: Synthesizing actionable advice from analysis...
-2025-07-09 06:02:03,834 - INFO - Step 2b: Synthesizing actionable advice from analysis...
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Inference, Category
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Description, Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Inference, Category
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Title, Description
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Inference, Category
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Title, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Inference
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 2 and sources are Title, Inference
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Inference, Category
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Inference
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Inference
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Description
-status is MISSING
-aspect is Brand, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Inference
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Inference
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Description
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 2 and sources are Seller Aspects, Inference
-status is MISSING
-aspect is Product Line, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Department, current value is None score is 3 and sources are Title, Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 3 and sources are Title, Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 3 and sources are Title, Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Title, Inference
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Department, current value is None score is 3 and sources are Title, Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Product Line, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 3 and sources are Title, Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Description, Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 2 and sources are Title, Description
-status is MISSING
-aspect is Product Line, current value is None score is 2 and sources are Title, Description
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Inference, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Description
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Inference, Category
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Title, Description
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 3 and sources are Title, Description, Category
-status is MISSING
-aspect is Material, current value is None score is 3 and sources are Title, Description, Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Inference
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 2 and sources are Title, Description
-status is MISSING
-aspect is Product Line, current value is None score is 1 and sources are Description
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Inference
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Description
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 2 and sources are Title, Inference
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Inference
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Inference
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Title, Description
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Title, Inference
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Inference
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Description, Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Inference, Category
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Inference, Category
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Inference, Category
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Inference, Category
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Seller Aspects, Inference
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Description
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Title, Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Inference, Category
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Product Line, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Inference, Category
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Title, Description
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Inference, Category
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Title, Description
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 2 and sources are Title, Description
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Category
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Inference
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Inference
-status is MISSING
-aspect is Material, current value is None score is 1 and sources are Inference
-status is MISSING
-aspect is Brand, current value is None score is 1 and sources are Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 2 and sources are Title, Category
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Description, Seller Aspects
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 1 and sources are Title
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 1 and sources are Inference
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Description, Category
-status is MISSING
-aspect is Brand, current value is None score is 2 and sources are Title, Seller Aspects
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 3 and sources are Title, Seller Aspects, Category
-status is MISSING
-aspect is Material, current value is None score is 2 and sources are Description, Seller Aspects
-status is MISSING
-Adding requests:   0%|          | 0/56 [00:00<?, ?it/s]Adding requests:  55%|█████▌    | 31/56 [00:00<00:00, 304.87it/s]Adding requests: 100%|██████████| 56/56 [00:00<00:00, 324.99it/s]
-Processed prompts:   0%|          | 0/56 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   2%|▏         | 1/56 [00:10<09:53, 10.79s/it, est. speed input: 146.01 toks/s, output: 8.99 toks/s]Processed prompts:   4%|▎         | 2/56 [00:11<04:12,  4.67s/it, est. speed input: 309.70 toks/s, output: 18.33 toks/s]Processed prompts:   9%|▉         | 5/56 [00:11<01:12,  1.41s/it, est. speed input: 710.91 toks/s, output: 47.12 toks/s]Processed prompts:  12%|█▎        | 7/56 [00:11<00:43,  1.12it/s, est. speed input: 970.85 toks/s, output: 66.88 toks/s]Processed prompts:  16%|█▌        | 9/56 [00:11<00:27,  1.69it/s, est. speed input: 1241.60 toks/s, output: 87.46 toks/s]Processed prompts:  23%|██▎       | 13/56 [00:12<00:13,  3.23it/s, est. speed input: 1734.34 toks/s, output: 129.67 toks/s]Processed prompts:  27%|██▋       | 15/56 [00:12<00:10,  3.97it/s, est. speed input: 1998.04 toks/s, output: 149.85 toks/s]Processed prompts:  30%|███       | 17/56 [00:12<00:07,  4.90it/s, est. speed input: 2248.10 toks/s, output: 171.00 toks/s]Processed prompts:  36%|███▌      | 20/56 [00:12<00:05,  6.60it/s, est. speed input: 2610.55 toks/s, output: 203.34 toks/s]Processed prompts:  39%|███▉      | 22/56 [00:12<00:04,  7.83it/s, est. speed input: 2862.26 toks/s, output: 225.37 toks/s]Processed prompts:  46%|████▋     | 26/56 [00:12<00:02, 11.64it/s, est. speed input: 3298.19 toks/s, output: 271.77 toks/s]Processed prompts:  52%|█████▏    | 29/56 [00:13<00:02, 12.41it/s, est. speed input: 3627.55 toks/s, output: 304.75 toks/s]Processed prompts:  55%|█████▌    | 31/56 [00:13<00:02, 10.61it/s, est. speed input: 3784.78 toks/s, output: 324.10 toks/s]Processed prompts:  59%|█████▉    | 33/56 [00:13<00:02, 10.88it/s, est. speed input: 3966.22 toks/s, output: 346.19 toks/s]Processed prompts:  62%|██████▎   | 35/56 [00:13<00:01, 11.50it/s, est. speed input: 4158.01 toks/s, output: 369.24 toks/s]Processed prompts:  66%|██████▌   | 37/56 [00:13<00:01, 11.64it/s, est. speed input: 4347.56 toks/s, output: 391.81 toks/s]Processed prompts:  70%|██████▉   | 39/56 [00:14<00:01, 10.32it/s, est. speed input: 4495.37 toks/s, output: 412.57 toks/s]Processed prompts:  73%|███████▎  | 41/56 [00:14<00:01,  9.99it/s, est. speed input: 4645.91 toks/s, output: 435.04 toks/s]Processed prompts:  77%|███████▋  | 43/56 [00:14<00:01, 10.67it/s, est. speed input: 4812.68 toks/s, output: 459.29 toks/s]Processed prompts:  80%|████████  | 45/56 [00:14<00:01,  7.72it/s, est. speed input: 4912.17 toks/s, output: 476.50 toks/s]Processed prompts:  84%|████████▍ | 47/56 [00:15<00:01,  7.07it/s, est. speed input: 5013.67 toks/s, output: 496.78 toks/s]Processed prompts:  89%|████████▉ | 50/56 [00:15<00:00,  6.23it/s, est. speed input: 5131.92 toks/s, output: 526.07 toks/s]Processed prompts:  91%|█████████ | 51/56 [00:16<00:00,  5.94it/s, est. speed input: 5172.65 toks/s, output: 536.07 toks/s]Processed prompts:  95%|█████████▍| 53/56 [00:16<00:00,  4.84it/s, est. speed input: 5195.79 toks/s, output: 551.28 toks/s]Processed prompts:  96%|█████████▋| 54/56 [00:16<00:00,  4.24it/s, est. speed input: 5196.05 toks/s, output: 557.51 toks/s]Processed prompts:  98%|█████████▊| 55/56 [00:17<00:00,  4.13it/s, est. speed input: 5228.64 toks/s, output: 567.49 toks/s]Processed prompts: 100%|██████████| 56/56 [00:17<00:00,  3.04it/s, est. speed input: 5148.48 toks/s, output: 567.00 toks/s]Processed prompts: 100%|██████████| 56/56 [00:17<00:00,  3.13it/s, est. speed input: 5148.48 toks/s, output: 567.00 toks/s]
-[2025-07-09 06:02:21] [INFO] Actionable advice synthesis complete.
-2025-07-09 06:02:21,943 - INFO - Actionable advice synthesis complete.
-[2025-07-09 06:02:22] [INFO] Generating refined output...
-2025-07-09 06:02:22,093 - INFO - Generating refined output...
-aspect is Brand, current value is Paparazzi score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Mix Metals score is 2 and sources are Description, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Godefroy score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is 1504 score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Marquis score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Brittons score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Leather score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Brand, current value is KARA Lashes score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Extensions Adhesive score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 2 and sources are Title, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Cardboard score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Model, current value is ABLIHS010236862US1 score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Kids score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is Waterproof material score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Brand, current value is Free People score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Boulevard score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is 100% Cotton, Cotton, Polyester score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is Tiffany & Co. score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is Elsa Peretti 5 open hearts score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is Elsa Peretti score is 2 and sources are Title, Inference
-status is REASONABLE INFERENCE
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is Translucent Bling score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Brand, current value is Sinful Colors score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is Quick Bliss score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Department, current value is Women score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Goddess score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is GD6090 score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is KEIRA score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Sheer score is 1 and sources are Description
-status is NEED TO CHECK
-aspect is Brand, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men's score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Seiko score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Octagon Watch 1221 5040 score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is Silver, Gold score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Brand, current value is Freddy score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Cotton or Cotton Blend score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Brand, current value is PINK score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is PINK score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is 88% Recycled Polyester, 12% Elastane score is 1 and sources are Description
-status is NEED TO CHECK
-aspect is Brand, current value is Converse score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Chuck Taylor All Star score is 2 and sources are Seller Aspects, Inference
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is Converse Chuck Taylor All Star score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Department, current value is Women score is 3 and sources are Title, Seller Aspects, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Crocs score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Monterey score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 3 and sources are Title, Seller Aspects, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is Thermoplastic score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is Colosseum score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 3 and sources are Title, Seller Aspects, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is Stretch score is 2 and sources are Title, Inference
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Unbranded score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is AT-177 score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Mulberry Silk score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Brand, current value is Roberto Cavalli score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Roberto Cavalli score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Product Line, current value is Roberto Cavalli score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Department, current value is Men score is 3 and sources are Title, Seller Aspects, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is 100% Cotton score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is PureFight4U score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Boostaro score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex, Adult, Men, Women score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Elta score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is UV Facial Broad Spectrum SPF 35 score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is Elta MD Skincare score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Department, current value is Unisex score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is The North Face Purple Label score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is The North Face score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Product Line, current value is The North Face score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Department, current value is Men score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Various score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is BLK DNM score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Low Rise Bootcut score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 3 and sources are Title, Seller Aspects, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is Cotton, Polyester, Spandex score is 2 and sources are Description, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Carrington score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is CT-2010-01 score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is Luella score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Alloy score is 1 and sources are Description
-status is NEED TO CHECK
-aspect is Brand, current value is Authentic Statements Publications score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Machine Made score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is 24K Solid Yellow Gold score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Bisaer score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 3 and sources are Title, Description, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is 925 Silver score is 3 and sources are Title, Description, Seller Aspects
-status is CLEAR CONSENSUS
-aspect is Brand, current value is Ulysse Nardin score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Chronometer score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is Gunmetal score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Brand, current value is Vintage score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Cotton score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is Branded score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is Rapid Ripped Keto+ACV Gummies score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Unbranded score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is SH30/52 score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is Series 3000, 2000, 1000 score is 1 and sources are Description
-status is NEED TO CHECK
-aspect is Department, current value is Unisex Adults score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is Stainless Steel+Plastic score is 1 and sources are Description
-status is NEED TO CHECK
-aspect is Brand, current value is MC Chris score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is The Hellraiser Tour score is 2 and sources are Title, Inference
-status is REASONABLE INFERENCE
-aspect is Department, current value is Men score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Cotton score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Brand, current value is Durgaba score is 2 and sources are Title, Inference
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Leather score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Brand, current value is Unbranded score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is Adjusting Rod Kit score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is Metal score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Maison Martin Margiela score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Ladies score is 2 and sources are Title, Inference
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Or Paz score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is Sterling Silver score is 2 and sources are Description, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Hand Made score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Sterling Silver score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Rolex score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Handmade score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Sterling Silver, Stone score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Logoart score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Stainless Steel score is 2 and sources are Seller Aspects, Inference
-status is REASONABLE INFERENCE
-aspect is Brand, current value is PRADA score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is Triangle Logo score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Product Line, current value is Prada Tote score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Nylon/Leather score is 1 and sources are Description
-status is NEED TO CHECK
-aspect is Brand, current value is Nike score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Shox R4 score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is Handmade score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Material, current value is Gemstone score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is SON OF THE CHEESE score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is SC1520-CP08 score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men's score is 2 and sources are Title, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Wool score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Brand, current value is Isatron score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is 220 score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is NYX score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Xtreme Lip Cream score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is Xtreme Lip Cream score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Department, current value is Women score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is LOUIS VUITTON score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is GI0372 score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is Leather score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Brand, current value is gloriajewels_03 score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Material, current value is Simulated Diamond, 14k Yellow Gold Plated score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Unbranded score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 2 and sources are Inference, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Sterling Silver Plated score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Neiman Marcus score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Seller Aspects, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Brand, current value is PORTER score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Stage 2Way Tote Bag score is 2 and sources are Title, Description
-status is REASONABLE INFERENCE
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women's score is 1 and sources are Category
-status is NEED TO CHECK
-aspect is Material, current value is Fabric score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Brand, current value is Just Because score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Unisex Adults score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is Cotton score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Brand, current value is Unbranded score is 1 and sources are Seller Aspects
-status is NEED TO CHECK
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Women score is 2 and sources are Title, Category
-status is REASONABLE INFERENCE
-aspect is Material, current value is Acrylic score is 2 and sources are Description, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Kan Herb Company score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is Restore Integrity score is 1 and sources are Title
-status is NEED TO CHECK
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Adult score is 1 and sources are Inference
-status is NEED TO CHECK
-aspect is Material, current value is Herbal score is 2 and sources are Description, Category
-status is REASONABLE INFERENCE
-aspect is Brand, current value is Polo Ralph Lauren score is 2 and sources are Title, Seller Aspects
-status is REASONABLE INFERENCE
-aspect is Model, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Product Line, current value is None score is 0 and sources are 
-status is MISSING
-aspect is Department, current value is Men score is 3 and sources are Title, Seller Aspects, Category
-status is CLEAR CONSENSUS
-aspect is Material, current value is Cotton score is 2 and sources are Description, Seller Aspects
-status is REASONABLE INFERENCE
-Adding requests:   0%|          | 0/56 [00:00<?, ?it/s]Adding requests:   2%|▏         | 1/56 [00:00<00:30,  1.82it/s]Adding requests:   4%|▎         | 2/56 [00:01<00:28,  1.87it/s]Adding requests:   5%|▌         | 3/56 [00:01<00:27,  1.90it/s]Adding requests:   7%|▋         | 4/56 [00:02<00:26,  1.95it/s]Adding requests:   9%|▉         | 5/56 [00:02<00:25,  1.97it/s]Adding requests:  11%|█         | 6/56 [00:03<00:25,  1.93it/s]Adding requests:  12%|█▎        | 7/56 [00:03<00:24,  1.97it/s]Adding requests:  14%|█▍        | 8/56 [00:04<00:24,  1.98it/s]Adding requests:  16%|█▌        | 9/56 [00:04<00:23,  1.97it/s]Adding requests:  18%|█▊        | 10/56 [00:05<00:23,  1.98it/s]Adding requests:  20%|█▉        | 11/56 [00:05<00:21,  2.08it/s]Adding requests:  21%|██▏       | 12/56 [00:05<00:20,  2.15it/s]Adding requests:  23%|██▎       | 13/56 [00:06<00:19,  2.19it/s]Adding requests:  25%|██▌       | 14/56 [00:06<00:18,  2.22it/s]Adding requests:  27%|██▋       | 15/56 [00:07<00:18,  2.24it/s]Adding requests:  29%|██▊       | 16/56 [00:07<00:17,  2.26it/s]Adding requests:  30%|███       | 17/56 [00:08<00:17,  2.28it/s]Adding requests:  32%|███▏      | 18/56 [00:08<00:16,  2.29it/s]Adding requests:  34%|███▍      | 19/56 [00:09<00:16,  2.30it/s]Adding requests:  36%|███▌      | 20/56 [00:09<00:15,  2.30it/s]Adding requests:  38%|███▊      | 21/56 [00:09<00:15,  2.29it/s]Adding requests:  39%|███▉      | 22/56 [00:10<00:15,  2.19it/s]Adding requests:  41%|████      | 23/56 [00:10<00:15,  2.09it/s]Adding requests:  43%|████▎     | 24/56 [00:11<00:15,  2.06it/s]Adding requests:  45%|████▍     | 25/56 [00:11<00:15,  1.95it/s]Adding requests:  46%|████▋     | 26/56 [00:12<00:15,  1.96it/s]Adding requests:  48%|████▊     | 27/56 [00:13<00:14,  1.97it/s]Adding requests:  50%|█████     | 28/56 [00:13<00:14,  1.98it/s]Adding requests:  52%|█████▏    | 29/56 [00:13<00:13,  2.07it/s]Adding requests:  54%|█████▎    | 30/56 [00:14<00:12,  2.12it/s]Adding requests:  55%|█████▌    | 31/56 [00:14<00:12,  2.03it/s]Adding requests:  57%|█████▋    | 32/56 [00:15<00:11,  2.06it/s]Adding requests:  59%|█████▉    | 33/56 [00:15<00:11,  2.03it/s]Adding requests:  61%|██████    | 34/56 [00:16<00:11,  2.00it/s]Adding requests:  62%|██████▎   | 35/56 [00:16<00:10,  2.06it/s]Adding requests:  64%|██████▍   | 36/56 [00:17<00:09,  2.11it/s]Adding requests:  66%|██████▌   | 37/56 [00:17<00:09,  2.09it/s]Adding requests:  68%|██████▊   | 38/56 [00:18<00:08,  2.03it/s]Adding requests:  70%|██████▉   | 39/56 [00:18<00:08,  2.02it/s]Adding requests:  71%|███████▏  | 40/56 [00:19<00:08,  1.95it/s]Adding requests:  73%|███████▎  | 41/56 [00:19<00:07,  1.96it/s]Adding requests:  75%|███████▌  | 42/56 [00:20<00:07,  1.96it/s]Adding requests:  77%|███████▋  | 43/56 [00:20<00:06,  1.96it/s]Adding requests:  79%|███████▊  | 44/56 [00:21<00:06,  1.97it/s]Adding requests:  80%|████████  | 45/56 [00:21<00:05,  2.05it/s]Adding requests:  82%|████████▏ | 46/56 [00:22<00:04,  2.12it/s]Adding requests:  84%|████████▍ | 47/56 [00:22<00:04,  2.15it/s]Adding requests:  86%|████████▌ | 48/56 [00:23<00:03,  2.19it/s]Adding requests:  88%|████████▊ | 49/56 [00:23<00:03,  2.20it/s]Adding requests:  89%|████████▉ | 50/56 [00:24<00:02,  2.22it/s]Adding requests:  91%|█████████ | 51/56 [00:24<00:02,  2.19it/s]Adding requests:  93%|█████████▎| 52/56 [00:25<00:01,  2.10it/s]Adding requests:  95%|█████████▍| 53/56 [00:25<00:01,  2.07it/s]Adding requests:  96%|█████████▋| 54/56 [00:26<00:00,  2.04it/s]Adding requests:  98%|█████████▊| 55/56 [00:26<00:00,  2.05it/s]Adding requests: 100%|██████████| 56/56 [00:27<00:00,  2.05it/s]Adding requests: 100%|██████████| 56/56 [00:27<00:00,  2.07it/s]
-Processed prompts:   0%|          | 0/56 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   2%|▏         | 1/56 [00:21<19:23, 21.16s/it, est. speed input: 73.81 toks/s, output: 1.23 toks/s]Processed prompts:   4%|▎         | 2/56 [00:21<08:07,  9.04s/it, est. speed input: 137.86 toks/s, output: 2.44 toks/s]Processed prompts:   7%|▋         | 4/56 [00:22<03:11,  3.68s/it, est. speed input: 259.20 toks/s, output: 4.80 toks/s]Processed prompts:  12%|█▎        | 7/56 [00:23<01:21,  1.66s/it, est. speed input: 450.98 toks/s, output: 8.51 toks/s]Processed prompts:  14%|█▍        | 8/56 [00:23<01:07,  1.40s/it, est. speed input: 505.12 toks/s, output: 9.66 toks/s]Processed prompts:  20%|█▉        | 11/56 [00:23<00:35,  1.27it/s, est. speed input: 687.91 toks/s, output: 13.42 toks/s]Processed prompts:  29%|██▊       | 16/56 [00:24<00:16,  2.49it/s, est. speed input: 1030.12 toks/s, output: 19.89 toks/s]Processed prompts:  45%|████▍     | 25/56 [00:24<00:05,  5.51it/s, est. speed input: 1661.99 toks/s, output: 31.91 toks/s]Processed prompts:  52%|█████▏    | 29/56 [00:24<00:03,  6.75it/s, est. speed input: 1913.24 toks/s, output: 37.16 toks/s]Processed prompts:  61%|██████    | 34/56 [00:24<00:02,  9.10it/s, est. speed input: 2284.07 toks/s, output: 44.01 toks/s]Processed prompts:  71%|███████▏  | 40/56 [00:24<00:01, 12.73it/s, est. speed input: 2680.93 toks/s, output: 52.46 toks/s]Processed prompts:  79%|███████▊  | 44/56 [00:25<00:00, 13.03it/s, est. speed input: 2933.05 toks/s, output: 57.80 toks/s]Processed prompts:  88%|████████▊ | 49/56 [00:25<00:00, 16.34it/s, est. speed input: 3269.64 toks/s, output: 65.37 toks/s]Processed prompts:  95%|█████████▍| 53/56 [00:25<00:00, 18.52it/s, est. speed input: 3529.30 toks/s, output: 71.56 toks/s]Processed prompts: 100%|██████████| 56/56 [00:25<00:00,  2.19it/s, est. speed input: 3777.61 toks/s, output: 76.57 toks/s]
-2025-07-09 06:03:14,732 - INFO - JSON verification enabled. Verifying outputs...
-[2025-07-09 06:03:14] [INFO] Refinement generation complete.
-2025-07-09 06:03:14,733 - INFO - Refinement generation complete.
-[2025-07-09 06:03:14] [INFO] Saving final self-refined outputs to: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/generated_data/self_refine/FASHION_1_Llama-3.3-70B-Instruct_seller_tags_ums_def_ums_exps_des.pickle
-2025-07-09 06:03:14,760 - INFO - Saving final self-refined outputs to: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/generated_data/self_refine/FASHION_1_Llama-3.3-70B-Instruct_seller_tags_ums_def_ums_exps_des.pickle
-[2025-07-09 06:03:14] [INFO] Also saved CSV to: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_def_ums_exps_des/20250709_055531_Llama-3.3-70B-Instruct/sr_final.csv
-2025-07-09 06:03:14,784 - INFO - Also saved CSV to: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_def_ums_exps_des/20250709_055531_Llama-3.3-70B-Instruct/sr_final.csv
-[2025-07-09 06:03:14] [INFO] Self-Refine process completed.
-2025-07-09 06:03:14,785 - INFO - Self-Refine process completed.
-DataFrame saved to /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/generated_data/self_refine/FASHION_1_Llama-3.3-70B-Instruct_seller_tags_ums_def_ums_exps_des.pickle
-INFO 07-09 06:03:14 [multiproc_worker_utils.py:138] Terminating local vLLM worker processes
-[1;36m(VllmWorkerProcess pid=680644)[0;0m INFO 07-09 06:03:14 [multiproc_worker_utils.py:260] Worker exiting
-[rank0]:[W709 06:03:16.565586394 ProcessGroupNCCL.cpp:1476] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
-/opt/conda/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 1 leaked shared_memory objects to clean up at shutdown
-  warnings.warn('resource_tracker: There appear to be %d '
