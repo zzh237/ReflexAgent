@@ -1,0 +1,208 @@
+INFO 06-21 18:23:30 [__init__.py:244] Automatically detected platform cuda.
+2025-06-21 18:23:33,884 - INFO - Starting Self-Refine Process...
+2025-06-21 18:23:34,264 - INFO - Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags/20250621_182319_Llama-3.3-70B-Instruct
+2025-06-21 18:23:34,264 - INFO - Loading base data and aspect definitions...
+2025-06-21 18:23:38,597 - INFO - Loaded 944 category definitions.
+2025-06-21 18:23:38,599 - INFO - Debug mode: processing 2 samples.
+2025-06-21 18:23:38,599 - INFO - Loading LLM: /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct (Llama-3.3-70B-Instruct)
+[GPU 0] Available memory: 139.55 GiB / 140.06 GiB
+[GPU 1] Available memory: 139.55 GiB / 140.06 GiB
+check seller aspects         ITEM_ID  ...                                     seller_aspects
+0  316742313271  ...  {'Brand': 'Does Not Apply', 'EAN': 'Does Not A...
+
+[1 rows x 16 columns]
+Transformation complete. Created nested dictionary with 944 categories.
+{'Department': 'Gender and/or age grouping characterized by the category', 'Product Line': 'Manufacturer collection or collaboration that the product belongs to', 'Model': 'Brand or manufacturer’s specific name used for the product, characterized by brand followed by model name', 'Brand': 'Name of the brand, designer, or artist that produces the product. This may be the same or different from the manufacturer.', 'Material': ''}
+INFO 06-21 18:23:51 [config.py:823] This model supports multiple tasks: {'score', 'reward', 'classify', 'embed', 'generate'}. Defaulting to 'generate'.
+INFO 06-21 18:23:51 [config.py:3268] Downcasting torch.float32 to torch.bfloat16.
+WARNING 06-21 18:23:51 [arg_utils.py:1642] --guided-decoding-backend=outlines is not supported by the V1 Engine. Falling back to V0. 
+INFO 06-21 18:23:51 [config.py:1946] Defaulting to use mp for distributed inference
+INFO 06-21 18:23:51 [llm_engine.py:230] Initializing a V0 LLM engine (v0.9.1) with config: model='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct', speculative_config=None, tokenizer='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config={}, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(backend='outlines', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=False, use_async_output_proc=True, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":[],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"use_cudagraph":true,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"max_capture_size":256,"local_cache_dir":null}, use_cached_outputs=False, 
+WARNING 06-21 18:23:52 [utils.py:2597] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 06-21 18:23:52 [multiproc_worker_utils.py:307] Reducing Torch parallelism from 112 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+INFO 06-21 18:23:53 [cuda.py:327] Using Flash Attention backend.
+WARNING 06-21 18:23:53 [env_override.py:17] NCCL_CUMEM_ENABLE is set to 0, skipping override. This may increase memory overhead with cudagraph+allreduce: https://github.com/NVIDIA/nccl/issues/1234
+/opt/conda/lib/python3.9/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+INFO 06-21 18:24:02 [__init__.py:244] Automatically detected platform cuda.
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:24:05 [multiproc_worker_utils.py:226] Worker ready; awaiting tasks
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:24:07 [cuda.py:327] Using Flash Attention backend.
+INFO 06-21 18:24:07 [utils.py:1126] Found nccl from library libnccl.so.2
+INFO 06-21 18:24:07 [pynccl.py:70] vLLM is using nccl==2.26.2
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:24:07 [utils.py:1126] Found nccl from library libnccl.so.2
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:24:07 [pynccl.py:70] vLLM is using nccl==2.26.2
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:24:08 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
+INFO 06-21 18:24:08 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
+INFO 06-21 18:24:08 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[1], buffer_handle=(1, 4194304, 6, 'psm_167d7bcb'), local_subscribe_addr='ipc:///tmp/1139a80c-9ea8-4d5a-a46f-0681d9bce533', remote_subscribe_addr=None, remote_addr_ipv6=False)
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:24:08 [parallel_state.py:1065] rank 1 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 1, EP rank 1
+INFO 06-21 18:24:08 [parallel_state.py:1065] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+INFO 06-21 18:24:08 [model_runner.py:1171] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct...
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:24:08 [model_runner.py:1171] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct...
+Loading safetensors checkpoint shards:   0% Completed | 0/62 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:   2% Completed | 1/62 [00:01<01:01,  1.01s/it]
+Loading safetensors checkpoint shards:   3% Completed | 2/62 [00:02<01:04,  1.07s/it]
+Loading safetensors checkpoint shards:   5% Completed | 3/62 [00:03<00:59,  1.01s/it]
+Loading safetensors checkpoint shards:   6% Completed | 4/62 [00:04<00:59,  1.02s/it]
+Loading safetensors checkpoint shards:   8% Completed | 5/62 [00:05<00:57,  1.00s/it]
+Loading safetensors checkpoint shards:  10% Completed | 6/62 [00:06<00:55,  1.01it/s]
+Loading safetensors checkpoint shards:  11% Completed | 7/62 [00:07<00:55,  1.01s/it]
+Loading safetensors checkpoint shards:  13% Completed | 8/62 [00:07<00:52,  1.02it/s]
+Loading safetensors checkpoint shards:  15% Completed | 9/62 [00:08<00:50,  1.06it/s]
+Loading safetensors checkpoint shards:  16% Completed | 10/62 [00:09<00:50,  1.03it/s]
+Loading safetensors checkpoint shards:  18% Completed | 11/62 [00:10<00:48,  1.05it/s]
+Loading safetensors checkpoint shards:  19% Completed | 12/62 [00:11<00:46,  1.07it/s]
+Loading safetensors checkpoint shards:  21% Completed | 13/62 [00:12<00:47,  1.02it/s]
+Loading safetensors checkpoint shards:  23% Completed | 14/62 [00:13<00:46,  1.02it/s]
+Loading safetensors checkpoint shards:  24% Completed | 15/62 [00:14<00:44,  1.05it/s]
+Loading safetensors checkpoint shards:  26% Completed | 16/62 [00:15<00:44,  1.03it/s]
+Loading safetensors checkpoint shards:  27% Completed | 17/62 [00:16<00:43,  1.03it/s]
+Loading safetensors checkpoint shards:  29% Completed | 18/62 [00:17<00:42,  1.03it/s]
+Loading safetensors checkpoint shards:  31% Completed | 19/62 [00:18<00:43,  1.02s/it]
+Loading safetensors checkpoint shards:  32% Completed | 20/62 [00:19<00:41,  1.01it/s]
+Loading safetensors checkpoint shards:  34% Completed | 21/62 [00:20<00:39,  1.05it/s]
+Loading safetensors checkpoint shards:  35% Completed | 22/62 [00:21<00:39,  1.02it/s]
+Loading safetensors checkpoint shards:  37% Completed | 23/62 [00:22<00:38,  1.01it/s]
+Loading safetensors checkpoint shards:  39% Completed | 24/62 [00:23<00:38,  1.02s/it]
+Loading safetensors checkpoint shards:  40% Completed | 25/62 [00:24<00:40,  1.10s/it]
+Loading safetensors checkpoint shards:  42% Completed | 26/62 [00:25<00:38,  1.08s/it]
+Loading safetensors checkpoint shards:  44% Completed | 27/62 [00:26<00:36,  1.04s/it]
+Loading safetensors checkpoint shards:  45% Completed | 28/62 [00:27<00:35,  1.04s/it]
+Loading safetensors checkpoint shards:  47% Completed | 29/62 [00:28<00:32,  1.00it/s]
+Loading safetensors checkpoint shards:  48% Completed | 30/62 [00:29<00:30,  1.04it/s]
+Loading safetensors checkpoint shards:  50% Completed | 31/62 [00:30<00:30,  1.03it/s]
+Loading safetensors checkpoint shards:  52% Completed | 32/62 [00:31<00:28,  1.04it/s]
+Loading safetensors checkpoint shards:  53% Completed | 33/62 [00:32<00:28,  1.02it/s]
+Loading safetensors checkpoint shards:  55% Completed | 34/62 [00:33<00:28,  1.03s/it]
+Loading safetensors checkpoint shards:  56% Completed | 35/62 [00:34<00:27,  1.02s/it]
+Loading safetensors checkpoint shards:  58% Completed | 36/62 [00:35<00:26,  1.01s/it]
+Loading safetensors checkpoint shards:  60% Completed | 37/62 [00:36<00:25,  1.03s/it]
+Loading safetensors checkpoint shards:  61% Completed | 38/62 [00:37<00:24,  1.02s/it]
+Loading safetensors checkpoint shards:  63% Completed | 39/62 [00:38<00:22,  1.02it/s]
+Loading safetensors checkpoint shards:  65% Completed | 40/62 [00:39<00:21,  1.02it/s]
+Loading safetensors checkpoint shards:  66% Completed | 41/62 [00:40<00:20,  1.05it/s]
+Loading safetensors checkpoint shards:  68% Completed | 42/62 [00:41<00:18,  1.08it/s]
+Loading safetensors checkpoint shards:  69% Completed | 43/62 [00:42<00:18,  1.05it/s]
+Loading safetensors checkpoint shards:  71% Completed | 44/62 [00:43<00:16,  1.07it/s]
+Loading safetensors checkpoint shards:  73% Completed | 45/62 [00:44<00:15,  1.09it/s]
+Loading safetensors checkpoint shards:  74% Completed | 46/62 [00:45<00:15,  1.05it/s]
+Loading safetensors checkpoint shards:  76% Completed | 47/62 [00:46<00:14,  1.07it/s]
+Loading safetensors checkpoint shards:  77% Completed | 48/62 [00:47<00:13,  1.07it/s]
+Loading safetensors checkpoint shards:  79% Completed | 49/62 [00:48<00:12,  1.04it/s]
+Loading safetensors checkpoint shards:  81% Completed | 50/62 [00:49<00:11,  1.06it/s]
+Loading safetensors checkpoint shards:  82% Completed | 51/62 [00:50<00:10,  1.08it/s]
+Loading safetensors checkpoint shards:  84% Completed | 52/62 [00:51<00:09,  1.05it/s]
+Loading safetensors checkpoint shards:  85% Completed | 53/62 [00:51<00:08,  1.07it/s]
+Loading safetensors checkpoint shards:  87% Completed | 54/62 [00:52<00:07,  1.09it/s]
+Loading safetensors checkpoint shards:  89% Completed | 55/62 [00:53<00:06,  1.05it/s]
+Loading safetensors checkpoint shards:  90% Completed | 56/62 [00:54<00:05,  1.07it/s]
+Loading safetensors checkpoint shards:  92% Completed | 57/62 [00:55<00:04,  1.08it/s]
+Loading safetensors checkpoint shards:  94% Completed | 58/62 [00:56<00:03,  1.05it/s]
+Loading safetensors checkpoint shards:  95% Completed | 59/62 [00:57<00:02,  1.07it/s]
+Loading safetensors checkpoint shards:  97% Completed | 60/62 [00:58<00:01,  1.09it/s]
+Loading safetensors checkpoint shards:  98% Completed | 61/62 [00:59<00:00,  1.11it/s]
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:25:08 [default_loader.py:272] Loading weights took 60.00 seconds
+Loading safetensors checkpoint shards: 100% Completed | 62/62 [01:00<00:00,  1.13it/s]
+Loading safetensors checkpoint shards: 100% Completed | 62/62 [01:00<00:00,  1.03it/s]
+
+INFO 06-21 18:25:08 [default_loader.py:272] Loading weights took 60.13 seconds
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:25:09 [model_runner.py:1203] Model loading took 65.7410 GiB and 60.368666 seconds
+INFO 06-21 18:25:09 [model_runner.py:1203] Model loading took 65.7410 GiB and 60.477996 seconds
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:25:11 [worker.py:294] Memory profiling takes 2.21 seconds
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:25:11 [worker.py:294] the current vLLM instance can use total_gpu_memory (140.06GiB) x gpu_memory_utilization (0.90) = 126.06GiB
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:25:11 [worker.py:294] model weights take 65.74GiB; non_torch_memory takes 1.69GiB; PyTorch activation peak memory takes 1.06GiB; the rest of the memory reserved for KV Cache is 57.57GiB.
+INFO 06-21 18:25:11 [worker.py:294] Memory profiling takes 2.26 seconds
+INFO 06-21 18:25:11 [worker.py:294] the current vLLM instance can use total_gpu_memory (140.06GiB) x gpu_memory_utilization (0.90) = 126.06GiB
+INFO 06-21 18:25:11 [worker.py:294] model weights take 65.74GiB; non_torch_memory takes 1.94GiB; PyTorch activation peak memory takes 1.32GiB; the rest of the memory reserved for KV Cache is 57.06GiB.
+INFO 06-21 18:25:11 [executor_base.py:113] # cuda blocks: 23371, # CPU blocks: 1638
+INFO 06-21 18:25:11 [executor_base.py:118] Maximum concurrency for 8192 tokens per request: 45.65x
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:25:14 [model_runner.py:1513] Capturing cudagraphs for decoding. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI. If out-of-memory error occurs during cudagraph capture, consider decreasing `gpu_memory_utilization` or switching to eager mode. You can also reduce the `max_num_seqs` as needed to decrease memory usage.
+INFO 06-21 18:25:14 [model_runner.py:1513] Capturing cudagraphs for decoding. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI. If out-of-memory error occurs during cudagraph capture, consider decreasing `gpu_memory_utilization` or switching to eager mode. You can also reduce the `max_num_seqs` as needed to decrease memory usage.
+Capturing CUDA graph shapes:   0%|          | 0/35 [00:00<?, ?it/s]Capturing CUDA graph shapes:   3%|▎         | 1/35 [00:00<00:18,  1.86it/s]Capturing CUDA graph shapes:   6%|▌         | 2/35 [00:01<00:17,  1.91it/s]Capturing CUDA graph shapes:   9%|▊         | 3/35 [00:01<00:16,  1.92it/s]Capturing CUDA graph shapes:  11%|█▏        | 4/35 [00:02<00:16,  1.93it/s]Capturing CUDA graph shapes:  14%|█▍        | 5/35 [00:02<00:15,  1.93it/s]Capturing CUDA graph shapes:  17%|█▋        | 6/35 [00:03<00:16,  1.79it/s]Capturing CUDA graph shapes:  20%|██        | 7/35 [00:03<00:15,  1.77it/s]Capturing CUDA graph shapes:  23%|██▎       | 8/35 [00:04<00:14,  1.83it/s]Capturing CUDA graph shapes:  26%|██▌       | 9/35 [00:04<00:14,  1.84it/s]Capturing CUDA graph shapes:  29%|██▊       | 10/35 [00:05<00:13,  1.88it/s]Capturing CUDA graph shapes:  31%|███▏      | 11/35 [00:05<00:12,  1.90it/s]Capturing CUDA graph shapes:  34%|███▍      | 12/35 [00:06<00:11,  1.92it/s]Capturing CUDA graph shapes:  37%|███▋      | 13/35 [00:06<00:11,  1.87it/s]Capturing CUDA graph shapes:  40%|████      | 14/35 [00:07<00:11,  1.79it/s]Capturing CUDA graph shapes:  43%|████▎     | 15/35 [00:08<00:11,  1.75it/s]Capturing CUDA graph shapes:  46%|████▌     | 16/35 [00:08<00:11,  1.71it/s]Capturing CUDA graph shapes:  49%|████▊     | 17/35 [00:09<00:10,  1.70it/s]Capturing CUDA graph shapes:  51%|█████▏    | 18/35 [00:09<00:09,  1.78it/s]Capturing CUDA graph shapes:  54%|█████▍    | 19/35 [00:10<00:08,  1.82it/s]Capturing CUDA graph shapes:  57%|█████▋    | 20/35 [00:10<00:08,  1.84it/s]Capturing CUDA graph shapes:  60%|██████    | 21/35 [00:11<00:07,  1.87it/s]Capturing CUDA graph shapes:  63%|██████▎   | 22/35 [00:11<00:06,  1.89it/s]Capturing CUDA graph shapes:  66%|██████▌   | 23/35 [00:12<00:06,  1.90it/s]Capturing CUDA graph shapes:  69%|██████▊   | 24/35 [00:13<00:05,  1.87it/s]Capturing CUDA graph shapes:  71%|███████▏  | 25/35 [00:13<00:05,  1.83it/s]Capturing CUDA graph shapes:  74%|███████▍  | 26/35 [00:14<00:05,  1.76it/s]Capturing CUDA graph shapes:  77%|███████▋  | 27/35 [00:14<00:04,  1.74it/s]Capturing CUDA graph shapes:  80%|████████  | 28/35 [00:15<00:04,  1.74it/s]Capturing CUDA graph shapes:  83%|████████▎ | 29/35 [00:15<00:03,  1.75it/s]Capturing CUDA graph shapes:  86%|████████▌ | 30/35 [00:16<00:02,  1.81it/s]Capturing CUDA graph shapes:  89%|████████▊ | 31/35 [00:16<00:02,  1.84it/s]Capturing CUDA graph shapes:  91%|█████████▏| 32/35 [00:17<00:01,  1.86it/s]Capturing CUDA graph shapes:  94%|█████████▍| 33/35 [00:18<00:01,  1.73it/s]Capturing CUDA graph shapes:  97%|█████████▋| 34/35 [00:18<00:00,  1.72it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:19<00:00,  1.58it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:19<00:00,  1.79it/s]
+INFO 06-21 18:25:33 [custom_all_reduce.py:196] Registering 5635 cuda graph addresses
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:25:35 [custom_all_reduce.py:196] Registering 5635 cuda graph addresses
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:25:35 [model_runner.py:1671] Graph capturing finished in 21 secs, took 0.72 GiB
+INFO 06-21 18:25:35 [model_runner.py:1671] Graph capturing finished in 21 secs, took 0.72 GiB
+INFO 06-21 18:25:35 [llm_engine.py:428] init engine (profile, create kv cache, warmup model) took 26.11 seconds
+2025-06-21 18:25:36,245 - INFO - Running initial generation (VeritasLLM Steps 0-3)...
+Adding requests:   0%|          | 0/2 [00:00<?, ?it/s]Adding requests: 100%|██████████| 2/2 [00:00<00:00, 345.79it/s]
+Processed prompts:   0%|          | 0/2 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:  50%|█████     | 1/2 [00:08<00:08,  8.89s/it, est. speed input: 57.48 toks/s, output: 43.19 toks/s]Processed prompts: 100%|██████████| 2/2 [00:11<00:00,  5.23s/it, est. speed input: 80.04 toks/s, output: 76.40 toks/s]Processed prompts: 100%|██████████| 2/2 [00:11<00:00,  5.78s/it, est. speed input: 80.04 toks/s, output: 76.40 toks/s]
+Adding requests:   0%|          | 0/2 [00:00<?, ?it/s]Adding requests: 100%|██████████| 2/2 [00:00<00:00, 621.65it/s]
+Processed prompts:   0%|          | 0/2 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:  50%|█████     | 1/2 [00:03<00:03,  3.40s/it, est. speed input: 206.77 toks/s, output: 42.71 toks/s]Processed prompts: 100%|██████████| 2/2 [00:03<00:00,  1.58s/it, est. speed input: 347.46 toks/s, output: 81.94 toks/s]Processed prompts: 100%|██████████| 2/2 [00:03<00:00,  1.86s/it, est. speed input: 347.46 toks/s, output: 81.94 toks/s]
+Adding requests:   0%|          | 0/2 [00:00<?, ?it/s]Adding requests: 100%|██████████| 2/2 [00:00<00:00, 615.05it/s]
+Processed prompts:   0%|          | 0/2 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:  50%|█████     | 1/2 [00:00<00:00,  1.41it/s, est. speed input: 999.23 toks/s, output: 32.50 toks/s]Processed prompts: 100%|██████████| 2/2 [00:00<00:00,  2.37it/s, est. speed input: 1658.07 toks/s, output: 60.21 toks/s]Processed prompts: 100%|██████████| 2/2 [00:00<00:00,  2.15it/s, est. speed input: 1658.07 toks/s, output: 60.21 toks/s]
+Adding requests:   0%|          | 0/2 [00:00<?, ?it/s]Adding requests:  50%|█████     | 1/2 [00:04<00:04,  4.23s/it]Adding requests: 100%|██████████| 2/2 [00:04<00:00,  1.99s/it]Adding requests: 100%|██████████| 2/2 [00:04<00:00,  2.33s/it]
+Processed prompts:   0%|          | 0/2 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:  50%|█████     | 1/2 [00:00<00:00,  1.33it/s, est. speed input: 225.87 toks/s, output: 29.23 toks/s]Processed prompts: 100%|██████████| 2/2 [00:01<00:00,  1.87it/s, est. speed input: 308.34 toks/s, output: 53.74 toks/s]Processed prompts: 100%|██████████| 2/2 [00:01<00:00,  1.76it/s, est. speed input: 308.34 toks/s, output: 53.74 toks/s]
+2025-06-21 18:25:58,337 - INFO - JSON verification enabled. Verifying outputs...
+2025-06-21 18:25:58,354 - INFO - Initial generation complete.
+2025-06-21 18:25:58,360 - INFO - Initial generation step completed (or column renamed).
+2025-06-21 18:25:58,364 - INFO - Found 'generated_gs_json_output', renamed to 'current_gs_json_output' for self-refine loop.
+2025-06-21 18:25:58,364 - INFO - 
+--- Self-Refine Attempt: 1/1 ---
+2025-06-21 18:25:58,372 - INFO - Generating feedback...
+df check Index(['ITEM_ID', 'title', 'description', 'seller_aspects', 'category_name',
+       'CATEG_ID', 'identify_prompt', 'identify_raw_output',
+       'json_prompt_step1', 'identify_json_output', 'generate_prompt',
+       'generated_gs', 'generate_gs_json_prompt', 'generated_gs_json_output'],
+      dtype='object')
+<class 'pandas.core.frame.DataFrame'>
+Int64Index: 2 entries, 988 to 4574
+Data columns (total 14 columns):
+ #   Column                    Non-Null Count  Dtype 
+---  ------                    --------------  ----- 
+ 0   ITEM_ID                   2 non-null      int64 
+ 1   title                     2 non-null      object
+ 2   description               2 non-null      object
+ 3   seller_aspects            2 non-null      object
+ 4   category_name             2 non-null      object
+ 5   CATEG_ID                  2 non-null      int64 
+ 6   identify_prompt           2 non-null      object
+ 7   identify_raw_output       2 non-null      object
+ 8   json_prompt_step1         2 non-null      object
+ 9   identify_json_output      2 non-null      object
+ 10  generate_prompt           2 non-null      object
+ 11  generated_gs              2 non-null      object
+ 12  generate_gs_json_prompt   2 non-null      object
+ 13  generated_gs_json_output  2 non-null      object
+dtypes: int64(2), object(12)
+memory usage: 240.0+ bytes
+None
+<class 'pandas.core.frame.DataFrame'>
+Int64Index: 2 entries, 988 to 4574
+Data columns (total 15 columns):
+ #   Column                            Non-Null Count  Dtype 
+---  ------                            --------------  ----- 
+ 0   ITEM_ID                           2 non-null      int64 
+ 1   title                             2 non-null      object
+ 2   description                       2 non-null      object
+ 3   seller_aspects                    2 non-null      object
+ 4   category_name                     2 non-null      object
+ 5   CATEG_ID                          2 non-null      int64 
+ 6   identify_prompt                   2 non-null      object
+ 7   identify_raw_output               2 non-null      object
+ 8   json_prompt_step1                 2 non-null      object
+ 9   identify_json_output              2 non-null      object
+ 10  generate_prompt                   2 non-null      object
+ 11  generated_gs                      2 non-null      object
+ 12  generate_gs_json_prompt           2 non-null      object
+ 13  generated_gs_json_output          2 non-null      object
+ 14  initial_generated_gs_json_output  2 non-null      object
+dtypes: int64(2), object(13)
+memory usage: 256.0+ bytes
+initial data_df we obtained None
+Adding requests:   0%|          | 0/2 [00:00<?, ?it/s]Adding requests: 100%|██████████| 2/2 [00:00<00:00, 434.37it/s]
+Processed prompts:   0%|          | 0/2 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:  50%|█████     | 1/2 [00:04<00:04,  4.67s/it, est. speed input: 185.96 toks/s, output: 42.80 toks/s]Processed prompts: 100%|██████████| 2/2 [00:04<00:00,  2.34s/it, est. speed input: 343.86 toks/s, output: 85.57 toks/s]
+2025-06-21 18:26:03,053 - INFO - Feedback generation complete.
+2025-06-21 18:26:03,149 - INFO - Generating refined output...
+Adding requests:   0%|          | 0/2 [00:00<?, ?it/s]Adding requests:  50%|█████     | 1/2 [00:00<00:00,  2.19it/s]Adding requests: 100%|██████████| 2/2 [00:00<00:00,  2.26it/s]Adding requests: 100%|██████████| 2/2 [00:00<00:00,  2.24it/s]
+Processed prompts:   0%|          | 0/2 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:  50%|█████     | 1/2 [00:01<00:01,  1.21s/it, est. speed input: 699.09 toks/s, output: 26.41 toks/s]Processed prompts: 100%|██████████| 2/2 [00:01<00:00,  1.46it/s, est. speed input: 1193.66 toks/s, output: 51.02 toks/s]Processed prompts: 100%|██████████| 2/2 [00:01<00:00,  1.31it/s, est. speed input: 1193.66 toks/s, output: 51.02 toks/s]
+2025-06-21 18:26:05,571 - INFO - JSON verification enabled. Verifying outputs...
+2025-06-21 18:26:05,572 - INFO - Refinement generation complete.
+2025-06-21 18:26:05,578 - INFO - Saving final self-refined outputs to: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/generated_data/self_refine/FASHION_1_Llama-3.3-70B-Instruct_seller_tags.pickle
+2025-06-21 18:26:05,607 - INFO - Also saved CSV to: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags/20250621_182319_Llama-3.3-70B-Instruct/sr_final.csv
+2025-06-21 18:26:05,608 - INFO - Self-Refine process completed.
+DataFrame saved to /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/generated_data/self_refine/FASHION_1_Llama-3.3-70B-Instruct_seller_tags.pickle
+INFO 06-21 18:26:05 [multiproc_worker_utils.py:138] Terminating local vLLM worker processes
+[1;36m(VllmWorkerProcess pid=111712)[0;0m INFO 06-21 18:26:05 [multiproc_worker_utils.py:260] Worker exiting
+[rank0]:[W621 18:26:07.265356632 ProcessGroupNCCL.cpp:1476] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+/opt/conda/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 1 leaked shared_memory objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

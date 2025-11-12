@@ -1,0 +1,16 @@
+INFO 06-20 21:31:06 [__init__.py:244] Automatically detected platform cuda.
+2025-06-20 21:31:12,150 - INFO - Starting Self-Refine Process...
+[GPU 0] Available memory: 139.55 GiB / 140.06 GiB
+[GPU 1] Available memory: 139.55 GiB / 140.06 GiB
+Traceback (most recent call last):
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 420, in <module>
+    self_refine_main(sr_args)
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 134, in self_refine_main
+    temp_dir = create_temp_dir_for_eva(timestamp, NAMESPACE, MODEL_NAME, DATA_TYPE)
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/data.py", line 158, in create_temp_dir_for_eva
+    temp_sub_dir = os.path.join(temp_base_dir, data_type)
+  File "/opt/conda/lib/python3.9/posixpath.py", line 90, in join
+    genericpath._check_arg_types('join', a, *p)
+  File "/opt/conda/lib/python3.9/genericpath.py", line 152, in _check_arg_types
+    raise TypeError(f'{funcname}() argument must be str, bytes, or '
+TypeError: join() argument must be str, bytes, or os.PathLike object, not 'NoneType'

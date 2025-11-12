@@ -1,0 +1,6 @@
+INFO 06-24 16:57:31 [__init__.py:244] Automatically detected platform cuda.
+2025-06-24 16:57:35,817 - INFO - from main2.py
+Traceback (most recent call last):
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main2.py", line 497, in <module>
+    if not hasattr(logging, 'getLogger'): # Quick check if basicConfig was called
+NameError: name 'logging' is not defined

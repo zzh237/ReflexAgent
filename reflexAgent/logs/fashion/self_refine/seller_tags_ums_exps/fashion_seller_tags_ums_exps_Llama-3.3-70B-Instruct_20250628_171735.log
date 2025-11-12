@@ -1,0 +1,176 @@
+INFO 06-28 17:17:48 [__init__.py:244] Automatically detected platform cuda.
+2025-06-28 17:17:53,941 - INFO - Starting Self-Refine Process...
+2025-06-28 17:17:54,227 - INFO - Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_exps/20250628_171735_Llama-3.3-70B-Instruct
+2025-06-28 17:17:54,229 - INFO - Loading base data and aspect definitions...
+2025-06-28 17:17:58,550 - INFO - Loaded 944 category definitions.
+2025-06-28 17:17:58,552 - INFO - Debug mode: processing 40 samples.
+2025-06-28 17:17:58,553 - INFO - Loading LLM: /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct (Llama-3.3-70B-Instruct)
+[GPU 0] Available memory: 138.41 GiB / 140.06 GiB
+[GPU 1] Available memory: 10.18 GiB / 140.06 GiB
+Transformation complete. Created nested dictionary with 944 categories.
+INFO 06-28 17:18:16 [config.py:823] This model supports multiple tasks: {'classify', 'embed', 'generate', 'score', 'reward'}. Defaulting to 'generate'.
+INFO 06-28 17:18:16 [config.py:3268] Downcasting torch.float32 to torch.bfloat16.
+WARNING 06-28 17:18:16 [arg_utils.py:1642] --guided-decoding-backend=outlines is not supported by the V1 Engine. Falling back to V0. 
+INFO 06-28 17:18:16 [config.py:1946] Defaulting to use mp for distributed inference
+INFO 06-28 17:18:16 [llm_engine.py:230] Initializing a V0 LLM engine (v0.9.1) with config: model='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct', speculative_config=None, tokenizer='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config={}, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(backend='outlines', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=False, use_async_output_proc=True, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":[],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"use_cudagraph":true,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"max_capture_size":256,"local_cache_dir":null}, use_cached_outputs=False, 
+WARNING 06-28 17:18:17 [utils.py:2597] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 06-28 17:18:17 [multiproc_worker_utils.py:307] Reducing Torch parallelism from 112 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+INFO 06-28 17:18:18 [cuda.py:327] Using Flash Attention backend.
+WARNING 06-28 17:18:19 [env_override.py:17] NCCL_CUMEM_ENABLE is set to 0, skipping override. This may increase memory overhead with cudagraph+allreduce: https://github.com/NVIDIA/nccl/issues/1234
+/opt/conda/lib/python3.9/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+INFO 06-28 17:18:29 [__init__.py:244] Automatically detected platform cuda.
+[1;36m(VllmWorkerProcess pid=692363)[0;0m INFO 06-28 17:18:33 [multiproc_worker_utils.py:226] Worker ready; awaiting tasks
+[1;36m(VllmWorkerProcess pid=692363)[0;0m INFO 06-28 17:18:35 [cuda.py:327] Using Flash Attention backend.
+[1;36m(VllmWorkerProcess pid=692363)[0;0m INFO 06-28 17:18:36 [utils.py:1126] Found nccl from library libnccl.so.2
+[1;36m(VllmWorkerProcess pid=692363)[0;0m INFO 06-28 17:18:36 [pynccl.py:70] vLLM is using nccl==2.26.2
+INFO 06-28 17:18:36 [utils.py:1126] Found nccl from library libnccl.so.2
+INFO 06-28 17:18:36 [pynccl.py:70] vLLM is using nccl==2.26.2
+[1;36m(VllmWorkerProcess pid=692363)[0;0m INFO 06-28 17:18:36 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
+INFO 06-28 17:18:36 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
+INFO 06-28 17:18:36 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[1], buffer_handle=(1, 4194304, 6, 'psm_e399d5c7'), local_subscribe_addr='ipc:///tmp/673f61c4-1f20-4fe9-9ba7-16ab08e24b0c', remote_subscribe_addr=None, remote_addr_ipv6=False)
+[1;36m(VllmWorkerProcess pid=692363)[0;0m INFO 06-28 17:18:36 [parallel_state.py:1065] rank 1 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 1, EP rank 1
+INFO 06-28 17:18:36 [parallel_state.py:1065] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+INFO 06-28 17:18:36 [model_runner.py:1171] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct...
+[1;36m(VllmWorkerProcess pid=692363)[0;0m INFO 06-28 17:18:36 [model_runner.py:1171] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct...
+Loading safetensors checkpoint shards:   0% Completed | 0/62 [00:00<?, ?it/s]
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239] Exception in worker VllmWorkerProcess while processing method load_model.
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239] Traceback (most recent call last):
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/executor/multiproc_worker_utils.py", line 233, in _run_worker_process
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     output = run_method(worker, method, args, kwargs)
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/utils.py", line 2671, in run_method
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     return func(*args, **kwargs)
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/worker/worker.py", line 210, in load_model
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     self.model_runner.load_model()
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/worker/model_runner.py", line 1174, in load_model
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     self.model = get_model(vllm_config=self.vllm_config)
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/model_loader/__init__.py", line 59, in get_model
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     return loader.load_model(vllm_config=vllm_config,
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/model_loader/base_loader.py", line 38, in load_model
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     model = initialize_model(vllm_config=vllm_config,
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/model_loader/utils.py", line 62, in initialize_model
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     return model_class(vllm_config=vllm_config, prefix=prefix)
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/models/llama.py", line 521, in __init__
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     self.model = self._init_model(vllm_config=vllm_config,
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/models/llama.py", line 567, in _init_model
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     return LlamaModel(vllm_config=vllm_config,
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/compilation/decorators.py", line 152, in __init__
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     old_init(self, vllm_config=vllm_config, prefix=prefix, **kwargs)
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/models/llama.py", line 346, in __init__
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     self.start_layer, self.end_layer, self.layers = make_layers(
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/models/utils.py", line 626, in make_layers
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     [PPMissingLayer() for _ in range(start_layer)] + [
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/models/utils.py", line 627, in <listcomp>
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     maybe_offload_to_cpu(layer_fn(prefix=f"{prefix}.{idx}"))
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/models/llama.py", line 348, in <lambda>
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     lambda prefix: layer_type(config=config,
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/models/llama.py", line 279, in __init__
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     self.mlp = LlamaMLP(
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/models/llama.py", line 72, in __init__
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     self.gate_up_proj = MergedColumnParallelLinear(
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/layers/linear.py", line 547, in __init__
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     super().__init__(input_size=input_size,
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/layers/linear.py", line 411, in __init__
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     self.quant_method.create_weights(
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/model_executor/layers/linear.py", line 190, in create_weights
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     weight = Parameter(torch.empty(sum(output_partition_sizes),
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]   File "/opt/conda/lib/python3.9/site-packages/torch/utils/_device.py", line 104, in __torch_function__
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239]     return func(*args, **kwargs)
+[1;36m(VllmWorkerProcess pid=692363)[0;0m ERROR 06-28 17:18:37 [multiproc_worker_utils.py:239] torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 448.00 MiB. GPU 1 has a total capacity of 140.06 GiB of which 433.94 MiB is free. Process 144285 has 129.35 GiB memory in use. Process 222163 has 516.00 MiB memory in use. Process 225245 has 9.75 GiB memory in use. Of the allocated memory 8.33 GiB is allocated by PyTorch, and 13.68 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Loading safetensors checkpoint shards:   2% Completed | 1/62 [00:01<01:05,  1.08s/it]
+Loading safetensors checkpoint shards:   3% Completed | 2/62 [00:02<01:04,  1.08s/it]
+Loading safetensors checkpoint shards:   5% Completed | 3/62 [00:03<01:00,  1.03s/it]
+Loading safetensors checkpoint shards:   6% Completed | 4/62 [00:04<00:58,  1.01s/it]
+Loading safetensors checkpoint shards:   8% Completed | 5/62 [00:05<00:56,  1.00it/s]
+Loading safetensors checkpoint shards:  10% Completed | 6/62 [00:06<00:55,  1.02it/s]
+Loading safetensors checkpoint shards:  11% Completed | 7/62 [00:07<00:55,  1.01s/it]
+Loading safetensors checkpoint shards:  13% Completed | 8/62 [00:08<00:54,  1.00s/it]
+Loading safetensors checkpoint shards:  15% Completed | 9/62 [00:09<00:51,  1.02it/s]
+Loading safetensors checkpoint shards:  16% Completed | 10/62 [00:10<00:52,  1.00s/it]
+Loading safetensors checkpoint shards:  18% Completed | 11/62 [00:11<00:50,  1.01it/s]
+Loading safetensors checkpoint shards:  19% Completed | 12/62 [00:12<00:51,  1.03s/it]
+Loading safetensors checkpoint shards:  21% Completed | 13/62 [00:13<00:53,  1.08s/it]
+Loading safetensors checkpoint shards:  23% Completed | 14/62 [00:14<00:52,  1.09s/it]
+Loading safetensors checkpoint shards:  24% Completed | 15/62 [00:15<00:49,  1.05s/it]
+Loading safetensors checkpoint shards:  26% Completed | 16/62 [00:16<00:48,  1.06s/it]
+Loading safetensors checkpoint shards:  27% Completed | 17/62 [00:17<00:46,  1.03s/it]
+Loading safetensors checkpoint shards:  29% Completed | 18/62 [00:18<00:44,  1.00s/it]
+Loading safetensors checkpoint shards:  31% Completed | 19/62 [00:19<00:44,  1.02s/it]
+Loading safetensors checkpoint shards:  32% Completed | 20/62 [00:20<00:42,  1.00s/it]
+Loading safetensors checkpoint shards:  34% Completed | 21/62 [00:21<00:40,  1.01it/s]
+Loading safetensors checkpoint shards:  35% Completed | 22/62 [00:22<00:40,  1.02s/it]
+Loading safetensors checkpoint shards:  37% Completed | 23/62 [00:23<00:39,  1.03s/it]
+Loading safetensors checkpoint shards:  39% Completed | 24/62 [00:24<00:40,  1.07s/it]
+Loading safetensors checkpoint shards:  40% Completed | 25/62 [00:25<00:41,  1.12s/it]
+Loading safetensors checkpoint shards:  42% Completed | 26/62 [00:27<00:40,  1.13s/it]
+Loading safetensors checkpoint shards:  44% Completed | 27/62 [00:28<00:38,  1.11s/it]
+Loading safetensors checkpoint shards:  45% Completed | 28/62 [00:29<00:38,  1.15s/it]
+Loading safetensors checkpoint shards:  47% Completed | 29/62 [00:30<00:37,  1.13s/it]
+Loading safetensors checkpoint shards:  48% Completed | 30/62 [00:31<00:35,  1.12s/it]
+Loading safetensors checkpoint shards:  50% Completed | 31/62 [00:32<00:36,  1.17s/it]
+Loading safetensors checkpoint shards:  52% Completed | 32/62 [00:33<00:33,  1.11s/it]
+Loading safetensors checkpoint shards:  53% Completed | 33/62 [00:34<00:31,  1.07s/it]
+Loading safetensors checkpoint shards:  55% Completed | 34/62 [00:35<00:30,  1.08s/it]
+Loading safetensors checkpoint shards:  56% Completed | 35/62 [00:36<00:27,  1.02s/it]
+Loading safetensors checkpoint shards:  58% Completed | 36/62 [00:37<00:25,  1.03it/s]
+Loading safetensors checkpoint shards:  60% Completed | 37/62 [00:38<00:24,  1.01it/s]
+Loading safetensors checkpoint shards:  61% Completed | 38/62 [00:39<00:22,  1.04it/s]
+Loading safetensors checkpoint shards:  63% Completed | 39/62 [00:40<00:21,  1.07it/s]
+Loading safetensors checkpoint shards:  65% Completed | 40/62 [00:41<00:21,  1.02it/s]
+Loading safetensors checkpoint shards:  66% Completed | 41/62 [00:42<00:21,  1.01s/it]
+Loading safetensors checkpoint shards:  68% Completed | 42/62 [00:43<00:19,  1.01it/s]
+Loading safetensors checkpoint shards:  69% Completed | 43/62 [00:44<00:18,  1.01it/s]
+Loading safetensors checkpoint shards:  71% Completed | 44/62 [00:45<00:17,  1.03it/s]
+Loading safetensors checkpoint shards:  73% Completed | 45/62 [00:46<00:15,  1.07it/s]
+Loading safetensors checkpoint shards:  74% Completed | 46/62 [00:47<00:15,  1.04it/s]
+Loading safetensors checkpoint shards:  76% Completed | 47/62 [00:48<00:14,  1.06it/s]
+Loading safetensors checkpoint shards:  77% Completed | 48/62 [00:49<00:12,  1.08it/s]
+Loading safetensors checkpoint shards:  79% Completed | 49/62 [00:50<00:12,  1.05it/s]
+Loading safetensors checkpoint shards:  81% Completed | 50/62 [00:51<00:11,  1.07it/s]
+Loading safetensors checkpoint shards:  82% Completed | 51/62 [00:51<00:10,  1.09it/s]
+Loading safetensors checkpoint shards:  84% Completed | 52/62 [00:52<00:09,  1.06it/s]
+Loading safetensors checkpoint shards:  85% Completed | 53/62 [00:53<00:08,  1.08it/s]
+Loading safetensors checkpoint shards:  87% Completed | 54/62 [00:54<00:07,  1.10it/s]
+Loading safetensors checkpoint shards:  89% Completed | 55/62 [00:55<00:06,  1.05it/s]
+Loading safetensors checkpoint shards:  90% Completed | 56/62 [00:56<00:05,  1.07it/s]
+Loading safetensors checkpoint shards:  92% Completed | 57/62 [00:57<00:04,  1.09it/s]
+Loading safetensors checkpoint shards:  94% Completed | 58/62 [00:58<00:03,  1.01it/s]
+Loading safetensors checkpoint shards:  95% Completed | 59/62 [00:59<00:02,  1.01it/s]
+Loading safetensors checkpoint shards:  97% Completed | 60/62 [01:00<00:01,  1.03it/s]
+Loading safetensors checkpoint shards:  98% Completed | 61/62 [01:01<00:00,  1.01it/s]
+Loading safetensors checkpoint shards: 100% Completed | 62/62 [01:02<00:00,  1.07it/s]
+Loading safetensors checkpoint shards: 100% Completed | 62/62 [01:02<00:00,  1.01s/it]
+
+INFO 06-28 17:19:39 [default_loader.py:272] Loading weights took 62.46 seconds
+INFO 06-28 17:19:40 [model_runner.py:1203] Model loading took 65.7410 GiB and 62.789501 seconds
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main2.py", line 536, in <module>
+[rank0]:     self_refine_main(sr_args)
+[rank0]:   File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main2.py", line 255, in self_refine_main
+[rank0]:     llm, tokenizer = get_llm(
+[rank0]:   File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/llm.py", line 27, in get_llm
+[rank0]:     llm = LLM(
+[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/entrypoints/llm.py", line 243, in __init__
+[rank0]:     self.llm_engine = LLMEngine.from_engine_args(
+[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/engine/llm_engine.py", line 501, in from_engine_args
+[rank0]:     return engine_cls.from_vllm_config(
+[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/engine/llm_engine.py", line 477, in from_vllm_config
+[rank0]:     return cls(
+[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/engine/llm_engine.py", line 265, in __init__
+[rank0]:     self.model_executor = executor_class(vllm_config=vllm_config)
+[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/executor/executor_base.py", line 287, in __init__
+[rank0]:     super().__init__(*args, **kwargs)
+[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/executor/executor_base.py", line 53, in __init__
+[rank0]:     self._init_executor()
+[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/executor/mp_distributed_executor.py", line 126, in _init_executor
+[rank0]:     self._run_workers("load_model",
+[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/executor/mp_distributed_executor.py", line 191, in _run_workers
+[rank0]:     ] + [output.get() for output in worker_outputs]
+[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/executor/mp_distributed_executor.py", line 191, in <listcomp>
+[rank0]:     ] + [output.get() for output in worker_outputs]
+[rank0]:   File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/executor/multiproc_worker_utils.py", line 59, in get
+[rank0]:     raise self.result.exception
+[rank0]: torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 448.00 MiB. GPU 1 has a total capacity of 140.06 GiB of which 433.94 MiB is free. Process 144285 has 129.35 GiB memory in use. Process 222163 has 516.00 MiB memory in use. Process 225245 has 9.75 GiB memory in use. Of the allocated memory 8.33 GiB is allocated by PyTorch, and 13.68 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[rank0]:[W628 17:19:40.617660362 ProcessGroupNCCL.cpp:1476] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+/opt/conda/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 1 leaked shared_memory objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

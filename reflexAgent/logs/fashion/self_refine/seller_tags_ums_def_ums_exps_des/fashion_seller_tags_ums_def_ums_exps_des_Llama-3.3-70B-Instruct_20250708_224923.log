@@ -1,0 +1,256 @@
+INFO 07-08 22:49:34 [__init__.py:244] Automatically detected platform cuda.
+[2025-07-08 22:49:38] [INFO] Starting Self-Refine Process...
+2025-07-08 22:49:38,636 - INFO - Starting Self-Refine Process...
+[2025-07-08 22:49:38] [INFO] Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_def_ums_exps_des/20250708_224923_Llama-3.3-70B-Instruct
+2025-07-08 22:49:38,945 - INFO - Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_def_ums_exps_des/20250708_224923_Llama-3.3-70B-Instruct
+[2025-07-08 22:49:38] [INFO] Loading base data and aspect definitions...
+2025-07-08 22:49:38,945 - INFO - Loading base data and aspect definitions...
+[2025-07-08 22:49:43] [INFO] Loaded 944 category definitions.
+2025-07-08 22:49:43,585 - INFO - Loaded 944 category definitions.
+[2025-07-08 22:49:43] [INFO] Debug mode: processing 1 samples.
+2025-07-08 22:49:43,587 - INFO - Debug mode: processing 1 samples.
+[2025-07-08 22:49:43] [INFO] Loading LLM: /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct (Llama-3.3-70B-Instruct)
+2025-07-08 22:49:43,588 - INFO - Loading LLM: /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct (Llama-3.3-70B-Instruct)
+[GPU 0] Available memory: 139.55 GiB / 140.06 GiB
+[GPU 1] Available memory: 139.55 GiB / 140.06 GiB
+Transformation complete. Created nested dictionary with 944 categories.
+Transformation complete. Created nested dictionary with 944 categories.
+INFO 07-08 22:49:57 [config.py:823] This model supports multiple tasks: {'classify', 'embed', 'reward', 'score', 'generate'}. Defaulting to 'generate'.
+INFO 07-08 22:49:57 [config.py:3268] Downcasting torch.float32 to torch.bfloat16.
+WARNING 07-08 22:49:57 [arg_utils.py:1642] --guided-decoding-backend=outlines is not supported by the V1 Engine. Falling back to V0. 
+INFO 07-08 22:49:57 [config.py:1946] Defaulting to use mp for distributed inference
+INFO 07-08 22:49:57 [llm_engine.py:230] Initializing a V0 LLM engine (v0.9.1) with config: model='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct', speculative_config=None, tokenizer='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config={}, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(backend='outlines', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=False, use_async_output_proc=True, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":[],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"use_cudagraph":true,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"max_capture_size":256,"local_cache_dir":null}, use_cached_outputs=False, 
+WARNING 07-08 22:49:57 [utils.py:2597] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 07-08 22:49:57 [multiproc_worker_utils.py:307] Reducing Torch parallelism from 112 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+INFO 07-08 22:49:59 [cuda.py:327] Using Flash Attention backend.
+WARNING 07-08 22:49:59 [env_override.py:17] NCCL_CUMEM_ENABLE is set to 0, skipping override. This may increase memory overhead with cudagraph+allreduce: https://github.com/NVIDIA/nccl/issues/1234
+/opt/conda/lib/python3.9/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+INFO 07-08 22:50:09 [__init__.py:244] Automatically detected platform cuda.
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:50:13 [multiproc_worker_utils.py:226] Worker ready; awaiting tasks
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:50:14 [cuda.py:327] Using Flash Attention backend.
+INFO 07-08 22:50:15 [utils.py:1126] Found nccl from library libnccl.so.2
+INFO 07-08 22:50:15 [pynccl.py:70] vLLM is using nccl==2.26.2
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:50:15 [utils.py:1126] Found nccl from library libnccl.so.2
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:50:15 [pynccl.py:70] vLLM is using nccl==2.26.2
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:50:15 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
+INFO 07-08 22:50:15 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
+INFO 07-08 22:50:15 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[1], buffer_handle=(1, 4194304, 6, 'psm_a2d3d1d7'), local_subscribe_addr='ipc:///tmp/b9d42d35-664e-4c2c-8eef-853af606e884', remote_subscribe_addr=None, remote_addr_ipv6=False)
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:50:15 [parallel_state.py:1065] rank 1 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 1, EP rank 1
+INFO 07-08 22:50:15 [parallel_state.py:1065] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+INFO 07-08 22:50:15 [model_runner.py:1171] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct...
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:50:15 [model_runner.py:1171] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct...
+Loading safetensors checkpoint shards:   0% Completed | 0/62 [00:00<?, ?it/s]
+Loading safetensors checkpoint shards:   2% Completed | 1/62 [00:01<01:01,  1.00s/it]
+Loading safetensors checkpoint shards:   3% Completed | 2/62 [00:02<01:02,  1.05s/it]
+Loading safetensors checkpoint shards:   5% Completed | 3/62 [00:03<00:58,  1.01it/s]
+Loading safetensors checkpoint shards:   6% Completed | 4/62 [00:03<00:55,  1.05it/s]
+Loading safetensors checkpoint shards:   8% Completed | 5/62 [00:04<00:55,  1.02it/s]
+Loading safetensors checkpoint shards:  10% Completed | 6/62 [00:05<00:54,  1.02it/s]
+Loading safetensors checkpoint shards:  11% Completed | 7/62 [00:06<00:55,  1.01s/it]
+Loading safetensors checkpoint shards:  13% Completed | 8/62 [00:07<00:52,  1.02it/s]
+Loading safetensors checkpoint shards:  15% Completed | 9/62 [00:08<00:50,  1.05it/s]
+Loading safetensors checkpoint shards:  16% Completed | 10/62 [00:09<00:52,  1.01s/it]
+Loading safetensors checkpoint shards:  18% Completed | 11/62 [00:10<00:51,  1.01s/it]
+Loading safetensors checkpoint shards:  19% Completed | 12/62 [00:11<00:50,  1.01s/it]
+Loading safetensors checkpoint shards:  21% Completed | 13/62 [00:13<00:51,  1.06s/it]
+Loading safetensors checkpoint shards:  23% Completed | 14/62 [00:14<00:50,  1.04s/it]
+Loading safetensors checkpoint shards:  24% Completed | 15/62 [00:15<00:48,  1.03s/it]
+Loading safetensors checkpoint shards:  26% Completed | 16/62 [00:16<00:49,  1.08s/it]
+Loading safetensors checkpoint shards:  27% Completed | 17/62 [00:17<00:46,  1.02s/it]
+Loading safetensors checkpoint shards:  29% Completed | 18/62 [00:18<00:45,  1.03s/it]
+Loading safetensors checkpoint shards:  31% Completed | 19/62 [00:19<00:45,  1.06s/it]
+Loading safetensors checkpoint shards:  32% Completed | 20/62 [00:20<00:44,  1.05s/it]
+Loading safetensors checkpoint shards:  34% Completed | 21/62 [00:21<00:42,  1.05s/it]
+Loading safetensors checkpoint shards:  35% Completed | 22/62 [00:22<00:43,  1.10s/it]
+Loading safetensors checkpoint shards:  37% Completed | 23/62 [00:23<00:41,  1.06s/it]
+Loading safetensors checkpoint shards:  39% Completed | 24/62 [00:24<00:40,  1.07s/it]
+Loading safetensors checkpoint shards:  40% Completed | 25/62 [00:26<00:42,  1.14s/it]
+Loading safetensors checkpoint shards:  42% Completed | 26/62 [00:27<00:39,  1.10s/it]
+Loading safetensors checkpoint shards:  44% Completed | 27/62 [00:28<00:36,  1.06s/it]
+Loading safetensors checkpoint shards:  45% Completed | 28/62 [00:29<00:37,  1.10s/it]
+Loading safetensors checkpoint shards:  47% Completed | 29/62 [00:30<00:37,  1.13s/it]
+Loading safetensors checkpoint shards:  48% Completed | 30/62 [00:31<00:35,  1.11s/it]
+Loading safetensors checkpoint shards:  50% Completed | 31/62 [00:32<00:34,  1.12s/it]
+Loading safetensors checkpoint shards:  52% Completed | 32/62 [00:33<00:32,  1.08s/it]
+Loading safetensors checkpoint shards:  53% Completed | 33/62 [00:34<00:30,  1.05s/it]
+Loading safetensors checkpoint shards:  55% Completed | 34/62 [00:35<00:29,  1.06s/it]
+Loading safetensors checkpoint shards:  56% Completed | 35/62 [00:36<00:28,  1.04s/it]
+Loading safetensors checkpoint shards:  58% Completed | 36/62 [00:37<00:26,  1.01s/it]
+Loading safetensors checkpoint shards:  60% Completed | 37/62 [00:38<00:25,  1.04s/it]
+Loading safetensors checkpoint shards:  61% Completed | 38/62 [00:39<00:24,  1.02s/it]
+Loading safetensors checkpoint shards:  63% Completed | 39/62 [00:40<00:24,  1.06s/it]
+Loading safetensors checkpoint shards:  65% Completed | 40/62 [00:42<00:24,  1.12s/it]
+Loading safetensors checkpoint shards:  66% Completed | 41/62 [00:43<00:22,  1.08s/it]
+Loading safetensors checkpoint shards:  68% Completed | 42/62 [00:44<00:20,  1.04s/it]
+Loading safetensors checkpoint shards:  69% Completed | 43/62 [00:45<00:20,  1.07s/it]
+Loading safetensors checkpoint shards:  71% Completed | 44/62 [00:46<00:18,  1.04s/it]
+Loading safetensors checkpoint shards:  73% Completed | 45/62 [00:47<00:17,  1.01s/it]
+Loading safetensors checkpoint shards:  74% Completed | 46/62 [00:48<00:16,  1.04s/it]
+Loading safetensors checkpoint shards:  76% Completed | 47/62 [00:49<00:16,  1.07s/it]
+Loading safetensors checkpoint shards:  77% Completed | 48/62 [00:50<00:15,  1.08s/it]
+Loading safetensors checkpoint shards:  79% Completed | 49/62 [00:51<00:14,  1.15s/it]
+Loading safetensors checkpoint shards:  81% Completed | 50/62 [00:52<00:13,  1.15s/it]
+Loading safetensors checkpoint shards:  82% Completed | 51/62 [00:54<00:12,  1.14s/it]
+Loading safetensors checkpoint shards:  84% Completed | 52/62 [00:55<00:11,  1.14s/it]
+Loading safetensors checkpoint shards:  85% Completed | 53/62 [00:56<00:09,  1.09s/it]
+Loading safetensors checkpoint shards:  87% Completed | 54/62 [00:57<00:08,  1.05s/it]
+Loading safetensors checkpoint shards:  89% Completed | 55/62 [00:58<00:07,  1.12s/it]
+Loading safetensors checkpoint shards:  90% Completed | 56/62 [00:59<00:06,  1.14s/it]
+Loading safetensors checkpoint shards:  92% Completed | 57/62 [01:00<00:05,  1.12s/it]
+Loading safetensors checkpoint shards:  94% Completed | 58/62 [01:01<00:04,  1.17s/it]
+Loading safetensors checkpoint shards:  95% Completed | 59/62 [01:03<00:03,  1.17s/it]
+Loading safetensors checkpoint shards:  97% Completed | 60/62 [01:04<00:02,  1.16s/it]
+Loading safetensors checkpoint shards:  98% Completed | 61/62 [01:05<00:01,  1.15s/it]
+Loading safetensors checkpoint shards: 100% Completed | 62/62 [01:06<00:00,  1.12s/it]
+Loading safetensors checkpoint shards: 100% Completed | 62/62 [01:06<00:00,  1.07s/it]
+
+INFO 07-08 22:51:22 [default_loader.py:272] Loading weights took 66.47 seconds
+INFO 07-08 22:51:23 [model_runner.py:1203] Model loading took 65.7410 GiB and 66.799104 seconds
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:51:23 [default_loader.py:272] Loading weights took 67.16 seconds
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:51:23 [model_runner.py:1203] Model loading took 65.7410 GiB and 67.492392 seconds
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:51:26 [worker.py:294] Memory profiling takes 2.21 seconds
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:51:26 [worker.py:294] the current vLLM instance can use total_gpu_memory (140.06GiB) x gpu_memory_utilization (0.90) = 126.06GiB
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:51:26 [worker.py:294] model weights take 65.74GiB; non_torch_memory takes 1.69GiB; PyTorch activation peak memory takes 1.06GiB; the rest of the memory reserved for KV Cache is 57.57GiB.
+INFO 07-08 22:51:26 [worker.py:294] Memory profiling takes 2.31 seconds
+INFO 07-08 22:51:26 [worker.py:294] the current vLLM instance can use total_gpu_memory (140.06GiB) x gpu_memory_utilization (0.90) = 126.06GiB
+INFO 07-08 22:51:26 [worker.py:294] model weights take 65.74GiB; non_torch_memory takes 1.94GiB; PyTorch activation peak memory takes 1.32GiB; the rest of the memory reserved for KV Cache is 57.06GiB.
+INFO 07-08 22:51:26 [executor_base.py:113] # cuda blocks: 23371, # CPU blocks: 1638
+INFO 07-08 22:51:26 [executor_base.py:118] Maximum concurrency for 8192 tokens per request: 45.65x
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:51:29 [model_runner.py:1513] Capturing cudagraphs for decoding. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI. If out-of-memory error occurs during cudagraph capture, consider decreasing `gpu_memory_utilization` or switching to eager mode. You can also reduce the `max_num_seqs` as needed to decrease memory usage.
+INFO 07-08 22:51:29 [model_runner.py:1513] Capturing cudagraphs for decoding. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI. If out-of-memory error occurs during cudagraph capture, consider decreasing `gpu_memory_utilization` or switching to eager mode. You can also reduce the `max_num_seqs` as needed to decrease memory usage.
+Capturing CUDA graph shapes:   0%|          | 0/35 [00:00<?, ?it/s]Capturing CUDA graph shapes:   3%|▎         | 1/35 [00:00<00:18,  1.85it/s]Capturing CUDA graph shapes:   6%|▌         | 2/35 [00:01<00:17,  1.90it/s]Capturing CUDA graph shapes:   9%|▊         | 3/35 [00:01<00:17,  1.88it/s]Capturing CUDA graph shapes:  11%|█▏        | 4/35 [00:02<00:16,  1.85it/s]Capturing CUDA graph shapes:  14%|█▍        | 5/35 [00:02<00:16,  1.80it/s]Capturing CUDA graph shapes:  17%|█▋        | 6/35 [00:03<00:16,  1.76it/s]Capturing CUDA graph shapes:  20%|██        | 7/35 [00:03<00:15,  1.76it/s]Capturing CUDA graph shapes:  23%|██▎       | 8/35 [00:04<00:15,  1.77it/s]Capturing CUDA graph shapes:  26%|██▌       | 9/35 [00:05<00:15,  1.66it/s]Capturing CUDA graph shapes:  29%|██▊       | 10/35 [00:05<00:15,  1.66it/s]Capturing CUDA graph shapes:  31%|███▏      | 11/35 [00:06<00:15,  1.55it/s]Capturing CUDA graph shapes:  34%|███▍      | 12/35 [00:07<00:14,  1.61it/s]Capturing CUDA graph shapes:  37%|███▋      | 13/35 [00:07<00:14,  1.52it/s]Capturing CUDA graph shapes:  40%|████      | 14/35 [00:08<00:13,  1.60it/s]Capturing CUDA graph shapes:  43%|████▎     | 15/35 [00:08<00:12,  1.61it/s]Capturing CUDA graph shapes:  46%|████▌     | 16/35 [00:09<00:11,  1.66it/s]Capturing CUDA graph shapes:  49%|████▊     | 17/35 [00:10<00:10,  1.64it/s]Capturing CUDA graph shapes:  51%|█████▏    | 18/35 [00:10<00:10,  1.66it/s]Capturing CUDA graph shapes:  54%|█████▍    | 19/35 [00:11<00:09,  1.65it/s]Capturing CUDA graph shapes:  57%|█████▋    | 20/35 [00:11<00:09,  1.63it/s]Capturing CUDA graph shapes:  60%|██████    | 21/35 [00:12<00:08,  1.65it/s]Capturing CUDA graph shapes:  63%|██████▎   | 22/35 [00:13<00:07,  1.69it/s]Capturing CUDA graph shapes:  66%|██████▌   | 23/35 [00:13<00:07,  1.65it/s]Capturing CUDA graph shapes:  69%|██████▊   | 24/35 [00:14<00:06,  1.74it/s]Capturing CUDA graph shapes:  71%|███████▏  | 25/35 [00:14<00:05,  1.83it/s]Capturing CUDA graph shapes:  74%|███████▍  | 26/35 [00:15<00:04,  1.94it/s]Capturing CUDA graph shapes:  77%|███████▋  | 27/35 [00:15<00:04,  1.90it/s]Capturing CUDA graph shapes:  80%|████████  | 28/35 [00:16<00:03,  1.89it/s]Capturing CUDA graph shapes:  83%|████████▎ | 29/35 [00:16<00:03,  1.81it/s]Capturing CUDA graph shapes:  86%|████████▌ | 30/35 [00:17<00:02,  1.71it/s]Capturing CUDA graph shapes:  89%|████████▊ | 31/35 [00:18<00:02,  1.72it/s]Capturing CUDA graph shapes:  91%|█████████▏| 32/35 [00:18<00:01,  1.76it/s][1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:51:47 [custom_all_reduce.py:196] Registering 5635 cuda graph addresses
+Capturing CUDA graph shapes:  94%|█████████▍| 33/35 [00:19<00:01,  1.77it/s]Capturing CUDA graph shapes:  97%|█████████▋| 34/35 [00:19<00:00,  1.79it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:20<00:00,  1.70it/s]Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:20<00:00,  1.71it/s]
+INFO 07-08 22:51:49 [custom_all_reduce.py:196] Registering 5635 cuda graph addresses
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:51:49 [model_runner.py:1671] Graph capturing finished in 21 secs, took 0.72 GiB
+INFO 07-08 22:51:49 [model_runner.py:1671] Graph capturing finished in 21 secs, took 0.72 GiB
+INFO 07-08 22:51:49 [llm_engine.py:428] init engine (profile, create kv cache, warmup model) took 26.01 seconds
+[2025-07-08 22:51:50] [INFO] Running initial generation (VeritasLLM Steps 0-3)...
+2025-07-08 22:51:50,444 - INFO - Running initial generation (VeritasLLM Steps 0-3)...
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 138.27it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:14<00:00, 14.09s/it, est. speed input: 65.21 toks/s, output: 42.86 toks/s]Processed prompts: 100%|██████████| 1/1 [00:14<00:00, 14.09s/it, est. speed input: 65.21 toks/s, output: 42.86 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 304.31it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:03<00:00,  3.10s/it, est. speed input: 317.89 toks/s, output: 40.38 toks/s]Processed prompts: 100%|██████████| 1/1 [00:03<00:00,  3.10s/it, est. speed input: 317.89 toks/s, output: 40.38 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 444.41it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:07<00:00,  7.62s/it, est. speed input: 143.65 toks/s, output: 42.50 toks/s]Processed prompts: 100%|██████████| 1/1 [00:07<00:00,  7.62s/it, est. speed input: 143.65 toks/s, output: 42.50 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 262.65it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:01<00:00,  1.50s/it, est. speed input: 864.01 toks/s, output: 37.91 toks/s]Processed prompts: 100%|██████████| 1/1 [00:01<00:00,  1.50s/it, est. speed input: 864.01 toks/s, output: 37.91 toks/s]
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:04<00:00,  4.88s/it]Adding requests: 100%|██████████| 1/1 [00:04<00:00,  4.89s/it]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  1.53it/s, est. speed input: 618.49 toks/s, output: 35.12 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  1.53it/s, est. speed input: 618.49 toks/s, output: 35.12 toks/s]
+2025-07-08 22:52:22,442 - INFO - JSON verification enabled. Verifying outputs...
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00,  1.91it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00,  1.91it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [01:39<00:00, 99.61s/it, est. speed input: 6.10 toks/s, output: 41.12 toks/s]Processed prompts: 100%|██████████| 1/1 [01:39<00:00, 99.61s/it, est. speed input: 6.10 toks/s, output: 41.12 toks/s]
+2025-07-08 22:54:02,592 - INFO - JSON verification enabled. Verifying outputs...
+2025-07-08 22:54:02,592 - WARNING - Invalid JSON at index 0. Will retry.
+2025-07-08 22:54:02,592 - WARNING - Raw output at index 0: {"Brand":":[{",", " :"", "value":"Paparazzi","source": ":[" ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,", " :", " ,",
+2025-07-08 22:54:02,592 - INFO - Retry attempt 1 for 1 failed JSON outputs.
+2025-07-08 22:54:02,592 - INFO - Added JSON instruction to retry prompts
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00,  2.08it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00,  2.08it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  5.35it/s, est. speed input: 3304.01 toks/s, output: 32.07 toks/s]Processed prompts: 100%|██████████| 1/1 [00:00<00:00,  5.34it/s, est. speed input: 3304.01 toks/s, output: 32.07 toks/s]
+2025-07-08 22:54:03,265 - INFO - Successfully fixed JSON at index 0 on retry 1
+[2025-07-08 22:54:03] [INFO] Initial generation complete.
+2025-07-08 22:54:03,281 - INFO - Initial generation complete.
+[2025-07-08 22:54:03] [INFO] Initial generation step completed (or column renamed).
+2025-07-08 22:54:03,282 - INFO - Initial generation step completed (or column renamed).
+[2025-07-08 22:54:03] [INFO] Extracting reasoning steps from initial raw output...
+2025-07-08 22:54:03,288 - INFO - Extracting reasoning steps from initial raw output...
+[2025-07-08 22:54:03] [INFO] Sample of extracted reasoning steps:
+2025-07-08 22:54:03,289 - INFO - Sample of extracted reasoning steps:
+[2025-07-08 22:54:03] [INFO] Pre-calculating a structured Action Plan for each item...
+2025-07-08 22:54:03,289 - INFO - Pre-calculating a structured Action Plan for each item...
+[2025-07-08 22:54:03] [INFO] Performing full pre-analysis to generate action plans...
+2025-07-08 22:54:03,289 - INFO - Performing full pre-analysis to generate action plans...
+<class 'pandas.core.frame.DataFrame'>
+Int64Index: 1 entries, 2 to 2
+Data columns (total 19 columns):
+ #   Column                            Non-Null Count  Dtype 
+---  ------                            --------------  ----- 
+ 0   ITEM_ID                           1 non-null      int64 
+ 1   title                             1 non-null      object
+ 2   description                       1 non-null      object
+ 3   seller_aspects                    1 non-null      object
+ 4   category_name                     1 non-null      object
+ 5   CATEG_ID                          1 non-null      int64 
+ 6   identify_prompt                   1 non-null      object
+ 7   identify_raw_output               1 non-null      object
+ 8   json_prompt_step1                 1 non-null      object
+ 9   identify_json_output              1 non-null      object
+ 10  json_prompt_step1_source          1 non-null      object
+ 11  identify_json_source              1 non-null      object
+ 12  generate_prompt                   1 non-null      object
+ 13  generated_gs                      1 non-null      object
+ 14  generate_gs_json_prompt           1 non-null      object
+ 15  generated_gs_json_output          1 non-null      object
+ 16  generate_gs_json_prompt_source    1 non-null      object
+ 17  generated_gs_json_output_source   1 non-null      object
+ 18  initial_generated_gs_json_output  1 non-null      object
+dtypes: int64(2), object(17)
+memory usage: 160.0+ bytes
+initial data_df we obtained None
+---
+Step 1: Analyze the Title and Description
+The title mentions "paparazzi jewelry Beautiful Silver Hoops With Diamond Accents BNWT," indicating the product is a type of jewelry, specifically earrings. The description further elaborates on the details, mentioning "silver hoops" with "diamond accents," "fishhooks for easy wear," and a "secure hook closure." This confirms the product is a pair of earrings.
+
+### Step 2: Use Seller-Provided Aspects to Refine Understanding
+The seller-provided aspects state the brand as 'Paparazzi' and the material as 'Mix Metals'. This information aligns with the description's mention of "mix metals" and reinforces the brand identity.
+
+### Step 3: Clearly Identify the Core Product
+Based on the analysis, the core product is a pair of women's silver hoop earrings with diamond accents.
+
+### Step 4: Identify Unreliable Category and Seller-Provided Aspects and Values
+Given the information, the Category "Jewelry & Watches:Fashion Jewelry:Earrings" is accurate and reliable. The Seller-Provided Aspects ('Brand': 'Paparazzi', 'Material': 'Mix Metals') are also consistent with the title and description. Therefore, there are no unreliable sources to ignore in this analysis.
+
+### Step 5: Generate Relevant Aspects and Values
+- **Brand**: Paparazzi (Source: Title, Seller Aspects)
+- **Type**: Earrings (Source: Title, Description, Category)
+- **Material**: Mix Metals (Source: Description, Seller Aspects)
+- **Style**: Hoop (Source: Title, Description)
+- **Accents**: Diamond (Source: Title, Description)
+- **Closure**: Hook (Source: Description)
+- **Skin Safety**: Lead and Nickel-Free (Source: Description)
+- **Gender**: Women's (Source: Inference (based on product description and common jewelry marketing))
+- **Occasion**: Any (Source: Description)
+- **Color**: Silver (Source: Title, Description)
+
+### Output
+---
+Generating Action Plans:   0%|          | 0/1 [00:00<?, ?it/s]Generating Action Plans: 100%|██████████| 1/1 [00:00<00:00, 2259.86it/s]
+[2025-07-08 22:54:03] [INFO] Action Plan generation complete.
+2025-07-08 22:54:03,291 - INFO - Action Plan generation complete.
+[2025-07-08 22:54:03] [INFO] Found 'generated_gs_json_output', renamed to 'current_gs_json_output' for self-refine loop.
+2025-07-08 22:54:03,292 - INFO - Found 'generated_gs_json_output', renamed to 'current_gs_json_output' for self-refine loop.
+[2025-07-08 22:54:03] [INFO] 
+--- Self-Refine Attempt: 1/1 ---
+2025-07-08 22:54:03,292 - INFO - 
+--- Self-Refine Attempt: 1/1 ---
+[2025-07-08 22:54:03] [INFO] Generating feedback analysis...
+2025-07-08 22:54:03,298 - INFO - Generating feedback analysis...
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 116.43it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:14<00:00, 14.05s/it, est. speed input: 213.46 toks/s, output: 41.57 toks/s]Processed prompts: 100%|██████████| 1/1 [00:14<00:00, 14.05s/it, est. speed input: 213.46 toks/s, output: 41.57 toks/s]
+[2025-07-08 22:54:17] [INFO] Feedback analysis complete.
+2025-07-08 22:54:17,358 - INFO - Feedback analysis complete.
+[2025-07-08 22:54:17] [INFO] Step 2b: Synthesizing actionable advice from analysis...
+2025-07-08 22:54:17,360 - INFO - Step 2b: Synthesizing actionable advice from analysis...
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 221.29it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:03<00:00,  3.90s/it, est. speed input: 326.05 toks/s, output: 41.49 toks/s]Processed prompts: 100%|██████████| 1/1 [00:03<00:00,  3.90s/it, est. speed input: 326.05 toks/s, output: 41.49 toks/s]
+[2025-07-08 22:54:21] [INFO] Actionable advice synthesis complete.
+2025-07-08 22:54:21,294 - INFO - Actionable advice synthesis complete.
+[2025-07-08 22:54:21] [INFO] Generating refined output...
+2025-07-08 22:54:21,328 - INFO - Generating refined output...
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00,  1.77it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00,  1.77it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:01<00:00,  1.01s/it, est. speed input: 1551.23 toks/s, output: 31.56 toks/s]Processed prompts: 100%|██████████| 1/1 [00:01<00:00,  1.01s/it, est. speed input: 1551.23 toks/s, output: 31.56 toks/s]
+2025-07-08 22:54:22,911 - INFO - JSON verification enabled. Verifying outputs...
+[2025-07-08 22:54:22] [INFO] Refinement generation complete.
+2025-07-08 22:54:22,912 - INFO - Refinement generation complete.
+[2025-07-08 22:54:22] [INFO] Saving final self-refined outputs to: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/generated_data/self_refine/FASHION_1_Llama-3.3-70B-Instruct_seller_tags_ums_def_ums_exps_des.pickle
+2025-07-08 22:54:22,942 - INFO - Saving final self-refined outputs to: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/generated_data/self_refine/FASHION_1_Llama-3.3-70B-Instruct_seller_tags_ums_def_ums_exps_des.pickle
+[2025-07-08 22:54:22] [INFO] Also saved CSV to: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_def_ums_exps_des/20250708_224923_Llama-3.3-70B-Instruct/sr_final.csv
+2025-07-08 22:54:22,955 - INFO - Also saved CSV to: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_def_ums_exps_des/20250708_224923_Llama-3.3-70B-Instruct/sr_final.csv
+[2025-07-08 22:54:22] [INFO] Self-Refine process completed.
+2025-07-08 22:54:22,955 - INFO - Self-Refine process completed.
+DataFrame saved to /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/generated_data/self_refine/FASHION_1_Llama-3.3-70B-Instruct_seller_tags_ums_def_ums_exps_des.pickle
+INFO 07-08 22:54:23 [multiproc_worker_utils.py:138] Terminating local vLLM worker processes
+[1;36m(VllmWorkerProcess pid=393442)[0;0m INFO 07-08 22:54:23 [multiproc_worker_utils.py:260] Worker exiting
+[rank0]:[W708 22:54:24.685726130 ProcessGroupNCCL.cpp:1476] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+/opt/conda/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 1 leaked shared_memory objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

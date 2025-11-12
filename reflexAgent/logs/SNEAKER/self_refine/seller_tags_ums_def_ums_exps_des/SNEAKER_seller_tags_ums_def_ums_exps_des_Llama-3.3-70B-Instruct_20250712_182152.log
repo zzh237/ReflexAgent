@@ -1,0 +1,17 @@
+INFO 07-12 18:22:03 [__init__.py:244] Automatically detected platform cuda.
+[2025-07-12 18:22:07] [INFO] Starting Self-Refine Process...
+2025-07-12 18:22:07,996 - INFO - Starting Self-Refine Process...
+[2025-07-12 18:22:08] [INFO] Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/SNEAKER/seller_tags_ums_def_ums_exps_des/20250712_182152_Llama-3.3-70B-Instruct
+2025-07-12 18:22:08,347 - INFO - Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/SNEAKER/seller_tags_ums_def_ums_exps_des/20250712_182152_Llama-3.3-70B-Instruct
+[2025-07-12 18:22:08] [INFO] Loading base data and aspect definitions...
+2025-07-12 18:22:08,347 - INFO - Loading base data and aspect definitions...
+[2025-07-12 18:22:12] [INFO] Loaded 954 category definitions.
+2025-07-12 18:22:12,420 - INFO - Loaded 954 category definitions.
+[2025-07-12 18:22:12] [INFO] Debug mode: processing 0 samples.
+2025-07-12 18:22:12,422 - INFO - Debug mode: processing 0 samples.
+[2025-07-12 18:22:12] [ERROR] No data to process after filtering. Exiting.
+2025-07-12 18:22:12,459 - ERROR - No data to process after filtering. Exiting.
+[GPU 0] Available memory: 139.55 GiB / 140.06 GiB
+[GPU 1] Available memory: 139.55 GiB / 140.06 GiB
+Transformation complete. Created nested dictionary with 954 categories.
+Transformation complete. Created nested dictionary with 954 categories.

@@ -1,0 +1,33 @@
+hhhhhhhhhhhhhh'h'h'h'HHHHHHHHHHHHHHHHHHHHHHHHHHHHINFO 07-11 04:28:34 [__init__.py:244] Automatically detected platform cuda.
+[2025-07-11 04:28:38] [INFO] Starting Self-Refine Process...
+2025-07-11 04:28:38,723 - INFO - Starting Self-Refine Process...
+[2025-07-11 04:28:39] [INFO] Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_def_ums_exps_des/20250711_042823_Llama-3.3-70B-Instruct
+2025-07-11 04:28:39,116 - INFO - Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_def_ums_exps_des/20250711_042823_Llama-3.3-70B-Instruct
+[2025-07-11 04:28:39] [INFO] Loading base data and aspect definitions...
+2025-07-11 04:28:39,116 - INFO - Loading base data and aspect definitions...
+[GPU 0] Available memory: 139.55 GiB / 140.06 GiB
+[GPU 1] Available memory: 139.55 GiB / 140.06 GiB
+Traceback (most recent call last):
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 686, in <module>
+    self_refine_main(sr_args)
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 245, in self_refine_main
+    data_df_raw, aspects_df = get_data_fashion(args.raw_data_file_path, args.aspects_file_path)
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/data.py", line 390, in get_data_fashion
+    df = pd.read_csv(RAW_DATA_FILE_PATH)
+  File "/opt/conda/lib/python3.9/site-packages/pandas/util/_decorators.py", line 311, in wrapper
+    return func(*args, **kwargs)
+  File "/opt/conda/lib/python3.9/site-packages/pandas/io/parsers/readers.py", line 586, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/opt/conda/lib/python3.9/site-packages/pandas/io/parsers/readers.py", line 482, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "/opt/conda/lib/python3.9/site-packages/pandas/io/parsers/readers.py", line 811, in __init__
+    self._engine = self._make_engine(self.engine)
+  File "/opt/conda/lib/python3.9/site-packages/pandas/io/parsers/readers.py", line 1040, in _make_engine
+    return mapping[engine](self.f, **self.options)  # type: ignore[call-arg]
+  File "/opt/conda/lib/python3.9/site-packages/pandas/io/parsers/c_parser_wrapper.py", line 51, in __init__
+    self._open_handles(src, kwds)
+  File "/opt/conda/lib/python3.9/site-packages/pandas/io/parsers/base_parser.py", line 222, in _open_handles
+    self.handles = get_handle(
+  File "/opt/conda/lib/python3.9/site-packages/pandas/io/common.py", line 702, in get_handle
+    handle = open(
+FileNotFoundError: [Errno 2] No such file or directory: '/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/data/SAMP_ITEM_SNEAKER_CATG_TAG_DESC_SPEC_1_decoded_lt5000.csv'

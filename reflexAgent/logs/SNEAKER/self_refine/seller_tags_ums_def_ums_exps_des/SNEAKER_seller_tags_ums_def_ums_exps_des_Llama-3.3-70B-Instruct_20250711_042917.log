@@ -1,0 +1,1263 @@
+INFO 07-11 04:29:30 [__init__.py:244] Automatically detected platform cuda.
+[2025-07-11 04:29:35] [INFO] Starting Self-Refine Process...
+2025-07-11 04:29:35,228 - INFO - Starting Self-Refine Process...
+[2025-07-11 04:29:35] [INFO] Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_def_ums_exps_des/20250711_042917_Llama-3.3-70B-Instruct
+2025-07-11 04:29:35,576 - INFO - Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_def_ums_exps_des/20250711_042917_Llama-3.3-70B-Instruct
+[2025-07-11 04:29:35] [INFO] Loading base data and aspect definitions...
+2025-07-11 04:29:35,576 - INFO - Loading base data and aspect definitions...
+[2025-07-11 04:29:36] [INFO] Loaded 954 category definitions.
+2025-07-11 04:29:36,010 - INFO - Loaded 954 category definitions.
+[2025-07-11 04:29:36] [INFO] Loading LLM: /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct (Llama-3.3-70B-Instruct)
+2025-07-11 04:29:36,010 - INFO - Loading LLM: /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct (Llama-3.3-70B-Instruct)
+[GPU 0] Available memory: 139.55 GiB / 140.06 GiB
+[GPU 1] Available memory: 139.55 GiB / 140.06 GiB
+Warning: Parsing error for aspect 'Color' in category '312' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '312' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '957' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '965' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '1265' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '1279' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '3001' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '3009' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '3263' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '10292' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '10298' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '10324' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '11525' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '11527' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '11530' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '11532' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '11872' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '14062' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '14070' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '14085' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '15629' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '15630' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '15709' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '15718' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '15719' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '15720' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '15735' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '15738' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '16119' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '16242' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '18786' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '19255' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '20291' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '21022' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '21205' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '29582' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '29618' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '31774' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '31802' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '31803' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '31804' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '33164' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '34071' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '36413' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '36431' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '36448' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '36870' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '40088' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '40101' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '43205' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '45220' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '45237' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Type' in category '45238' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '45238' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '45258' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '45279' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '50647' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '50677' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '50692' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '51586' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '52373' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '52382' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '52762' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '53369' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57714' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57715' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57720' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57721' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57723' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57885' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57886' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57887' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57919' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57927' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57929' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57974' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '60115' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '62230' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '67500' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '67661' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '67681' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '74962' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '74962' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '74969' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '74976' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '74990' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '74994' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '74996' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '75006' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '75035' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '75053' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '80913' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '80914' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '80914' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '82161' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '82563' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '82592' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '82594' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '84607' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '86207' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '90634' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '90635' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '91247' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '93720' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '98476' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '98477' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '98478' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '98735' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '98745' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '101437' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '101926' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '105387' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105417' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105418' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '105422' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105422' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105432' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '105432' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105440' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105444' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105471' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105472' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105509' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105511' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105512' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105514' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105515' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105516' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105520' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '105569' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '106128' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '107965' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '110235' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '110620' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '110634' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '110645' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '110655' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '110666' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '112428' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '114293' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '116724' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '122320' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '122321' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '122341' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '125473' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '125474' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '125475' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '127470' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '131474' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '131476' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '137839' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '137843' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '137856' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '140010' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '148486' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '151486' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '152354' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '152363' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '152807' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155101' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Model' in category '155202' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '155202' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155250' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155253' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155345' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155346' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155347' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155348' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155349' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155350' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155351' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '159799' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163129' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163130' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163132' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163148' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163149' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163525' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163526' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163528' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '163528' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163551' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163553' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163556' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163560' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '163570' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '163586' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '163587' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163600' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163601' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163606' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163607' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163608' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163619' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163627' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '163627' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163628' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '164351' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '165144' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '166734' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '169271' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '169284' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '169285' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '169302' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '172029' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '172030' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '172031' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '172032' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175524' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175525' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175527' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175528' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175627' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175628' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175629' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175629' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175630' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175631' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175632' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175633' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175641' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175642' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175643' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175644' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175645' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175646' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175651' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175769' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175769' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175770' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175771' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175772' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175772' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175773' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175774' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175775' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175776' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175777' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175777' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175778' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175779' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175780' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175780' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175781' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175782' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175783' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175784' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175785' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175786' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175787' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175789' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175790' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175791' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175792' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175793' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175794' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175795' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175796' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175799' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175806' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175807' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175819' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '176966' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '176968' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '176993' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '176996' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '176997' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '177649' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '177764' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '177765' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '178962' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '179693' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '180249' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180923' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180932' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180934' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180935' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180936' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180940' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180955' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182026' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182027' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182028' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182029' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182030' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182031' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182032' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182033' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182034' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182035' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182036' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182037' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182038' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182039' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182040' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182041' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182042' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182043' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182045' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182046' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182049' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182050' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182051' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182052' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182053' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182054' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182055' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182056' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182057' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182060' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182061' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182062' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182063' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '182100' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '182112' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182964' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182965' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182966' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182967' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '184493' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '184578' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '184581' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '184582' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '184594' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '185084' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '185101' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '185708' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260014' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260016' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260022' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260024' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260026' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260032' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '260034' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260326' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260329' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260749' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260750' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260751' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260770' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260789' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Model' in category '260790' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260801' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260985' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261974' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261975' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261976' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261977' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261978' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261979' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261980' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261981' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261982' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261983' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261984' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261985' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261986' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261987' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261988' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261989' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261990' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261991' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261992' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261993' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '261993' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '261994' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261994' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261995' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261996' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261999' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262000' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262001' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262002' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262003' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262004' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262005' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262006' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262007' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262008' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262010' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262011' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262012' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262013' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262014' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262015' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262023' (JSONDecodeError). Assigning empty value.
+Transformation complete. Created nested dictionary with 954 categories.
+Warning: Parsing error for aspect 'Color' in category '312' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '312' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '957' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '965' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '1265' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '1279' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '3001' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '3009' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '3263' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '10292' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '10298' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '10324' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '11525' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '11527' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '11530' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '11532' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '11872' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '14062' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '14070' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '14085' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '15629' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '15630' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '15709' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '15718' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '15719' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '15720' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '15735' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '15738' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '16119' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '16242' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '18786' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '19255' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '20291' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '21022' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '21205' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '29582' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '29618' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '31774' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '31802' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '31803' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '31804' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '33164' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '34071' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '36413' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '36431' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '36448' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '36870' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '40088' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '40101' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '43205' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '45220' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '45237' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Type' in category '45238' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '45238' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '45258' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '45279' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '50647' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '50677' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '50692' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '51586' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '52373' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '52382' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '52762' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '53369' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57714' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57715' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57720' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57721' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57723' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57885' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57886' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57887' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57919' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57927' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57929' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '57974' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '60115' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '62230' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '67500' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '67661' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '67681' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '74962' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '74962' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '74969' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '74976' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '74990' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '74994' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '74996' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '75006' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '75035' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '75053' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '80913' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '80914' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '80914' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '82161' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '82563' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '82592' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '82594' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '84607' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '86207' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '90634' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '90635' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '91247' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '93720' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '98476' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '98477' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '98478' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '98735' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '98745' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '101437' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '101926' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '105387' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105417' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105418' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '105422' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105422' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105432' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '105432' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105440' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105444' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105471' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105472' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105509' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105511' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105512' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105514' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105515' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105516' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '105520' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '105569' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '106128' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '107965' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '110235' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '110620' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '110634' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '110645' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '110655' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '110666' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '112428' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '114293' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '116724' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '122320' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '122321' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '122341' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '125473' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '125474' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '125475' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '127470' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '131474' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '131476' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '137839' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '137843' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '137856' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '140010' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '148486' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '151486' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '152354' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '152363' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '152807' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155101' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Model' in category '155202' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '155202' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155250' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155253' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155345' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155346' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155347' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155348' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155349' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155350' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '155351' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '159799' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163129' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163130' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163132' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163148' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163149' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163525' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163526' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163528' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '163528' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163551' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163553' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163556' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163560' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '163570' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '163586' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '163587' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163600' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163601' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163606' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163607' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163608' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163619' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163627' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '163627' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '163628' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '164351' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '165144' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '166734' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '169271' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '169284' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '169285' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '169302' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '172029' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '172030' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '172031' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '172032' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175524' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175525' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175527' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175528' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175627' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175628' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175629' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175629' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175630' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175631' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175632' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175633' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175641' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175642' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175643' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175644' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175645' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175646' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175651' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175769' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175769' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175770' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175771' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175772' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175772' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175773' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175774' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175775' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175776' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175777' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175777' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175778' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175779' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '175780' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175780' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175781' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175782' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175783' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175784' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175785' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175786' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175787' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175789' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175790' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175791' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175792' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175793' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175794' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175795' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175796' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175799' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175806' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175807' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '175819' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '176966' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '176968' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '176993' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '176996' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '176997' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '177649' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '177764' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '177765' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '178962' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '179693' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '180249' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180923' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180932' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180934' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180935' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180936' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180940' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '180955' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182026' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182027' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182028' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182029' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182030' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182031' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182032' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182033' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182034' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182035' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182036' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182037' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182038' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182039' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182040' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182041' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182042' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182043' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182045' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182046' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182049' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182050' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182051' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182052' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182053' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182054' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182055' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182056' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182057' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182060' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182061' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182062' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182063' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '182100' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '182112' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182964' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182965' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182966' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '182967' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '184493' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '184578' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '184581' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '184582' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '184594' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '185084' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '185101' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '185708' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260014' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260016' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260022' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260024' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260026' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260032' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '260034' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260326' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260329' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260749' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260750' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260751' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260770' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260789' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Model' in category '260790' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260801' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '260985' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261974' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261975' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261976' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261977' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261978' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261979' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261980' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261981' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261982' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261983' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261984' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261985' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261986' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261987' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261988' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261989' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261990' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261991' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261992' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261993' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '261993' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Brand' in category '261994' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261994' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261995' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261996' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '261999' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262000' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262001' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262002' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262003' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262004' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262005' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262006' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262007' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262008' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262010' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262011' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262012' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262013' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262014' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262015' (JSONDecodeError). Assigning empty value.
+Warning: Parsing error for aspect 'Color' in category '262023' (JSONDecodeError). Assigning empty value.
+Transformation complete. Created nested dictionary with 954 categories.
+INFO 07-11 04:29:54 [config.py:823] This model supports multiple tasks: {'generate', 'classify', 'embed', 'reward', 'score'}. Defaulting to 'generate'.
+INFO 07-11 04:29:54 [config.py:3268] Downcasting torch.float32 to torch.bfloat16.
+WARNING 07-11 04:29:54 [arg_utils.py:1642] --guided-decoding-backend=outlines is not supported by the V1 Engine. Falling back to V0. 
+INFO 07-11 04:29:54 [config.py:1946] Defaulting to use mp for distributed inference
+INFO 07-11 04:29:54 [llm_engine.py:230] Initializing a V0 LLM engine (v0.9.1) with config: model='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct', speculative_config=None, tokenizer='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config={}, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(backend='outlines', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=False, use_async_output_proc=True, pooler_config=None, compilation_config={"level":0,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":[],"splitting_ops":[],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"use_cudagraph":true,"cudagraph_num_of_warmups":0,"cudagraph_capture_sizes":[256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"max_capture_size":256,"local_cache_dir":null}, use_cached_outputs=False, 
+WARNING 07-11 04:29:54 [utils.py:2597] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 07-11 04:29:54 [multiproc_worker_utils.py:307] Reducing Torch parallelism from 112 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+INFO 07-11 04:29:56 [cuda.py:327] Using Flash Attention backend.
+WARNING 07-11 04:29:57 [env_override.py:17] NCCL_CUMEM_ENABLE is set to 0, skipping override. This may increase memory overhead with cudagraph+allreduce: https://github.com/NVIDIA/nccl/issues/1234
+/opt/conda/lib/python3.9/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+INFO 07-11 04:30:08 [__init__.py:244] Automatically detected platform cuda.
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:30:12 [multiproc_worker_utils.py:226] Worker ready; awaiting tasks
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:30:14 [cuda.py:327] Using Flash Attention backend.
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:30:14 [utils.py:1126] Found nccl from library libnccl.so.2
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:30:14 [pynccl.py:70] vLLM is using nccl==2.26.2
+INFO 07-11 04:30:14 [utils.py:1126] Found nccl from library libnccl.so.2
+INFO 07-11 04:30:14 [pynccl.py:70] vLLM is using nccl==2.26.2
+INFO 07-11 04:30:14 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:30:14 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
+INFO 07-11 04:30:14 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[1], buffer_handle=(1, 4194304, 6, 'psm_1d79eff7'), local_subscribe_addr='ipc:///tmp/aca97897-e311-442e-a6cb-ad255cb42878', remote_subscribe_addr=None, remote_addr_ipv6=False)
+INFO 07-11 04:30:14 [parallel_state.py:1065] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:30:14 [parallel_state.py:1065] rank 1 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 1, EP rank 1
+INFO 07-11 04:30:15 [model_runner.py:1171] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct...
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:30:15 [model_runner.py:1171] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/meta-llama--Llama-3.3-70B-Instruct...
+
+Loading safetensors checkpoint shards:   0% Completed | 0/62 [00:00<?, ?it/s]
+
+Loading safetensors checkpoint shards:   2% Completed | 1/62 [00:00<00:59,  1.03it/s]
+
+Loading safetensors checkpoint shards:   3% Completed | 2/62 [00:01<00:58,  1.03it/s]
+
+Loading safetensors checkpoint shards:   5% Completed | 3/62 [00:02<00:54,  1.08it/s]
+
+Loading safetensors checkpoint shards:   6% Completed | 4/62 [00:03<00:52,  1.11it/s]
+
+Loading safetensors checkpoint shards:   8% Completed | 5/62 [00:04<00:50,  1.12it/s]
+
+Loading safetensors checkpoint shards:  10% Completed | 6/62 [00:05<00:49,  1.14it/s]
+
+Loading safetensors checkpoint shards:  11% Completed | 7/62 [00:06<00:50,  1.09it/s]
+
+Loading safetensors checkpoint shards:  13% Completed | 8/62 [00:07<00:49,  1.10it/s]
+
+Loading safetensors checkpoint shards:  15% Completed | 9/62 [00:08<00:49,  1.07it/s]
+
+Loading safetensors checkpoint shards:  16% Completed | 10/62 [00:09<00:51,  1.01it/s]
+
+Loading safetensors checkpoint shards:  18% Completed | 11/62 [00:10<00:51,  1.00s/it]
+
+Loading safetensors checkpoint shards:  19% Completed | 12/62 [00:11<00:49,  1.01it/s]
+
+Loading safetensors checkpoint shards:  21% Completed | 13/62 [00:12<00:49,  1.00s/it]
+
+Loading safetensors checkpoint shards:  23% Completed | 14/62 [00:13<00:46,  1.04it/s]
+
+Loading safetensors checkpoint shards:  24% Completed | 15/62 [00:14<00:45,  1.04it/s]
+
+Loading safetensors checkpoint shards:  26% Completed | 16/62 [00:15<00:45,  1.00it/s]
+
+Loading safetensors checkpoint shards:  27% Completed | 17/62 [00:16<00:44,  1.02it/s]
+
+Loading safetensors checkpoint shards:  29% Completed | 18/62 [00:17<00:41,  1.06it/s]
+
+Loading safetensors checkpoint shards:  31% Completed | 19/62 [00:18<00:41,  1.03it/s]
+
+Loading safetensors checkpoint shards:  32% Completed | 20/62 [00:19<00:40,  1.05it/s]
+
+Loading safetensors checkpoint shards:  34% Completed | 21/62 [00:20<00:39,  1.04it/s]
+
+Loading safetensors checkpoint shards:  35% Completed | 22/62 [00:21<00:40,  1.01s/it]
+
+Loading safetensors checkpoint shards:  37% Completed | 23/62 [00:22<00:39,  1.00s/it]
+
+Loading safetensors checkpoint shards:  39% Completed | 24/62 [00:23<00:38,  1.03s/it]
+
+Loading safetensors checkpoint shards:  40% Completed | 25/62 [00:24<00:40,  1.09s/it]
+
+Loading safetensors checkpoint shards:  42% Completed | 26/62 [00:25<00:39,  1.10s/it]
+
+Loading safetensors checkpoint shards:  44% Completed | 27/62 [00:26<00:38,  1.10s/it]
+
+Loading safetensors checkpoint shards:  45% Completed | 28/62 [00:27<00:37,  1.10s/it]
+
+Loading safetensors checkpoint shards:  47% Completed | 29/62 [00:28<00:35,  1.08s/it]
+
+Loading safetensors checkpoint shards:  48% Completed | 30/62 [00:29<00:33,  1.05s/it]
+
+Loading safetensors checkpoint shards:  50% Completed | 31/62 [00:30<00:33,  1.08s/it]
+
+Loading safetensors checkpoint shards:  52% Completed | 32/62 [00:31<00:31,  1.05s/it]
+
+Loading safetensors checkpoint shards:  53% Completed | 33/62 [00:32<00:28,  1.01it/s]
+
+Loading safetensors checkpoint shards:  55% Completed | 34/62 [00:33<00:27,  1.00it/s]
+
+Loading safetensors checkpoint shards:  56% Completed | 35/62 [00:34<00:25,  1.04it/s]
+
+Loading safetensors checkpoint shards:  58% Completed | 36/62 [00:35<00:24,  1.07it/s]
+
+Loading safetensors checkpoint shards:  60% Completed | 37/62 [00:36<00:23,  1.05it/s]
+
+Loading safetensors checkpoint shards:  61% Completed | 38/62 [00:37<00:22,  1.06it/s]
+
+Loading safetensors checkpoint shards:  63% Completed | 39/62 [00:38<00:21,  1.05it/s]
+
+Loading safetensors checkpoint shards:  65% Completed | 40/62 [00:39<00:22,  1.01s/it]
+
+Loading safetensors checkpoint shards:  66% Completed | 41/62 [00:40<00:20,  1.03it/s]
+
+Loading safetensors checkpoint shards:  68% Completed | 42/62 [00:41<00:19,  1.05it/s]
+
+Loading safetensors checkpoint shards:  69% Completed | 43/62 [00:42<00:18,  1.03it/s]
+
+Loading safetensors checkpoint shards:  71% Completed | 44/62 [00:43<00:16,  1.06it/s]
+
+Loading safetensors checkpoint shards:  73% Completed | 45/62 [00:44<00:15,  1.09it/s]
+
+Loading safetensors checkpoint shards:  74% Completed | 46/62 [00:45<00:15,  1.06it/s]
+
+Loading safetensors checkpoint shards:  76% Completed | 47/62 [00:46<00:13,  1.07it/s]
+
+Loading safetensors checkpoint shards:  77% Completed | 48/62 [00:46<00:12,  1.09it/s]
+
+Loading safetensors checkpoint shards:  79% Completed | 49/62 [00:47<00:12,  1.06it/s]
+
+Loading safetensors checkpoint shards:  81% Completed | 50/62 [00:48<00:11,  1.08it/s]
+
+Loading safetensors checkpoint shards:  82% Completed | 51/62 [00:49<00:09,  1.10it/s]
+
+Loading safetensors checkpoint shards:  84% Completed | 52/62 [00:50<00:09,  1.07it/s]
+
+Loading safetensors checkpoint shards:  85% Completed | 53/62 [00:51<00:08,  1.09it/s]
+
+Loading safetensors checkpoint shards:  87% Completed | 54/62 [00:52<00:07,  1.11it/s]
+
+Loading safetensors checkpoint shards:  89% Completed | 55/62 [00:53<00:06,  1.07it/s]
+
+Loading safetensors checkpoint shards:  90% Completed | 56/62 [00:54<00:05,  1.08it/s]
+
+Loading safetensors checkpoint shards:  92% Completed | 57/62 [00:55<00:04,  1.10it/s]
+
+Loading safetensors checkpoint shards:  94% Completed | 58/62 [00:56<00:03,  1.07it/s]
+
+Loading safetensors checkpoint shards:  95% Completed | 59/62 [00:57<00:02,  1.09it/s]
+
+Loading safetensors checkpoint shards:  97% Completed | 60/62 [00:57<00:01,  1.10it/s]
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:31:14 [default_loader.py:272] Loading weights took 58.74 seconds
+
+Loading safetensors checkpoint shards:  98% Completed | 61/62 [00:58<00:00,  1.11it/s]
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:31:14 [model_runner.py:1203] Model loading took 65.7410 GiB and 59.080123 seconds
+
+Loading safetensors checkpoint shards: 100% Completed | 62/62 [00:59<00:00,  1.13it/s]
+
+Loading safetensors checkpoint shards: 100% Completed | 62/62 [00:59<00:00,  1.04it/s]
+
+INFO 07-11 04:31:15 [default_loader.py:272] Loading weights took 59.74 seconds
+INFO 07-11 04:31:15 [model_runner.py:1203] Model loading took 65.7410 GiB and 60.074648 seconds
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:31:18 [worker.py:294] Memory profiling takes 2.30 seconds
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:31:18 [worker.py:294] the current vLLM instance can use total_gpu_memory (140.06GiB) x gpu_memory_utilization (0.90) = 126.06GiB
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:31:18 [worker.py:294] model weights take 65.74GiB; non_torch_memory takes 1.69GiB; PyTorch activation peak memory takes 1.06GiB; the rest of the memory reserved for KV Cache is 57.57GiB.
+INFO 07-11 04:31:18 [worker.py:294] Memory profiling takes 2.46 seconds
+INFO 07-11 04:31:18 [worker.py:294] the current vLLM instance can use total_gpu_memory (140.06GiB) x gpu_memory_utilization (0.90) = 126.06GiB
+INFO 07-11 04:31:18 [worker.py:294] model weights take 65.74GiB; non_torch_memory takes 1.94GiB; PyTorch activation peak memory takes 1.32GiB; the rest of the memory reserved for KV Cache is 57.06GiB.
+INFO 07-11 04:31:18 [executor_base.py:113] # cuda blocks: 23371, # CPU blocks: 1638
+INFO 07-11 04:31:18 [executor_base.py:118] Maximum concurrency for 8192 tokens per request: 45.65x
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:31:21 [model_runner.py:1513] Capturing cudagraphs for decoding. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI. If out-of-memory error occurs during cudagraph capture, consider decreasing `gpu_memory_utilization` or switching to eager mode. You can also reduce the `max_num_seqs` as needed to decrease memory usage.
+INFO 07-11 04:31:21 [model_runner.py:1513] Capturing cudagraphs for decoding. This may lead to unexpected consequences if the model is not static. To run the model in eager mode, set 'enforce_eager=True' or use '--enforce-eager' in the CLI. If out-of-memory error occurs during cudagraph capture, consider decreasing `gpu_memory_utilization` or switching to eager mode. You can also reduce the `max_num_seqs` as needed to decrease memory usage.
+
+Capturing CUDA graph shapes:   0%|          | 0/35 [00:00<?, ?it/s]
+Capturing CUDA graph shapes:   3%|▎         | 1/35 [00:00<00:20,  1.67it/s]
+Capturing CUDA graph shapes:   6%|▌         | 2/35 [00:01<00:18,  1.74it/s]
+Capturing CUDA graph shapes:   9%|▊         | 3/35 [00:01<00:18,  1.78it/s]
+Capturing CUDA graph shapes:  11%|█▏        | 4/35 [00:02<00:17,  1.77it/s]
+Capturing CUDA graph shapes:  14%|█▍        | 5/35 [00:02<00:17,  1.75it/s]
+Capturing CUDA graph shapes:  17%|█▋        | 6/35 [00:03<00:16,  1.71it/s]
+Capturing CUDA graph shapes:  20%|██        | 7/35 [00:04<00:16,  1.65it/s]
+Capturing CUDA graph shapes:  23%|██▎       | 8/35 [00:04<00:17,  1.55it/s]
+Capturing CUDA graph shapes:  26%|██▌       | 9/35 [00:05<00:17,  1.51it/s]
+Capturing CUDA graph shapes:  29%|██▊       | 10/35 [00:06<00:16,  1.51it/s]
+Capturing CUDA graph shapes:  31%|███▏      | 11/35 [00:06<00:15,  1.52it/s]
+Capturing CUDA graph shapes:  34%|███▍      | 12/35 [00:07<00:14,  1.57it/s]
+Capturing CUDA graph shapes:  37%|███▋      | 13/35 [00:08<00:13,  1.62it/s]
+Capturing CUDA graph shapes:  40%|████      | 14/35 [00:08<00:12,  1.65it/s]
+Capturing CUDA graph shapes:  43%|████▎     | 15/35 [00:09<00:12,  1.66it/s]
+Capturing CUDA graph shapes:  46%|████▌     | 16/35 [00:09<00:11,  1.70it/s]
+Capturing CUDA graph shapes:  49%|████▊     | 17/35 [00:10<00:10,  1.75it/s]
+Capturing CUDA graph shapes:  51%|█████▏    | 18/35 [00:10<00:09,  1.76it/s]
+Capturing CUDA graph shapes:  54%|█████▍    | 19/35 [00:11<00:09,  1.73it/s]
+Capturing CUDA graph shapes:  57%|█████▋    | 20/35 [00:12<00:08,  1.73it/s]
+Capturing CUDA graph shapes:  60%|██████    | 21/35 [00:12<00:08,  1.73it/s]
+Capturing CUDA graph shapes:  63%|██████▎   | 22/35 [00:13<00:07,  1.69it/s]
+Capturing CUDA graph shapes:  66%|██████▌   | 23/35 [00:13<00:07,  1.66it/s]
+Capturing CUDA graph shapes:  69%|██████▊   | 24/35 [00:14<00:07,  1.55it/s]
+Capturing CUDA graph shapes:  71%|███████▏  | 25/35 [00:15<00:06,  1.57it/s]
+Capturing CUDA graph shapes:  74%|███████▍  | 26/35 [00:15<00:06,  1.50it/s]
+Capturing CUDA graph shapes:  77%|███████▋  | 27/35 [00:16<00:05,  1.54it/s]
+Capturing CUDA graph shapes:  80%|████████  | 28/35 [00:17<00:04,  1.58it/s]
+Capturing CUDA graph shapes:  83%|████████▎ | 29/35 [00:17<00:03,  1.54it/s][1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:31:39 [custom_all_reduce.py:196] Registering 5635 cuda graph addresses
+
+Capturing CUDA graph shapes:  86%|████████▌ | 30/35 [00:18<00:03,  1.54it/s]
+Capturing CUDA graph shapes:  89%|████████▊ | 31/35 [00:19<00:02,  1.51it/s]
+Capturing CUDA graph shapes:  91%|█████████▏| 32/35 [00:19<00:01,  1.62it/s]
+Capturing CUDA graph shapes:  94%|█████████▍| 33/35 [00:20<00:01,  1.78it/s]
+Capturing CUDA graph shapes:  97%|█████████▋| 34/35 [00:20<00:00,  1.91it/s]
+Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:21<00:00,  1.91it/s]
+Capturing CUDA graph shapes: 100%|██████████| 35/35 [00:21<00:00,  1.66it/s]
+INFO 07-11 04:31:42 [custom_all_reduce.py:196] Registering 5635 cuda graph addresses
+[1;36m(VllmWorkerProcess pid=806760)[0;0m INFO 07-11 04:31:42 [model_runner.py:1671] Graph capturing finished in 21 secs, took 0.72 GiB
+INFO 07-11 04:31:42 [model_runner.py:1671] Graph capturing finished in 21 secs, took 0.72 GiB
+INFO 07-11 04:31:42 [llm_engine.py:428] init engine (profile, create kv cache, warmup model) took 26.63 seconds
+[2025-07-11 04:31:43] [INFO] Running initial generation (VeritasLLM Steps 0-3)...
+2025-07-11 04:31:43,381 - INFO - Running initial generation (VeritasLLM Steps 0-3)...
+
+Adding requests:   0%|          | 0/117 [00:00<?, ?it/s]
+Adding requests:  40%|████      | 47/117 [00:00<00:00, 465.12it/s]
+Adding requests:  89%|████████▉ | 104/117 [00:00<00:00, 525.39it/s]
+Adding requests: 100%|██████████| 117/117 [00:00<00:00, 522.08it/s]
+
+Processed prompts:   0%|          | 0/117 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]
+Processed prompts:   1%|          | 1/117 [00:29<56:29, 29.22s/it, est. speed input: 35.80 toks/s, output: 15.37 toks/s]
+Processed prompts:   2%|▏         | 2/117 [00:30<24:12, 12.63s/it, est. speed input: 64.49 toks/s, output: 30.42 toks/s]
+Processed prompts:   3%|▎         | 3/117 [00:30<13:20,  7.02s/it, est. speed input: 93.93 toks/s, output: 45.72 toks/s]
+Processed prompts:   3%|▎         | 4/117 [00:30<08:17,  4.40s/it, est. speed input: 124.94 toks/s, output: 60.84 toks/s]
+Processed prompts:   4%|▍         | 5/117 [00:31<05:31,  2.96s/it, est. speed input: 151.01 toks/s, output: 75.81 toks/s]
+Processed prompts:   5%|▌         | 6/117 [00:31<03:58,  2.15s/it, est. speed input: 179.92 toks/s, output: 90.34 toks/s]
+Processed prompts:   6%|▌         | 7/117 [00:33<03:26,  1.88s/it, est. speed input: 201.00 toks/s, output: 102.83 toks/s]
+Processed prompts:   8%|▊         | 9/117 [00:33<01:56,  1.08s/it, est. speed input: 252.29 toks/s, output: 133.55 toks/s]
+Processed prompts:   9%|▊         | 10/117 [00:34<01:46,  1.00it/s, est. speed input: 270.96 toks/s, output: 146.87 toks/s]
+Processed prompts:   9%|▉         | 11/117 [00:35<01:36,  1.10it/s, est. speed input: 292.28 toks/s, output: 160.38 toks/s]
+Processed prompts:  10%|█         | 12/117 [00:35<01:24,  1.25it/s, est. speed input: 314.60 toks/s, output: 174.45 toks/s]
+Processed prompts:  12%|█▏        | 14/117 [00:35<00:49,  2.08it/s, est. speed input: 364.01 toks/s, output: 206.51 toks/s]
+Processed prompts:  15%|█▍        | 17/117 [00:36<00:28,  3.45it/s, est. speed input: 457.63 toks/s, output: 254.10 toks/s]
+Processed prompts:  15%|█▌        | 18/117 [00:36<00:25,  3.93it/s, est. speed input: 482.55 toks/s, output: 269.85 toks/s]
+Processed prompts:  17%|█▋        | 20/117 [00:36<00:18,  5.31it/s, est. speed input: 533.37 toks/s, output: 301.80 toks/s]
+Processed prompts:  19%|█▉        | 22/117 [00:36<00:18,  5.11it/s, est. speed input: 602.73 toks/s, output: 331.26 toks/s]
+Processed prompts:  21%|██        | 24/117 [00:36<00:14,  6.53it/s, est. speed input: 650.82 toks/s, output: 363.22 toks/s]
+Processed prompts:  22%|██▏       | 26/117 [00:37<00:13,  6.95it/s, est. speed input: 699.11 toks/s, output: 393.92 toks/s]
+Processed prompts:  25%|██▍       | 29/117 [00:37<00:09,  9.28it/s, est. speed input: 769.38 toks/s, output: 442.05 toks/s]
+Processed prompts:  26%|██▋       | 31/117 [00:37<00:09,  8.96it/s, est. speed input: 811.53 toks/s, output: 472.48 toks/s]
+Processed prompts:  29%|██▉       | 34/117 [00:37<00:07, 10.60it/s, est. speed input: 878.02 toks/s, output: 520.02 toks/s]
+Processed prompts:  31%|███       | 36/117 [00:37<00:07, 11.06it/s, est. speed input: 925.18 toks/s, output: 551.30 toks/s]
+Processed prompts:  33%|███▎      | 39/117 [00:38<00:06, 12.98it/s, est. speed input: 1006.47 toks/s, output: 599.16 toks/s]
+Processed prompts:  35%|███▌      | 41/117 [00:38<00:05, 13.86it/s, est. speed input: 1075.94 toks/s, output: 630.95 toks/s]
+Processed prompts:  37%|███▋      | 43/117 [00:38<00:08,  9.22it/s, est. speed input: 1118.34 toks/s, output: 657.78 toks/s]
+Processed prompts:  38%|███▊      | 45/117 [00:38<00:07,  9.10it/s, est. speed input: 1155.64 toks/s, output: 687.84 toks/s]
+Processed prompts:  40%|████      | 47/117 [00:38<00:07,  9.98it/s, est. speed input: 1205.50 toks/s, output: 719.14 toks/s]
+Processed prompts:  42%|████▏     | 49/117 [00:39<00:06, 10.23it/s, est. speed input: 1257.93 toks/s, output: 749.84 toks/s]
+Processed prompts:  44%|████▎     | 51/117 [00:39<00:05, 11.04it/s, est. speed input: 1301.31 toks/s, output: 781.13 toks/s]
+Processed prompts:  45%|████▌     | 53/117 [00:39<00:07,  9.03it/s, est. speed input: 1351.28 toks/s, output: 809.03 toks/s]
+Processed prompts:  47%|████▋     | 55/117 [00:39<00:05, 10.63it/s, est. speed input: 1392.32 toks/s, output: 841.17 toks/s]
+Processed prompts:  50%|█████     | 59/117 [00:39<00:03, 15.89it/s, est. speed input: 1480.29 toks/s, output: 907.82 toks/s]
+Processed prompts:  54%|█████▍    | 63/117 [00:39<00:02, 19.29it/s, est. speed input: 1569.16 toks/s, output: 973.46 toks/s]
+Processed prompts:  57%|█████▋    | 67/117 [00:40<00:02, 20.78it/s, est. speed input: 1662.38 toks/s, output: 1038.57 toks/s]
+Processed prompts:  61%|██████    | 71/117 [00:40<00:02, 21.80it/s, est. speed input: 1762.28 toks/s, output: 1103.62 toks/s]
+Processed prompts:  63%|██████▎   | 74/117 [00:40<00:01, 22.29it/s, est. speed input: 1828.05 toks/s, output: 1152.36 toks/s]
+Processed prompts:  66%|██████▌   | 77/117 [00:40<00:01, 22.68it/s, est. speed input: 1891.65 toks/s, output: 1201.14 toks/s]
+Processed prompts:  68%|██████▊   | 80/117 [00:40<00:02, 15.63it/s, est. speed input: 1969.18 toks/s, output: 1243.62 toks/s]
+Processed prompts:  72%|███████▏  | 84/117 [00:41<00:01, 18.17it/s, est. speed input: 2064.17 toks/s, output: 1309.29 toks/s]
+Processed prompts:  74%|███████▍  | 87/117 [00:41<00:02, 13.04it/s, est. speed input: 2109.08 toks/s, output: 1349.66 toks/s]
+Processed prompts:  76%|███████▌  | 89/117 [00:41<00:02, 13.74it/s, est. speed input: 2148.05 toks/s, output: 1381.54 toks/s]
+Processed prompts:  78%|███████▊  | 91/117 [00:41<00:01, 14.45it/s, est. speed input: 2195.03 toks/s, output: 1413.57 toks/s]
+Processed prompts:  79%|███████▉  | 93/117 [00:41<00:01, 15.13it/s, est. speed input: 2232.45 toks/s, output: 1445.59 toks/s]
+Processed prompts:  81%|████████  | 95/117 [00:41<00:01, 12.66it/s, est. speed input: 2271.79 toks/s, output: 1473.58 toks/s]
+Processed prompts:  84%|████████▍ | 98/117 [00:42<00:01, 13.09it/s, est. speed input: 2336.17 toks/s, output: 1520.25 toks/s]
+Processed prompts:  85%|████████▌ | 100/117 [00:42<00:01, 14.18it/s, est. speed input: 2377.79 toks/s, output: 1552.82 toks/s]
+Processed prompts:  87%|████████▋ | 102/117 [00:42<00:01, 12.86it/s, est. speed input: 2414.01 toks/s, output: 1582.08 toks/s]
+Processed prompts:  90%|████████▉ | 105/117 [00:42oooooodiswpeed input: 2534.75 toks/s, output: 1693.26 toks/s]
+Processed prompts:  97%|█████████▋| 113/117 [00:44<00:00,  7.28it/s, est. speed input: 2567.60 toks/s, output: 1722.84 toks/s]
+Processed prompts:  99%|█████████▉| 116/117 [00:44<00:00,  6.40it/s, est. speed input: 2612.48 toks/s, output: 1759.16 toks/s]
+Processed prompts: 100%|██████████| 117/117 [00:44<00:00,  6.50it/s, est. speed input: 2632.21 toks/s, output: 1773.04 toks/s]
+Processed prompts: 100%|██████████| 117/117 [00:44<00:00,  2.60it/s, est. speed input: 2632.21 toks/s, output: 1773.04 toks/s]
+
+Adding requests:   0%|          | 0/117 [00:00<?, ?it/s]
+Adding requests:  53%|█████▎    | 62/117 [00:00<00:00, 612.36it/s]
+Adding requests: 100%|██████████| 117/117 [00:00<00:00, 616.51it/s]
+
+Processed prompts:   0%|          | 0/117 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]
+Processed prompts:   1%|          | 1/117 [00:13<25:46, 13.33s/it, est. speed input: 70.05 toks/s, output: 6.82 toks/s]
+Processed prompts:   2%|▏         | 2/117 [00:13<10:45,  5.61s/it, est. speed input: 129.66 toks/s, output: 13.82 toks/s]
+Processed prompts:   3%|▎         | 3/117 [00:13<06:03,  3.19s/it, est. speed input: 193.56 toks/s, output: 20.95 toks/s]
+Processed prompts:   4%|▍         | 5/117 [00:14<02:44,  1.47s/it, est. speed input: 320.23 toks/s, output: 35.71 toks/s]
+Processed prompts:   8%|▊         | 9/117 [00:14<01:02,  1.73it/s, est. speed input: 557.96 toks/s, output: 66.76 toks/s]
+Processed prompts:  10%|█         | 12/117 [00:14<00:38,  2.72it/s, est. speed input: 738.65 toks/s, output: 89.88 toks/s]
+Processed prompts:  13%|█▎        | 15/117 [00:14<00:25,  4.02it/s, est. speed input: 911.48 toks/s, output: 113.38 toks/s]
+Processed prompts:  18%|█▊        | 21/117 [00:14<00:12,  7.57it/s, est. speed input: 1266.63 toks/s, output: 162.06 toks/s]
+Processed prompts:  21%|██▏       | 25/117 [00:14<00:09, 10.18it/s, est. speed input: 1478.47 toks/s, output: 194.56 toks/s]
+Processed prompts:  25%|██▍       | 29/117 [00:14<00:06, 12.86it/s, est. speed input: 1687.08 toks/s, output: 226.90 toks/s]
+Processed prompts:  28%|██▊       | 33/117 [00:15<00:05, 16.12it/s, est. speed input: 1912.04 toks/s, output: 259.90 toks/s]
+Processed prompts:  38%|███▊      | 44/117 [00:15<00:02, 30.08it/s, est. speed input: 2548.64 toks/s, output: 354.35 toks/s]
+Processed prompts:  44%|████▍     | 52/117 [00:15<00:01, 37.14it/s, est. speed input: 3012.39 toks/s, output: 422.08 toks/s]
+Processed prompts:  50%|█████     | 59/117 [00:15<00:01, 41.23it/s, est. speed input: 3397.24 toks/s, output: 481.67 toks/s]
+Processed prompts:  62%|██████▏   | 73/117 [00:15<00:00, 58.79it/s, est. speed input: 4239.21 toks/s, output: 607.05 toks/s]
+Processed prompts:  69%|██████▉   | 81/117 [00:15<00:00, 59.52it/s, est. speed input: 4675.61 toks/s, output: 677.09 toks/s]
+Processed prompts:  75%|███████▌  | 88/117 [00:15<00:00, 56.71it/s, est. speed input: 5054.25 toks/s, output: 738.13 toks/s]
+Processed prompts:  82%|████████▏ | 96/117 [00:15<00:00, 61.06it/s, est. speed input: 5480.39 toks/s, output: 811.05 toks/s]
+Processed prompts:  88%|████████▊ | 103/117 [00:16<00:00, 45.41it/s, est. speed input: 5817.36 toks/s, output: 868.86 toks/s]
+Processed prompts:  93%|█████████▎| 109/117 [00:16<00:00, 39.26it/s, est. speed input: 6100.27 toks/s, output: 920.19 toks/s]
+Processed prompts:  97%|█████████▋| 114/117 [00:16<00:00, 22.92it/s, est. speed input: 6149.57 toks/s, output: 945.52 toks/s]
+Processed prompts: 100%|██████████| 117/117 [00:17<00:00,  6.80it/s, est. speed input: 6204.67 toks/s, output: 962.58 toks/s]
+
+Adding requests:   0%|          | 0/117 [00:00<?, ?it/s]
+Adding requests:  50%|█████     | 59/117 [00:00<00:00, 589.65it/s]
+Adding requests: 100%|██████████| 117/117 [00:00<00:00, 606.67it/s]
+
+Processed prompts:   0%|          | 0/117 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]
+Processed prompts:   1%|          | 1/117 [00:14<28:45, 14.87s/it, est. speed input: 58.83 toks/s, output: 8.20 toks/s]
+Processed prompts:   2%|▏         | 2/117 [00:15<12:39,  6.61s/it, est. speed input: 109.14 toks/s, output: 16.76 toks/s]
+Processed prompts:   3%|▎         | 3/117 [00:15<06:59,  3.68s/it, est. speed input: 166.49 toks/s, output: 25.72 toks/s]
+Processed prompts:   3%|▎         | 4/117 [00:16<04:26,  2.36s/it, est. speed input: 209.08 toks/s, output: 34.65 toks/s]
+Processed prompts:   4%|▍         | 5/117 [00:16<03:03,  1.63s/it, est. speed input: 263.15 toks/s, output: 43.62 toks/s]
+Processed prompts:   7%|▋         | 8/117 [00:16<01:12,  1.50it/s, est. speed input: 413.94 toks/s, output: 72.64 toks/s]
+Processed prompts:   9%|▉         | 11/117 [00:17<00:43,  2.42it/s, est. speed input: 566.80 toks/s, output: 100.61 toks/s]
+Processed prompts:  12%|█▏        | 14/117 [00:17<00:28,  3.64it/s, est. speed input: 720.09 toks/s, output: 129.62 toks/s]
+Processed prompts:  14%|█▎        | 16/117 [00:17<00:25,  3.96it/s, est. speed input: 801.32 toks/s, output: 147.46 toks/s]
+Processed prompts:  15%|█▌        | 18/117 [00:17<00:21,  4.66it/s, est. speed input: 879.17 toks/s, output: 166.65 toks/s]
+Processed prompts:  21%|██▏       | 25/117 [00:18<00:09,  9.93it/s, est. speed input: 1238.47 toks/s, output: 239.94 toks/s]
+Processed prompts:  24%|██▍       | 28/117 [00:18<00:09,  9.34it/s, est. speed input: 1367.22 toks/s, output: 267.29 toks/s]
+Processed prompts:  26%|██▌       | 30/117 [00:18<00:08, 10.33it/s, est. speed input: 1460.96 toks/s, output: 288.04 toks/s]
+Processed prompts:  27%|██▋       | 32/117 [00:18<00:08,  9.60it/s, est. speed input: 1538.54 toks/s, output: 306.80 toks/s]
+Processed prompts:  29%|██▉       | 34/117 [00:19<00:10,  8.13it/s, est. speed input: 1599.59 toks/s, output: 324.00 toks/s]
+Processed prompts:  32%|███▏      | 37/117 [00:19<00:07, 10.69it/s, est. speed input: 1737.47 toks/s, output: 357.45 toks/s]
+Processed prompts:  33%|███▎      | 39/117 [00:19<00:06, 11.32it/s, est. speed input: 1819.64 toks/s, output: 378.61 toks/s]
+Processed prompts:  35%|███▌      | 41/117 [00:19<00:08,  9.43it/s, est. speed input: 1883.61 toks/s, output: 396.55 toks/s]
+Processed prompts:  37%|███▋      | 43/117 [00:19<00:07, 10.32it/s, est. speed input: 1958.34 toks/s, output: 418.00 toks/s]
+Processed prompts:  38%|███▊      | 45/117 [00:19<00:06, 11.13it/s, est. speed input: 2029.47 toks/s, output: 439.72 toks/s]
+Processed prompts:  40%|████      | 47/117 [00:20<00:06, 11.37it/s, est. speed input: 2091.87 toks/s, output: 460.81 toks/s]
+Processed prompts:  42%|████▏     | 49/117 [00:20<00:07,  8.55it/s, est. speed input: 2156.20 toks/s, output: 477.58 toks/s]
+Processed prompts:  44%|████▎     | 51/117 [00:21<00:12,  5.49it/s, est. speed input: 2170.22 toks/s, output: 488.51 toks/s]
+Processed prompts:  44%|████▍     | 52/117 [00:21<00:16,  3.86it/s, est. speed input: 2153.54 toks/s, output: 488.18 toks/s]
+Processed prompts:  45%|████▌     | 53/117 [00:22<00:16,  3.96it/s, est. speed input: 2174.03 toks/s, output: 496.98 toks/s]
+Processed prompts:  47%|████▋     | 55/117 [00:22<00:11,  5.23it/s, est. speed input: 2238.98 toks/s, output: 521.07 toks/s]
+Processed prompts:  49%|████▊     | 57/117 [00:22<00:09,  6.12it/s, est. speed input: 2298.18 toks/s, output: 543.97 toks/s]
+Processed prompts:  50%|████▉     | 58/117 [00:23<00:20,  2.94it/s, est. speed input: 2231.44 toks/s, output: 534.08 toks/s]
+Processed prompts:  51%|█████▏    | 60/117 [00:23<00:14,  3.90it/s, est. speed input: 2283.78 toks/s, output: 558.80 toks/s]
+Processed prompts:  52%|█████▏    | 61/117 [00:23<00:13,  4.22it/s, est. speed input: 2308.87 toks/s, output: 570.00 toks/s]
+Processed prompts:  53%|█████▎    | 62/117 [00:24<00:11,  4.71it/s, est. speed input: 2342.29 toks/s, output: 582.00 toks/s]
+Processed prompts:  54%|█████▍    | 63/117 [00:24<00:12,  4.47it/s, est. speed input: 2359.25 toks/s, output: 590.98 toks/s]
+Processed prompts:  55%|█████▍    | 64/117 [00:24<00:12,  4.17it/s, est. speed input: 2369.78 toks/s, output: 599.48 toks/s]
+Processed prompts:  56%|█████▋    | 66/117 [00:24<00:08,  5.82it/s, est. speed input: 2433.03 toks/s, output: 626.46 toks/s]
+Processed prompts:  57%|█████▋    | 67/117 [00:25<00:10,  4.55it/s, est. speed input: 2433.16 toks/s, output: 632.77 toks/s]
+Processed prompts:  58%|█████▊    | 68/117 [00:25<00:10,  4.72it/s, est. speed input: 2452.21 toks/s, output: 643.89 toks/s]
+Processed prompts:  60%|█████▉    | 70/117 [00:25<00:07,  6.11it/s, est. speed input: 2514.47 toks/s, output: 670.77 toks/s]
+Processed prompts:  61%|██████    | 71/117 [00:25<00:08,  5.55it/s, est. speed input: 2525.51 toks/s, output: 680.72 toks/s]
+Processed prompts:  63%|██████▎   | 74/117 [00:26<00:06,  6.23it/s, est. speed input: 2598.09 toks/s, output: 717.87 toks/s]
+Processed prompts:  65%|██████▍   | 76/117 [00:26<00:06,  6.51it/s, est. speed input: 2641.66 toks/s, output: 743.04 toks/s]
+Processed prompts:  66%|██████▌   | 77/117 [00:26<00:07,  5.52it/s, est. speed input: 2647.26 toks/s, output: 751.30 toks/s]
+Processed prompts:  68%|██████▊   | 79/117 [00:26<00:05,  7.14it/s, est. speed input: 2704.79 toks/s, output: 781.19 toks/s]
+Processed prompts:  68%|██████▊   | 80/117 [00:27<00:05,  6.82it/s, est. speed input: 2724.29 toks/s, output: 792.99 toks/s]
+Processed prompts:  69%|██████▉   | 81/117 [00:27<00:05,  7.11it/s, est. speed input: 2752.33 toks/s, output: 806.39 toks/s]
+Processed prompts:  73%|███████▎  | 85/117 [00:27<00:02, 11.00it/s, est. speed input: 2866.85 toks/s, output: 867.68 toks/s]
+Processed prompts:  74%|███████▍  | 87/117 [00:27<00:02, 10.79it/s, est. speed input: 2916.68 toks/s, output: 895.72 toks/s]
+Processed prompts:  76%|███████▌  | 89/117 [00:27<00:02, 11.14it/s, est. speed input: 2973.81 toks/s, output: 924.60 toks/s]
+Processed prompts:  78%|███████▊  | 91/117 [00:27<00:02, 10.94it/s, est. speed input: 3017.07 toks/s, output: 952.98 toks/s]
+Processed prompts:  79%|███████▉  | 93/117 [00:28<00:04,  5.21it/s, est. speed input: 2993.34 toks/s, output: 959.12 toks/s]
+Processed prompts:  80%|████████  | 94/117 [00:28<00:04,  5.23it/s, est. speed input: 3003.88 toks/s, output: 970.88 toks/s]
+Processed prompts:  82%|████████▏ | 96/117 [00:29<00:03,  6.87it/s, est. speed input: 3060.11 toks/s, output: 1003.35 toks/s]
+Processed prompts:  84%|████████▍ | 98/117 [00:29<00:04,  4.61it/s, est. speed input: 3048.71 toks/s, output: 1014.97 toks/s]
+Processed prompts:  85%|████████▌ | 100/117 [00:30<00:03,  4.26it/s, est. speed input: 3056.25 toks/s, output: 1033.64 toks/s]
+Processed prompts:  87%|████████▋ | 102/117 [00:30<00:03,  4.38it/s, est. speed input: 3074.60 toks/s, output: 1057.00 toks/s]
+Processed prompts:  88%|████████▊ | 103/117 [00:32<00:06,  2.14it/s, est. speed input: 2961.35 toks/s, output: 1026.49 toks/s]
+Processed prompts:  89%|████████▉ | 104/117 [00:32<00:05,  2.52it/s, est. speed input: 2979.14 toks/s, output: 1042.69 toks/s]
+Processed prompts:  90%|████████▉ | 105/117 [00:33<00:05,  2.09it/s, est. speed input: 2935.06 toks/s, output: 1039.42 toks/s]
+Processed prompts:  91%|█████████ | 106/117 [00:33<00:05,  1.94it/s, est. speed input: 2908.52 toks/s, output: 1040.93 toks/s]
+Processed prompts:  91%|█████████▏| 107/117 [00:33<00:04,  2.38it/s, est. speed input: 2923.49 toks/s, output: 1057.40 toks/s]
+Processed prompts:  92%|█████████▏| 108/117 [00:35<00:05,  1.65it/s, est. speed input: 2862.37 toks/s, output: 1045.56 toks/s]
+Processed prompts:  93%|█████████▎| 109/117 [00:35<00:05,  1.50it/s, est. speed input: 2820.71 toks/s, output: 1043.79 toks/s]
+Processed prompts:  94%|█████████▍| 110/117 [00:36<00:03,  1.96it/s, est. speed input: 2836.93 toks/s, output: 1062.30 toks/s]
+Processed prompts:  95%|█████████▍| 111/117 [00:37<00:05,  1.19it/s, est. speed input: 2737.83 toks/s, output: 1038.96 toks/s]
+Processed prompts:  97%|█████████▋| 113/117 [00:39<00:03,  1.29it/s, est. speed input: 2691.95 toks/s, output: 1047.61 toks/s]
+Processed prompts:  97%|█████████▋| 114/117 [00:48<00:08,  2.92s/it, est. speed input: 2181.44 toks/s, output: 867.76 toks/s] 
+Processed prompts:  98%|█████████▊| 115/117 [00:51<00:05,  2.96s/it, est. speed input: 2068.96 toks/s, output: 843.72 toks/s]
+Processed prompts:  99%|█████████▉| 116/117 [00:53<00:02,  2.67s/it, est. speed input: 2012.89 toks/s, output: 841.93 toks/s]
+Processed prompts: 100%|██████████| 117/117 [01:10<00:00,  6.57s/it, est. speed input: 1548.33 toks/s, output: 673.13 toks/s]
+Processed prompts: 100%|██████████| 117/117 [01:10<00:00,  1.67it/s, est. speed input: 1548.33 toks/s, output: 673.13 toks/s]
+
+Adding requests:   0%|          | 0/117 [00:00<?, ?it/s]
+Adding requests:  25%|██▍       | 29/117 [00:00<00:00, 286.54it/s]
+Adding requests:  52%|█████▏    | 61/117 [00:00<00:00, 301.97it/s]
+Adding requests:  79%|███████▉  | 93/117 [00:00<00:00, 306.26it/s]
+Adding requests: 100%|██████████| 117/117 [00:00<00:00, 308.13it/s]
+
+Processed prompts:   0%|          | 0/117 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               Processed prompts:   1%|          | 1/117 [01:13<2:22:51, 73.89s/it, est. speed input: 4.94 toks/s, output: 0.72 toks/s]Processed prompts:   2%|▏         | 2/117 [01:18<1:03:40, 33.22s/it, est. speed input: 8.66 toks/s, output: 1.40 toks/s]Processed prompts:   3%|▎         | 3/117 [01:20<36:19, 19.12s/it, est. speed input: 12.55 toks/s, output: 2.09 toks/s] Processed prompts:   3%|▎         | 4/117 [01:23<23:27, 12.46s/it, est. speed input: 16.44 toks/s, output: 2.76 toks/s]Processed prompts:   4%|▍         | 5/117 [01:24<15:36,  8.36s/it, est. speed input: 20.76 toks/s, output: 3.46 toks/s]Processed prompts:   6%|▌         | 7/117 [01:26<08:36,  4.69s/it, est. speed input: 29.64 toks/s, output: 4.83 toks/s]Processed prompts:   7%|▋         | 8/117 [01:27<06:51,  3.78s/it, est. speed input: 35.03 toks/s, output: 5.50 toks/s]Processed prompts:   9%|▊         | 10/117 [01:28<04:12,  2.36s/it, est. speed input: 43.07 toks/s, output: 6.91 toks/s]Processed prompts:  11%|█         | 13/117 [01:30<02:43,  1.57s/it, est. speed input: 56.95 toks/s, output: 8.95 toks/s]Processed prompts:  12%|█▏        | 14/117 [01:32<02:33,  1.49s/it, est. speed input: 60.25 toks/s, output: 9.58 toks/s]Processed prompts:  13%|█▎        | 15/117 [01:36<03:30,  2.06s/it, est. speed input: 61.08 toks/s, output: 9.93 toks/s]Processed prompts:  14%|█▎        | 16/117 [01:38<03:25,  2.04s/it, est. speed input: 63.84 toks/s, output: 10.49 toks/s]Processed prompts:  16%|█▌        | 19/117 [01:39<01:55,  1.18s/it, est. speed input: 74.06 toks/s, output: 12.67 toks/s]Processed prompts:  18%|█▊        | 21/117 [01:40<01:33,  1.03it/s, est. speed input: 79.87 toks/s, output: 14.06 toks/s]Processed prompts:  19%|█▉        | 22/117 [01:41<01:35,  1.01s/it, est. speed input: 82.19 toks/s, output: 14.67 toks/s]Processed prompts:  20%|█▉        | 23/117 [01:42<01:35,  1.01s/it, est. speed input: 85.27 toks/s, output: 15.29 toks/s]Processed prompts:  22%|██▏       | 26/117 [01:44<01:14,  1.22it/s, est. speed input: 94.22 toks/s, output: 17.31 toks/s]Processed prompts:  25%|██▍       | 29/117 [01:45<00:54,  1.61it/s, est. speed input: 102.84 toks/s, output: 19.47 toks/s]Processed prompts:  26%|██▋       | 31/117 [01:46<00:49,  1.73it/s, est. speed input: 108.54 toks/s, output: 20.85 toks/s]Processed prompts:  32%|███▏      | 37/117 [01:47<00:27,  2.90it/s, est. speed input: 129.36 toks/s, output: 25.34 toks/s]Processed prompts:  38%|███▊      | 44/117 [01:47<00:16,  4.33it/s, est. speed input: 150.90 toks/s, output: 30.63 toks/s]Processed prompts:  42%|████▏     | 49/117 [01:48<00:13,  4.89it/s, est. speed input: 165.86 toks/s, output: 34.34 toks/s]Processed prompts:  43%|████▎     | 50/117 [01:49<00:20,  3.27it/s, est. speed input: 166.85 toks/s, output: 34.70 toks/s]Processed prompts:  44%|████▎     | 51/117 [01:50<00:22,  2.95it/s, est. speed input: 168.89 toks/s, output: 35.31 toks/s]Processed prompts:  44%|████▍     | 52/117 [01:51<00:25,  2.56it/s, est. speed input: 170.78 toks/s, output: 35.89 toks/s]Processed prompts:  46%|████▌     | 54/117 [01:52<00:23,  2.63it/s, est. speed input: 176.11 toks/s, output: 37.28 toks/s]Processed prompts:  47%|████▋     | 55/117 [01:53<00:32,  1.92it/s, est. speed input: 177.30 toks/s, output: 37.70 toks/s]Processed prompts:  50%|████▉     | 58/117 [01:53<00:23,  2.55it/s, est. speed input: 185.22 toks/s, output: 39.95 toks/s]Processed prompts:  51%|█████▏    | 60/117 [01:54<00:20,  2.81it/s, est. speed input: 191.47 toks/s, output: 41.42 toks/s]Processed prompts:  52%|█████▏    | 61/117 [01:55<00:22,  2.50it/s, est. speed input: 193.47 toks/s, output: 42.03 toks/s]Processed prompts:  55%|█████▍    | 64/117 [01:55<00:16,  3.23it/s, est. speed input: 202.36 toks/s, output: 44.33 toks/s]Processed prompts:  56%|█████▋    | 66/117 [01:56<00:18,  2.70it/s, est. speed input: 206.39 toks/s, output: 45.61 toks/s]Processed prompts:  58%|█████▊    | 68/117 [01:57<00:16,  2.96it/s, est. speed input: 212.49 toks/s, output: 47.11 toks/s]Processed prompts:  60%|█████▉    | 70/117 [01:58<00:17,  2.65it/s, est. speed input: 216.64 toks/s, output: 48.44 toks/s]Processed prompts:  62%|██████▏   | 73/117 [01:59<00:15,  2.76it/s, est. speed input: 224.46 toks/s, output: 50.62 toks/s]Processed prompts:  64%|██████▍   | 75/117 [01:59<00:13,  3.16it/s, est. speed input: 229.87 toks/s, output: 52.20 toks/s]Processed prompts:  65%|██████▍   | 76/117 [01:59<00:13,  2.98it/s, est. speed input: 231.96 toks/s, output: 52.90 toks/s]Processed prompts:  70%|███████   | 82/117 [02:00<00:06,  5.70it/s, est. speed input: 251.02 toks/s, output: 58.03 toks/s]Processed prompts:  71%|███████   | 83/117 [02:00<00:06,  5.11it/s, est. speed input: 253.42 toks/s, output: 58.77 toks/s]Processed prompts:  72%|███████▏  | 84/117 [02:00<00:07,  4.54it/s, est. speed input: 255.75 toks/s, output: 59.49 toks/s]Processed prompts:  73%|███████▎  | 85/117 [02:01<00:07,  4.11it/s, est. speed input: 258.07 toks/s, output: 60.22 toks/s]Processed prompts:  74%|███████▍  | 87/117 [02:01<00:07,  3.79it/s, est. speed input: 262.39 toks/s, output: 61.74 toks/s]Processed prompts:  77%|███████▋  | 90/117 [02:02<00:05,  5.04it/s, est. speed input: 270.80 toks/s, output: 64.34 toks/s]Processed prompts:  81%|████████  | 95/117 [02:02<00:02,  8.10it/s, est. speed input: 285.81 toks/s, output: 68.83 toks/s]Processed prompts:  83%|████████▎ | 97/117 [02:02<00:02,  8.02it/s, est. speed input: 291.29 toks/s, output: 70.56 toks/s]Processed prompts:  84%|████████▍ | 98/117 [02:02<00:02,  7.23it/s, est. speed input: 294.23 toks/s, output: 71.38 toks/s]Processed prompts:  85%|████████▍ | 99/117 [02:03<00:02,  6.88it/s, est. speed input: 296.68 toks/s, output: 72.22 toks/s]Processed prompts:  85%|████████▌ | 100/117 [02:03<00:02,  5.95it/s, est. speed input: 300.10 toks/s, output: 73.02 toks/s]Processed prompts:  86%|████████▋ | 101/117 [02:03<00:02,  5.94it/s, est. speed input: 302.54 toks/s, output: 73.88 toks/s]Processed prompts:  88%|████████▊ | 103/117 [02:03<00:02,  5.87it/s, est. speed input: 307.42 toks/s, output: 75.61 toks/s]Processed prompts:  89%|████████▉ | 104/117 [02:04<00:02,  6.28it/s, est. speed input: 310.12 toks/s, output: 76.52 toks/s]Processed prompts:  93%|█████████▎| 109/117 [02:04<00:00, 11.98it/s, est. speed input: 324.80 toks/s, output: 81.36 toks/s]Processed prompts:  96%|█████████▌| 112/117 [02:04<00:00, 13.81it/s, est. speed input: 333.40 toks/s, output: 84.27 toks/s]Processed prompts:  97%|█████████▋| 114/117 [02:04<00:00, 13.65it/s, est. speed input: 338.81 toks/s, output: 86.23 toks/s]Processed prompts:  99%|█████████▉| 116/117 [02:04<00:00, 14.23it/s, est. speed input: 344.45 toks/s, output: 88.24 toks/s]Processed prompts: 100%|██████████| 117/117 [02:04<00:00,  1.07s/it, est. speed input: 346.69 toks/s, output: 89.19 toks/s]
+2025-07-11 04:37:40,363 - INFO - JSON verification enabled. Verifying outputs...
+Adding requests:   0%|          | 0/117 [00:00<?, ?it/s]Adding requests:   1%|          | 1/117 [00:00<00:53,  2.15it/s]Adding requests:   2%|▏         | 2/117 [00:00<00:51,  2.25it/s]Adding requests:   3%|▎         | 3/117 [00:01<00:50,  2.27it/s]Adding requests:   3%|▎         | 4/117 [00:01<00:49,  2.28it/s]Adding requests:   4%|▍         | 5/117 [00:02<00:49,  2.28it/s]Adding requests:   5%|▌         | 6/117 [00:02<00:48,  2.29it/s]Adding requests:   6%|▌         | 7/117 [00:03<00:49,  2.23it/s]Adding requests:   7%|▋         | 8/117 [00:03<00:48,  2.26it/s]Adding requests:   8%|▊         | 9/117 [00:03<00:47,  2.28it/s]Adding requests:   9%|▊         | 10/117 [00:04<00:46,  2.30it/s]Adding requests:   9%|▉         | 11/117 [00:04<00:45,  2.32it/s]Adding requests:  10%|█         | 12/117 [00:05<00:45,  2.32it/s]Adding requests:  11%|█         | 13/117 [00:05<00:46,  2.22it/s]Adding requests:  12%|█▏        | 14/117 [00:06<00:47,  2.15it/s]Adding requests:  13%|█▎        | 15/117 [00:06<00:48,  2.11it/s]Adding requests:  14%|█▎        | 16/117 [00:07<00:48,  2.06it/s]Adding requests:  15%|█▍        | 17/117 [00:07<00:49,  2.03it/s]Adding requests:  15%|█▌        | 18/117 [00:08<00:48,  2.04it/s]Adding requests:  16%|█▌        | 19/117 [00:08<00:49,  1.99it/s]Adding requests:  17%|█▋        | 20/117 [00:09<00:48,  1.99it/s]Adding requests:  18%|█▊        | 21/117 [00:09<00:47,  2.00it/s]Adding requests:  19%|█▉        | 22/117 [00:10<00:45,  2.09it/s]Adding requests:  20%|█▉        | 23/117 [00:10<00:43,  2.15it/s]Adding requests:  21%|██        | 24/117 [00:11<00:42,  2.19it/s]Adding requests:  21%|██▏       | 25/117 [00:11<00:41,  2.23it/s]Adding requests:  22%|██▏       | 26/117 [00:11<00:40,  2.25it/s]Adding requests:  23%|██▎       | 27/117 [00:12<00:39,  2.27it/s]Adding requests:  24%|██▍       | 28/117 [00:12<00:39,  2.28it/s]Adding requests:  25%|██▍       | 29/117 [00:13<00:38,  2.29it/s]Adding requests:  26%|██▌       | 30/117 [00:13<00:37,  2.30it/s]Adding requests:  26%|██▋       | 31/117 [00:14<00:37,  2.30it/s]Adding requests:  27%|██▋       | 32/117 [00:14<00:36,  2.30it/s]Adding requests:  28%|██▊       | 33/117 [00:14<00:36,  2.32it/s]Adding requests:  29%|██▉       | 34/117 [00:15<00:35,  2.32it/s]Adding requests:  30%|██▉       | 35/117 [00:15<00:35,  2.31it/s]Adding requests:  31%|███       | 36/117 [00:16<00:35,  2.30it/s]Adding requests:  32%|███▏      | 37/117 [00:16<00:35,  2.26it/s]Adding requests:  32%|███▏      | 38/117 [00:17<00:34,  2.28it/s]Adding requests:  33%|███▎      | 39/117 [00:17<00:34,  2.29it/s]Adding requests:  34%|███▍      | 40/117 [00:18<00:33,  2.30it/s]Adding requests:  35%|███▌      | 41/117 [00:18<00:32,  2.32it/s]Adding requests:  36%|███▌      | 42/117 [00:18<00:32,  2.31it/s]Adding requests:  37%|███▋      | 43/117 [00:19<00:31,  2.32it/s]Adding requests:  38%|███▊      | 44/117 [00:19<00:31,  2.32it/s]Adding requests:  38%|███▊      | 45/117 [00:20<00:30,  2.33it/s]Adding requests:  39%|███▉      | 46/117 [00:20<00:30,  2.29it/s]Adding requests:  40%|████      | 47/117 [00:21<00:31,  2.23it/s]Adding requests:  41%|████      | 48/117 [00:21<00:31,  2.17it/s]Adding requests:  42%|████▏     | 49/117 [00:22<00:31,  2.13it/s]Adding requests:  43%|████▎     | 50/117 [00:22<00:31,  2.10it/s]Adding requests:  44%|████▎     | 51/117 [00:23<00:31,  2.09it/s]Adding requests:  44%|████▍     | 52/117 [00:23<00:32,  2.02it/s]Adding requests:  45%|████▌     | 53/117 [00:24<00:31,  2.03it/s]Adding requests:  46%|████▌     | 54/117 [00:24<00:31,  2.03it/s]Adding requests:  47%|████▋     | 55/117 [00:25<00:30,  2.00it/s]Adding requests:  48%|████▊     | 56/117 [00:25<00:29,  2.05it/s]Adding requests:  49%|████▊     | 57/117 [00:25<00:28,  2.12it/s]Adding requests:  50%|████▉     | 58/117 [00:26<00:27,  2.18it/s]Adding requests:  50%|█████     | 59/117 [00:26<00:26,  2.22it/s]Adding requests:  51%|█████▏    | 60/117 [00:27<00:25,  2.24it/s]Adding requests:  52%|█████▏    | 61/117 [00:27<00:24,  2.26it/s]Adding requests:  53%|█████▎    | 62/117 [00:28<00:24,  2.28it/s]Adding requests:  54%|█████▍    | 63/117 [00:28<00:23,  2.30it/s]Adding requests:  55%|█████▍    | 64/117 [00:28<00:23,  2.30it/s]Adding requests:  56%|█████▌    | 65/117 [00:29<00:22,  2.31it/s]Adding requests:  56%|█████▋    | 66/117 [00:29<00:22,  2.31it/s]Adding requests:  57%|█████▋    | 67/117 [00:30<00:21,  2.31it/s]Adding requests:  58%|█████▊    | 68/117 [00:30<00:21,  2.31it/s]Adding requests:  59%|█████▉    | 69/117 [00:31<00:20,  2.29it/s]Adding requests:  60%|█████▉    | 70/117 [00:31<00:20,  2.30it/s]Adding requests:  61%|██████    | 71/117 [00:32<00:19,  2.30it/s]Adding requests:  62%|██████▏   | 72/117 [00:32<00:19,  2.31it/s]Adding requests:  62%|██████▏   | 73/117 [00:32<00:18,  2.32it/s]Adding requests:  63%|██████▎   | 74/117 [00:33<00:18,  2.32it/s]Adding requests:  64%|██████▍   | 75/117 [00:33<00:18,  2.32it/s]Adding requests:  65%|██████▍   | 76/117 [00:34<00:17,  2.33it/s]Adding requests:  66%|██████▌   | 77/117 [00:34<00:17,  2.32it/s]Adding requests:  67%|██████▋   | 78/117 [00:35<00:16,  2.33it/s]Adding requests:  68%|██████▊   | 79/117 [00:35<00:16,  2.34it/s]Adding requests:  68%|██████▊   | 80/117 [00:35<00:16,  2.26it/s]Adding requests:  69%|██████▉   | 81/117 [00:36<00:16,  2.20it/s]Adding requests:  70%|███████   | 82/117 [00:36<00:16,  2.17it/s]Adding requests:  71%|███████   | 83/117 [00:37<00:15,  2.13it/s]Adding requests:  72%|███████▏  | 84/117 [00:37<00:15,  2.12it/s]Adding requests:  73%|███████▎  | 85/117 [00:38<00:15,  2.10it/s]Adding requests:  74%|███████▎  | 86/117 [00:38<00:14,  2.15it/s]Adding requests:  74%|███████▍  | 87/117 [00:39<00:13,  2.21it/s]Adding requests:  75%|███████▌  | 88/117 [00:39<00:12,  2.25it/s]Adding requests:  76%|███████▌  | 89/117 [00:40<00:12,  2.27it/s]Adding requests:  77%|███████▋  | 90/117 [00:40<00:11,  2.28it/s]Adding requests:  78%|███████▊  | 91/117 [00:40<00:11,  2.29it/s]Adding requests:  79%|███████▊  | 92/117 [00:41<00:10,  2.31it/s]Adding requests:  79%|███████▉  | 93/117 [00:41<00:10,  2.32it/s]Adding requests:  80%|████████  | 94/117 [00:42<00:09,  2.32it/s]Adding requests:  81%|████████  | 95/117 [00:42<00:09,  2.32it/s]Adding requests:  82%|████████▏ | 96/117 [00:43<00:09,  2.33it/s]Adding requests:  83%|████████▎ | 97/117 [00:43<00:08,  2.34it/s]Adding requests:  84%|████████▍ | 98/117 [00:43<00:08,  2.34it/s]Adding requests:  85%|████████▍ | 99/117 [00:44<00:07,  2.33it/s]Adding requests:  85%|████████▌ | 100/117 [00:44<00:07,  2.33it/s]Adding requests:  86%|████████▋ | 101/117 [00:45<00:06,  2.33it/s]Adding requests:  87%|████████▋ | 102/117 [00:45<00:06,  2.31it/s]Adding requests:  88%|████████▊ | 103/117 [00:46<00:06,  2.31it/s]Adding requests:  89%|████████▉ | 104/117 [00:46<00:05,  2.32it/s]Adding requests:  90%|████████▉ | 105/117 [00:46<00:05,  2.31it/s]Adding requests:  91%|█████████ | 106/117 [00:47<00:04,  2.32it/s]Adding requests:  91%|█████████▏| 107/117 [00:47<00:04,  2.25it/s]Adding requests:  92%|█████████▏| 108/117 [00:48<00:04,  2.19it/s]Adding requests:  93%|█████████▎| 109/117 [00:48<00:03,  2.13it/s]Adding requests:  94%|█████████▍| 110/117 [00:49<00:03,  2.19it/s]Adding requests:  95%|█████████▍| 111/117 [00:49<00:02,  2.16it/s]Adding requests:  96%|█████████▌| 112/117 [00:50<00:02,  2.04it/s]Adding requests:  97%|█████████▋| 113/117 [00:50<00:01,  2.04it/s]Adding requests:  97%|█████████▋| 114/117 [00:51<00:01,  2.05it/s]Adding requests:  98%|█████████▊| 115/117 [00:51<00:00,  2.12it/s]Adding requests:  99%|█████████▉| 116/117 [00:52<00:00,  2.18it/s]Adding requests: 100%|██████████| 117/117 [00:52<00:00,  2.23it/s]Adding requests: 100%|██████████| 117/117 [00:52<00:00,  2.23it/s]
+Processed prompts:   0%|          | 0/117 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts:   1%|          | 1/117 [02:18<4:27:32, 138.39s/it, est. speed input: 3.75 toks/s, output: 0.73 toks/s]Processed prompts:   2%|▏         | 2/117 [02:26<1:58:32, 61.85s/it, est. speed input: 6.74 toks/s, output: 1.42 toks/s] Processed prompts:   3%|▎         | 3/117 [02:29<1:06:07, 34.80s/it, est. speed input: 10.02 toks/s, output: 2.12 toks/s]Processed prompts:   3%|▎         | 4/117 [02:31<41:36, 22.10s/it, est. speed input: 13.21 toks/s, output: 2.82 toks/s]  Processed prompts:   4%|▍         | 5/117 [02:34<28:03, 15.03s/it, est. speed input: 17.29 toks/s, output: 3.50 toks/s]Processed prompts:   5%|▌         | 6/117 [02:39<21:35, 11.67s/it, est. speed input: 20.38 toks/s, output: 4.12 toks/s]Processed prompts:   6%|▌         | 7/117 [02:42<15:55,  8.69s/it, est. speed input: 24.15 toks/s, output: 4.79 toks/s]Processed prompts:   9%|▊         | 10/117 [02:43<06:55,  3.88s/it, est. speed input: 33.73 toks/s, output: 6.94 toks/s]Processed prompts:  10%|█         | 12/117 [02:48<06:00,  3.44s/it, est. speed input: 39.67 toks/s, output: 8.17 toks/s]Processed prompts:  12%|█▏        | 14/117 [03:00<07:20,  4.27s/it, est. speed input: 42.88 toks/s, output: 9.07 toks/s]Processed prompts:  13%|█▎        | 15/117 [03:03<06:41,  3.93s/it, est. speed input: 44.96 toks/s, output: 9.69 toks/s]Processed prompts:  14%|█▎        | 16/117 [03:05<06:05,  3.62s/it, est. speed input: 46.89 toks/s, output: 10.30 toks/s]Processed prompts:  15%|█▍        | 17/117 [03:07<05:32,  3.33s/it, est. speed input: 48.87 toks/s, output: 10.91 toks/s]Processed prompts:  15%|█▌        | 18/117 [03:10<05:02,  3.05s/it, est. speed input: 50.85 toks/s, output: 11.53 toks/s]Processed prompts:  17%|█▋        | 20/117 [03:11<03:17,  2.04s/it, est. speed input: 56.13 toks/s, output: 12.94 toks/s]Processed prompts:  19%|█▉        | 22/117 [03:12<02:21,  1.49s/it, est. speed input: 61.14 toks/s, output: 14.36 toks/s]Processed prompts:  20%|█▉        | 23/117 [03:14<02:31,  1.62s/it, est. speed input: 63.00 toks/s, output: 14.95 toks/s]Processed prompts:  21%|██▏       | 25/117 [03:15<01:51,  1.21s/it, est. speed input: 67.85 toks/s, output: 16.37 toks/s]Processed prompts:  22%|██▏       | 26/117 [03:16<01:47,  1.18s/it, est. speed input: 69.93 toks/s, output: 17.03 toks/s]Processed prompts:  23%|██▎       | 27/117 [03:17<01:44,  1.17s/it, est. speed input: 72.01 toks/s, output: 17.69 toks/s]Processed prompts:  24%|██▍       | 28/117 [03:20<02:06,  1.43s/it, est. speed input: 73.62 toks/s, output: 18.25 toks/s]Processed prompts:  25%|██▍       | 29/117 [03:21<01:56,  1.32s/it, est. speed input: 75.85 toks/s, output: 18.91 toks/s]Processed prompts:  26%|██▌       | 30/117 [03:22<01:46,  1.22s/it, est. speed input: 78.06 toks/s, output: 19.58 toks/s]Processed prompts:  26%|██▋       | 31/117 [03:23<01:37,  1.13s/it, est. speed input: 80.58 toks/s, output: 20.25 toks/s]Processed prompts:  30%|██▉       | 35/117 [03:23<00:47,  1.74it/s, est. speed input: 90.51 toks/s, output: 23.18 toks/s]Processed prompts:  32%|███▏      | 38/117 [03:24<00:36,  2.14it/s, est. speed input: 97.27 toks/s, output: 25.35 toks/s]Processed prompts:  36%|███▌      | 42/117 [03:25<00:26,  2.78it/s, est. speed input: 106.34 toks/s, output: 28.29 toks/s]Processed prompts:  38%|███▊      | 44/117 [03:26<00:27,  2.69it/s, est. speed input: 110.85 toks/s, output: 29.70 toks/s]Processed prompts:  41%|████      | 48/117 [03:28<00:31,  2.19it/s, est. speed input: 119.29 toks/s, output: 32.41 toks/s]Processed prompts:  44%|████▎     | 51/117 [03:29<00:25,  2.55it/s, est. speed input: 126.25 toks/s, output: 34.60 toks/s]Processed prompts:  44%|████▍     | 52/117 [03:30<00:28,  2.28it/s, est. speed input: 128.15 toks/s, output: 35.25 toks/s]Processed prompts:  45%|████▌     | 53/117 [03:31<00:31,  2.03it/s, est. speed input: 130.27 toks/s, output: 35.90 toks/s]Processed prompts:  47%|████▋     | 55/117 [03:33<00:43,  1.44it/s, est. speed input: 133.47 toks/s, output: 37.06 toks/s]Processed prompts:  48%|████▊     | 56/117 [03:34<00:50,  1.21it/s, est. speed input: 135.05 toks/s, output: 37.59 toks/s]Processed prompts:  49%|████▊     | 57/117 [03:35<00:47,  1.26it/s, est. speed input: 137.04 toks/s, output: 38.27 toks/s]Processed prompts:  51%|█████▏    | 60/117 [03:36<00:30,  1.87it/s, est. speed input: 143.86 toks/s, output: 40.50 toks/s]Processed prompts:  52%|█████▏    | 61/117 [03:36<00:30,  1.82it/s, est. speed input: 145.72 toks/s, output: 41.18 toks/s]Processed prompts:  53%|█████▎    | 62/117 [03:38<00:45,  1.22it/s, est. speed input: 146.75 toks/s, output: 41.63 toks/s]Processed prompts:  55%|█████▍    | 64/117 [03:40<00:39,  1.34it/s, est. speed input: 150.46 toks/s, output: 43.00 toks/s]Processed prompts:  56%|█████▌    | 65/117 [03:41<00:50,  1.03it/s, est. speed input: 151.38 toks/s, output: 43.45 toks/s]Processed prompts:  56%|█████▋    | 66/117 [03:42<00:45,  1.13it/s, est. speed input: 153.19 toks/s, output: 44.15 toks/s]Processed prompts:  57%|█████▋    | 67/117 [03:43<00:40,  1.22it/s, est. speed input: 155.03 toks/s, output: 44.85 toks/s]Processed prompts:  58%|█████▊    | 68/117 [03:43<00:38,  1.28it/s, est. speed input: 157.36 toks/s, output: 45.53 toks/s]Processed prompts:  59%|█████▉    | 69/117 [03:44<00:35,  1.35it/s, est. speed input: 159.74 toks/s, output: 46.22 toks/s]Processed prompts:  61%|██████    | 71/117 [03:45<00:29,  1.56it/s, est. speed input: 163.88 toks/s, output: 47.65 toks/s]Processed prompts:  62%|██████▏   | 72/117 [03:45<00:27,  1.63it/s, est. speed input: 165.74 toks/s, output: 48.37 toks/s]Processed prompts:  63%|██████▎   | 74/117 [03:46<00:19,  2.16it/s, est. speed input: 169.94 toks/s, output: 49.92 toks/s]Processed prompts:  64%|██████▍   | 75/117 [03:46<00:19,  2.11it/s, est. speed input: 172.18 toks/s, output: 50.64 toks/s]Processed prompts:  65%|██████▍   | 76/117 [03:48<00:29,  1.40it/s, est. speed input: 173.50 toks/s, output: 51.16 toks/s]Processed prompts:  66%|██████▌   | 77/117 [03:49<00:30,  1.29it/s, est. speed input: 175.00 toks/s, output: 51.79 toks/s]Processed prompts:  68%|██████▊   | 79/117 [03:49<00:20,  1.85it/s, est. speed input: 179.21 toks/s, output: 53.39 toks/s]Processed prompts:  68%|██████▊   | 80/117 [03:50<00:22,  1.64it/s, est. speed input: 180.99 toks/s, output: 54.05 toks/s]Processed prompts:  70%|███████   | 82/117 [03:51<00:15,  2.23it/s, est. speed input: 185.08 toks/s, output: 55.66 toks/s]Processed prompts:  72%|███████▏  | 84/117 [03:51<00:11,  2.85it/s, est. speed input: 189.37 toks/s, output: 57.29 toks/s]Processed prompts:  73%|███████▎  | 85/117 [03:51<00:11,  2.88it/s, est. speed input: 191.27 toks/s, output: 58.07 toks/s]Processed prompts:  74%|███████▍  | 87/117 [03:52<00:08,  3.59it/s, est. speed input: 195.40 toks/s, output: 59.72 toks/s]Processed prompts:  76%|███████▌  | 89/117 [03:52<00:06,  4.07it/s, est. speed input: 200.00 toks/s, output: 61.36 toks/s]Processed prompts:  77%|███████▋  | 90/117 [03:53<00:09,  2.93it/s, est. speed input: 201.65 toks/s, output: 62.04 toks/s]Processed prompts:  78%|███████▊  | 91/117 [03:53<00:08,  2.91it/s, est. speed input: 203.59 toks/s, output: 62.83 toks/s]Processed prompts:  79%|███████▊  | 92/117 [03:53<00:08,  3.06it/s, est. speed input: 205.69 toks/s, output: 63.63 toks/s]Processed prompts:  80%|████████  | 94/117 [03:54<00:06,  3.83it/s, est. speed input: 210.06 toks/s, output: 65.31 toks/s]Processed prompts:  81%|████████  | 95/117 [03:54<00:05,  3.67it/s, est. speed input: 212.05 toks/s, output: 66.11 toks/s]Processed prompts:  82%|████████▏ | 96/117 [03:54<00:05,  3.68it/s, est. speed input: 214.59 toks/s, output: 66.92 toks/s]Processed prompts:  83%|████████▎ | 97/117 [03:54<00:05,  3.77it/s, est. speed input: 216.65 toks/s, output: 67.75 toks/s]Processed prompts:  84%|████████▍ | 98/117 [03:55<00:04,  3.91it/s, est. speed input: 218.71 toks/s, output: 68.58 toks/s]Processed prompts:  85%|████████▍ | 99/117 [03:55<00:04,  4.04it/s, est. speed input: 220.78 toks/s, output: 69.41 toks/s]Processed prompts:  85%|████████▌ | 100/117 [03:55<00:04,  4.25it/s, est. speed input: 222.82 toks/s, output: 70.26 toks/s]Processed prompts:  86%|████████▋ | 101/117 [03:55<00:04,  3.68it/s, est. speed input: 224.64 toks/s, output: 71.06 toks/s]Processed prompts:  89%|████████▉ | 104/117 [03:56<00:01,  6.79it/s, est. speed input: 231.05 toks/s, output: 73.75 toks/s]Processed prompts:  90%|████████▉ | 105/117 [03:56<00:01,  6.98it/s, est. speed input: 233.08 toks/s, output: 74.63 toks/s]Processed prompts:  91%|█████████▏| 107/117 [03:56<00:01,  8.81it/s, est. speed input: 237.32 toks/s, output: 76.43 toks/s]Processed prompts:  93%|█████████▎| 109/117 [03:56<00:00,  9.15it/s, est. speed input: 241.44 toks/s, output: 78.22 toks/s]Processed prompts:  95%|█████████▍| 111/117 [03:56<00:00,  8.69it/s, est. speed input: 245.58 toks/s, output: 80.01 toks/s]Processed prompts:  96%|█████████▌| 112/117 [03:56<00:00,  8.52it/s, est. speed input: 247.63 toks/s, output: 80.92 toks/s]Processed prompts:  97%|█████████▋| 114/117 [03:57<00:00,  7.91it/s, est. speed input: 251.73 toks/s, output: 82.74 toks/s]Processed prompts:  98%|█████████▊| 115/117 [03:57<00:00,  6.88it/s, est. speed input: 253.72 toks/s, output: 83.66 toks/s]Processed prompts: 100%|██████████| 117/117 [03:58<00:00,  4.43it/s, est. speed input: 257.61 toks/s, output: 85.51 toks/s]Processed prompts: 100%|██████████| 117/117 [03:58<00:00,  2.04s/it, est. speed input: 257.61 toks/s, output: 85.51 toks/s]
+2025-07-11 04:42:31,080 - INFO - JSON verification enabled. Verifying outputs...
+[2025-07-11 04:42:31] [INFO] Restructuring the source JSON into the final nested format...
+2025-07-11 04:42:31,085 - INFO - Restructuring the source JSON into the final nested format...
+[2025-07-11 04:42:31] [INFO] Final JSON restructuring complete.
+2025-07-11 04:42:31,100 - INFO - Final JSON restructuring complete.
+[2025-07-11 04:42:31] [INFO] Initial generation complete.
+2025-07-11 04:42:31,173 - INFO - Initial generation complete.
+[2025-07-11 04:42:31] [INFO] Initial generation step completed (or column renamed).
+2025-07-11 04:42:31,173 - INFO - Initial generation step completed (or column renamed).
+[2025-07-11 04:42:31] [INFO] Extracting reasoning steps from initial raw output...
+2025-07-11 04:42:31,179 - INFO - Extracting reasoning steps from initial raw output...
+[2025-07-11 04:42:31] [INFO] Sample of extracted reasoning steps:
+2025-07-11 04:42:31,185 - INFO - Sample of extracted reasoning steps:
+2025-07-11 04:42:31,186 - INFO - Pre-calculating scores from source-annotated JSON...
+[2025-07-11 04:42:31] [INFO] Found 'generated_gs_json_output', renamed to 'current_gs_json_output' for self-refine loop.
+2025-07-11 04:42:31,195 - INFO - Found 'generated_gs_json_output', renamed to 'current_gs_json_output' for self-refine loop.
+[2025-07-11 04:42:31] [INFO] 
+--- Self-Refine Attempt: 1/1 ---
+2025-07-11 04:42:31,195 - INFO - 
+--- Self-Refine Attempt: 1/1 ---
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 117 entries, 0 to 116
+Data columns (total 20 columns):
+ #   Column                            Non-Null Count  Dtype 
+---  ------                            --------------  ----- 
+ 0   ITEM_ID                           117 non-null    int64 
+ 1   title                             117 non-null    object
+ 2   description                       117 non-null    object
+ 3   seller_aspects                    117 non-null    object
+ 4   category_name                     117 non-null    object
+ 5   CATEG_ID                          117 non-null    int64 
+ 6   identify_prompt                   117 non-null    object
+ 7   identify_raw_output               117 non-null    object
+ 8   json_prompt_step1                 117 non-null    object
+ 9   identify_json_output              117 non-null    object
+ 10  json_prompt_step1_source          117 non-null    object
+ 11  identify_json_source              117 non-null    object
+ 12  generate_prompt                   117 non-null    object
+ 13  generated_gs                      117 non-null    object
+ 14  generate_gs_json_prompt           117 non-null    object
+ 15  generated_gs_json_output          117 non-null    object
+ 16  generate_gs_json_prompt_source    117 non-null    object
+ 17  generated_gs_json_output_source   117 non-null    object
+ 18  final_structured_source_json      117 non-null    object
+ 19  initial_generated_gs_json_output  117 non-null    object
+dtypes: int64(2), object(18)
+memory usage: 18.4+ KB
+initial data_df we obtained None
+---
+Step 1: Analyze the Title and Description
+The title "Nike x Pendleton Air Force 1 By You Shoes Mens Size 9.5 Brown Multicolor" and the description "Nike x Pendleton Air Force 1 By You Shoes Mens Brown" clearly indicate that the product is a pair of shoes, specifically men's shoes, with a collaboration between Nike and Pendleton, and they are part of the Air Force 1 line.
+
+### Step 2: Use Seller-Provided Aspects to Refine Understanding
+The seller-provided aspects further detail the product, mentioning it's a Nike brand, for men, with a model of "Nike x Pendleton Air Force 1 By You", and lists various activities it's suitable for. This confirms the product is an athletic shoe designed for multiple uses.
+
+### Step 3: Clearly Identify the Core Product
+Based on the information, the core product is a pair of men's athletic shoes, specifically a collaborative design between Nike and Pendleton, under the Air Force 1 model.
+
+### Step 4: Identify Unreliable Category and Seller-Provided Aspects and Values
+Given the strong agreement between the title, description, and seller-provided aspects that the product is a shoe, specifically an athletic shoe, the category "Clothing, Shoes & Accessories:Men:Men's Shoes:Athletic Shoes" is actually reliable and aligns with the other information. However, the seller-provided aspect 'Upper Material': 'Suede' might be considered less reliable without further confirmation from the title or description, which mention "Brown Multicolor" but do not specify the material. The aspect 'Lining Material': 'Fabric' is also not directly confirmed by the title or description. The aspect 'Year Manufactured': '2020' is not confirmed by any other source provided.
+
+### Step 5: Generate Relevant Aspects and Values
+- **Brand**: Nike (Source: Title, Seller Aspects)
+- **Model**: Nike x Pendleton Air Force 1 By You (Source: Title, Seller Aspects)
+- **Color**: Brown Multicolor (Source: Title), Brown (Source: Description)
+- **Department**: Men (Source: Seller Aspects)
+- **Type**: Athletic (Source: Seller Aspects, Category)
+- **Size**: 9.5 (Source: Title)
+- **Style**: Sneaker (Source: Seller Aspects)
+- **Condition**: New With Box (box missing top/lid) (Source: Description)
+- **Authenticity**: 100% Authentic (Source: Description)
+- **Upper Material**: Suede (Source: Seller Aspects) *Note: This could be less reliable without further confirmation.
+- **Lining Material**: Fabric (Source: Seller Aspects) *Note: This is not directly confirmed by the title or description.
+- **Year Manufactured**: 2020 (Source: Seller Aspects) *Note: This is not confirmed by any other source.
+---
+[rank0]: Traceback (most recent call last):
+[rank0]:   File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 686, in <module>
+[rank0]:     self_refine_main(sr_args)
+[rank0]:   File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 431, in self_refine_main
+[rank0]:     prompt = generate_self_refine_prompt(
+[rank0]:   File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/utils.py", line 686, in generate_self_refine_prompt
+[rank0]:     status = determine_attribute_status(current_value, score, total_score, sources)
+[rank0]:   File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/utils.py", line 562, in determine_attribute_status
+[rank0]:     if score > 2:
+[rank0]: TypeError: '>' not supported between instances of 'NoneType' and 'int'
+[rank0]:[W711 04:42:33.289242354 ProcessGroupNCCL.cpp:1476] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+/opt/conda/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
+/opt/conda/lib/python3.9/multiprocessing/resource_tracker.py:216: UserWarning: resource_tracker: There appear to be 1 leaked shared_memory objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

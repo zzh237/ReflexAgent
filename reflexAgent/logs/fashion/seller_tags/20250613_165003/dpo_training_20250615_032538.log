@@ -1,0 +1,18 @@
+2025-06-15 03:25:38,232 - INFO - Logging to file: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/logs/fashion/seller_tags/20250613_165003/dpo_training_20250615_032538.log
+2025-06-15 03:25:38,232 - INFO - --- Starting DPO Fine-tuning ---
+2025-06-15 03:25:38,234 - INFO - Received arguments: Namespace(base_path='/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm', input_timestamp='20250613_165003', model_name='Qwen2.5-72B-Instruct', category_name_for_log='fashion', data_type_for_log='seller_tags', policy_model_path='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/Qwen--Qwen2.5-72B-Instruct', dpo_output_model_base_dir='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/dpo_finetuned_models', lora_r=16, lora_alpha=32, lora_dropout=0.05, lora_target_modules=['q_proj', 'v_proj', 'k_proj', 'o_proj', 'gate_proj', 'up_proj', 'down_proj'], dpo_beta=0.1, dpo_max_prompt_length=2048, dpo_max_length=4096, dpo_batch_size=1, dpo_grad_acc_steps=4, dpo_learning_rate=5e-06, dpo_max_steps=100, report_to='tensorboard', bf16_training=True, tensor_parallel_size=2, max_model_len=7168, trust_remote_code=True, merge_and_save_full_model=True, model_init_kwargs=None, ref_model_init_kwargs=None, generate_during_eval=False, model_adapter_name=None, ref_adapter_name=None, reference_free=False, padding_value=None, disable_dropout=False, label_pad_token_id=-100, truncation_mode='keep_end', max_completion_length=2048, precompute_ref_log_probs=False, dpo_label_smoothing=0.0, dpo_loss_type='sigmoid', use_logits_to_keep=False, padding_free=False, use_weighting=False, f_divergence_type='kl', f_alpha_divergence_coef=1.0, dataset_num_proc=None, rpo_alpha=None, ld_alpha=None, discopop_tau=1.0, precompute_ref_batch_size=None, force_use_ref_model=False, sync_ref_model=False)
+2025-06-15 03:25:38,234 - INFO - Expected DPO preference data path: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/seller_tags/20250613_165003_Qwen2.5-72B-Instruct/dpo/dpo_preference_data_finetuning.csv
+2025-06-15 03:25:38,234 - INFO - Loading tokenizer from base model: /data/ebay-slc-h200/notebooks/zzhang12/model_cache/Qwen--Qwen2.5-72B-Instruct
+2025-06-15 03:25:38,554 - INFO - Loading policy model for DPO from: /data/ebay-slc-h200/notebooks/zzhang12/model_cache/Qwen--Qwen2.5-72B-Instruct
+2025-06-15 03:26:21,591 - INFO - Policy model loaded. Reference model will be created by DPOTrainer if needed.
+2025-06-15 03:26:21,591 - INFO - Loading preference data from: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/seller_tags/20250613_165003_Qwen2.5-72B-Instruct/dpo/dpo_preference_data_finetuning.csv
+2025-06-15 03:26:21,616 - INFO - Sample prompt:
+Extract attributes for item: NEW Nike Air Max 270 Anthracite Black White Blue AH8050-028 Men’s Size 11
+2025-06-15 03:26:21,617 - INFO - Sample chosen:
+{"Department": "Men", "Product Line": "Nike Air Max", "Model": "Nike Air Max 270", "Brand": "Nike", "Material": "Mesh"}
+2025-06-15 03:26:21,617 - INFO - Sample rejected:
+{"Department": "Men", "Product Line": "Nike Air Max", "Model": "Nike Air Max 270", "Brand": "Nike", "Material": "Mesh, Rubber"}
+2025-06-15 03:26:21,623 - INFO - Preference data loaded: 201 records.
+2025-06-15 03:26:21,623 - INFO - Setting up PEFT LoRA configuration...
+2025-06-15 03:26:21,639 - INFO - DPO model outputs (adapters/checkpoints) will be saved to: /data/ebay-slc-h200/notebooks/zzhang12/model_cache/dpo_finetuned_models/Qwen2.5-72B-Instruct_20250613_165003_20250615_032538
+2025-06-15 03:26:21,732 - INFO - Initializing DPOTrainer...

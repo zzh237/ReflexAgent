@@ -1,0 +1,14 @@
+INFO 06-26 22:49:54 [__init__.py:244] Automatically detected platform cuda.
+2025-06-26 22:50:01,646 - INFO - Starting Self-Refine Process...
+2025-06-26 22:50:02,401 - INFO - Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/self_refine/seller_tags_ums_exps/20250626_224939_Llama-3.3-70B-Instruct
+2025-06-26 22:50:02,401 - INFO - Loading base data and aspect definitions...
+2025-06-26 22:50:06,581 - INFO - Loaded 944 category definitions.
+[GPU 0] Available memory: 139.55 GiB / 140.06 GiB
+[GPU 1] Available memory: 139.55 GiB / 140.06 GiB
+Transformation complete. Created nested dictionary with 944 categories.
+Traceback (most recent call last):
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main2.py", line 528, in <module>
+    self_refine_main(sr_args)
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main2.py", line 219, in self_refine_main
+    item_ids_for_debug = item_ids_for_debug_model + item_ids_for_debug_material + item_ids_for_debug_department
+NameError: name 'item_ids_for_debug_model' is not defined

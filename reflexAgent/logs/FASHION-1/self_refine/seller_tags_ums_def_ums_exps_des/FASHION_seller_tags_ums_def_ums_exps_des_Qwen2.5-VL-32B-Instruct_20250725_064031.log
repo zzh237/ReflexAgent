@@ -1,0 +1,214 @@
+INFO 07-25 06:40:44 [__init__.py:244] Automatically detected platform cuda.
+[2025-07-25 06:40:48] [INFO] Starting Self-Refine Process...
+2025-07-25 06:40:48,305 - INFO - Starting Self-Refine Process...
+[2025-07-25 06:40:48] [INFO] Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/FASHION/self_refine/seller_tags_ums_def_ums_exps_des/20250725_064031_Qwen2.5-VL-32B-Instruct
+2025-07-25 06:40:48,630 - INFO - Temporary files for this run will be in: /data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/temp/FASHION/self_refine/seller_tags_ums_def_ums_exps_des/20250725_064031_Qwen2.5-VL-32B-Instruct
+[2025-07-25 06:40:48] [INFO] Loading base data and aspect definitions...
+2025-07-25 06:40:48,631 - INFO - Loading base data and aspect definitions...
+[2025-07-25 06:40:53] [INFO] Loaded 944 category definitions.
+2025-07-25 06:40:53,001 - INFO - Loaded 944 category definitions.
+[2025-07-25 06:40:53] [INFO] Debug mode: processing 1 samples.
+2025-07-25 06:40:53,002 - INFO - Debug mode: processing 1 samples.
+[2025-07-25 06:40:53] [INFO] Loading LLM: /data/ebay-slc-h200/notebooks/zzhang12/model_cache/Qwen--Qwen2.5-VL-32B-Instruct (Qwen2.5-VL-32B-Instruct)
+2025-07-25 06:40:53,003 - INFO - Loading LLM: /data/ebay-slc-h200/notebooks/zzhang12/model_cache/Qwen--Qwen2.5-VL-32B-Instruct (Qwen2.5-VL-32B-Instruct)
+[GPU 0] Available memory: 139.55 GiB / 140.06 GiB
+[GPU 1] Available memory: 139.55 GiB / 140.06 GiB
+Transformation complete. Created nested dictionary with 944 categories.
+Transformation complete. Created nested dictionary with 944 categories.
+use multimodal
+INFO 07-25 06:41:08 [config.py:823] This model supports multiple tasks: {'score', 'classify', 'reward', 'generate', 'embed'}. Defaulting to 'generate'.
+INFO 07-25 06:41:08 [config.py:1946] Defaulting to use mp for distributed inference
+INFO 07-25 06:41:08 [config.py:2195] Chunked prefill is enabled with max_num_batched_tokens=16384.
+WARNING 07-25 06:41:10 [utils.py:2597] We must use the `spawn` multiprocessing start method. Overriding VLLM_WORKER_MULTIPROC_METHOD to 'spawn'. See https://docs.vllm.ai/en/latest/usage/troubleshooting.html#python-multiprocessing for more information. Reason: CUDA is initialized
+WARNING 07-25 06:41:13 [env_override.py:17] NCCL_CUMEM_ENABLE is set to 0, skipping override. This may increase memory overhead with cudagraph+allreduce: https://github.com/NVIDIA/nccl/issues/1234
+/opt/conda/lib/python3.9/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+INFO 07-25 06:41:21 [__init__.py:244] Automatically detected platform cuda.
+INFO 07-25 06:41:26 [core.py:455] Waiting for init message from front-end.
+INFO 07-25 06:41:27 [core.py:70] Initializing a V1 LLM engine (v0.9.1) with config: model='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/Qwen--Qwen2.5-VL-32B-Instruct', speculative_config=None, tokenizer='/data/ebay-slc-h200/notebooks/zzhang12/model_cache/Qwen--Qwen2.5-VL-32B-Instruct', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, override_neuron_config={}, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=2, pipeline_parallel_size=1, disable_custom_all_reduce=False, quantization=None, enforce_eager=False, kv_cache_dtype=auto,  device_config=cuda, decoding_config=DecodingConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_backend=''), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None), seed=0, served_model_name=/data/ebay-slc-h200/notebooks/zzhang12/model_cache/Qwen--Qwen2.5-VL-32B-Instruct, num_scheduler_steps=1, multi_step_stream_outputs=True, enable_prefix_caching=True, chunked_prefill_enabled=True, use_async_output_proc=True, pooler_config=None, compilation_config={"level":3,"debug_dump_path":"","cache_dir":"","backend":"","custom_ops":["none"],"splitting_ops":["vllm.unified_attention","vllm.unified_attention_with_output"],"use_inductor":true,"compile_sizes":[],"inductor_compile_config":{"enable_auto_functionalized_v2":false},"inductor_passes":{},"use_cudagraph":true,"cudagraph_num_of_warmups":1,"cudagraph_capture_sizes":[512,504,496,488,480,472,464,456,448,440,432,424,416,408,400,392,384,376,368,360,352,344,336,328,320,312,304,296,288,280,272,264,256,248,240,232,224,216,208,200,192,184,176,168,160,152,144,136,128,120,112,104,96,88,80,72,64,56,48,40,32,24,16,8,4,2,1],"cudagraph_copy_inputs":false,"full_cuda_graph":false,"max_capture_size":512,"local_cache_dir":null}
+WARNING 07-25 06:41:27 [multiproc_worker_utils.py:307] Reducing Torch parallelism from 112 threads to 1 to avoid unnecessary CPU contention. Set OMP_NUM_THREADS in the external environment to tune this value as needed.
+INFO 07-25 06:41:27 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[0, 1], buffer_handle=(2, 16777216, 10, 'psm_93c97aeb'), local_subscribe_addr='ipc:///tmp/3055aeaf-9eef-4d48-b0ae-e69033c64ef0', remote_subscribe_addr=None, remote_addr_ipv6=False)
+WARNING 07-25 06:41:29 [env_override.py:17] NCCL_CUMEM_ENABLE is set to 0, skipping override. This may increase memory overhead with cudagraph+allreduce: https://github.com/NVIDIA/nccl/issues/1234
+WARNING 07-25 06:41:29 [env_override.py:17] NCCL_CUMEM_ENABLE is set to 0, skipping override. This may increase memory overhead with cudagraph+allreduce: https://github.com/NVIDIA/nccl/issues/1234
+/opt/conda/lib/python3.9/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+/opt/conda/lib/python3.9/site-packages/transformers/utils/hub.py:111: FutureWarning: Using `TRANSFORMERS_CACHE` is deprecated and will be removed in v5 of Transformers. Use `HF_HOME` instead.
+  warnings.warn(
+INFO 07-25 06:41:40 [__init__.py:244] Automatically detected platform cuda.
+INFO 07-25 06:41:40 [__init__.py:244] Automatically detected platform cuda.
+WARNING 07-25 06:41:47 [utils.py:2737] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7be4dfc8e040>
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:41:47 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_dbfc3c61'), local_subscribe_addr='ipc:///tmp/97cc4fdd-b455-4595-acbf-8bfd997760a1', remote_subscribe_addr=None, remote_addr_ipv6=False)
+WARNING 07-25 06:41:47 [utils.py:2737] Methods determine_num_available_blocks,device_config,get_cache_block_size_bytes,initialize_cache not implemented in <vllm.v1.worker.gpu_worker.Worker object at 0x7742e3ad0820>
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:41:47 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[0], buffer_handle=(1, 10485760, 10, 'psm_8407448d'), local_subscribe_addr='ipc:///tmp/b8d40f91-d992-4b1d-9ec9-42a020610a49', remote_subscribe_addr=None, remote_addr_ipv6=False)
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:41:47 [utils.py:1126] Found nccl from library libnccl.so.2
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:41:47 [pynccl.py:70] vLLM is using nccl==2.26.2
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:41:47 [utils.py:1126] Found nccl from library libnccl.so.2
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:41:47 [pynccl.py:70] vLLM is using nccl==2.26.2
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:41:47 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:41:47 [custom_all_reduce_utils.py:246] reading GPU P2P access cache from /home/zzhang12/.cache/vllm/gpu_p2p_access_cache_for_0,1.json
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:41:48 [shm_broadcast.py:289] vLLM message queue communication handle: Handle(local_reader_ranks=[1], buffer_handle=(1, 4194304, 6, 'psm_50706c1b'), local_subscribe_addr='ipc:///tmp/98fecf95-045b-4bb8-b47b-1a8c763ce5c3', remote_subscribe_addr=None, remote_addr_ipv6=False)
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:41:48 [parallel_state.py:1065] rank 1 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 1, EP rank 1
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:41:48 [parallel_state.py:1065] rank 0 in world size 2 is assigned as DP rank 0, PP rank 0, TP rank 0, EP rank 0
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m Unused or unrecognized kwargs: return_tensors, fps.
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Unused or unrecognized kwargs: fps, return_tensors.
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m WARNING 07-25 06:41:54 [topk_topp_sampler.py:59] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:41:54 [gpu_model_runner.py:1595] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/Qwen--Qwen2.5-VL-32B-Instruct...
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m WARNING 07-25 06:41:55 [topk_topp_sampler.py:59] FlashInfer is not available. Falling back to the PyTorch-native implementation of top-p & top-k sampling. For the best performance, please install FlashInfer.
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:41:55 [gpu_model_runner.py:1595] Starting to load model /data/ebay-slc-h200/notebooks/zzhang12/model_cache/Qwen--Qwen2.5-VL-32B-Instruct...
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:41:55 [gpu_model_runner.py:1600] Loading model from scratch...
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m WARNING 07-25 06:41:55 [vision.py:91] Current `vllm-flash-attn` has a bug inside vision module, so we use xformers backend instead. You can run `pip install flash-attn` to use flash-attention backend.
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:41:55 [gpu_model_runner.py:1600] Loading model from scratch...
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:41:55 [cuda.py:252] Using Flash Attention backend on V1 engine.
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m WARNING 07-25 06:41:55 [vision.py:91] Current `vllm-flash-attn` has a bug inside vision module, so we use xformers backend instead. You can run `pip install flash-attn` to use flash-attention backend.
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:41:55 [cuda.py:252] Using Flash Attention backend on V1 engine.
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:   0% Completed | 0/14 [00:00<?, ?it/s]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:   7% Completed | 1/14 [00:05<01:13,  5.67s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:  14% Completed | 2/14 [00:11<01:09,  5.81s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:  21% Completed | 3/14 [00:17<01:04,  5.88s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:  29% Completed | 4/14 [00:23<00:57,  5.80s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:  36% Completed | 5/14 [00:30<00:56,  6.29s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:  43% Completed | 6/14 [00:37<00:51,  6.44s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:  50% Completed | 7/14 [00:43<00:45,  6.43s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:  57% Completed | 8/14 [00:49<00:36,  6.14s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:  64% Completed | 9/14 [00:54<00:29,  5.94s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:  71% Completed | 10/14 [01:01<00:24,  6.18s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:  79% Completed | 11/14 [01:06<00:17,  5.97s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:  86% Completed | 12/14 [01:12<00:11,  5.90s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards:  93% Completed | 13/14 [01:18<00:05,  5.80s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards: 100% Completed | 14/14 [01:22<00:00,  5.36s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m Loading safetensors checkpoint shards: 100% Completed | 14/14 [01:22<00:00,  5.88s/it]
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m 
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:43:18 [default_loader.py:272] Loading weights took 82.42 seconds
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:43:18 [default_loader.py:272] Loading weights took 82.54 seconds
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:43:18 [gpu_model_runner.py:1624] Model loading took 31.4593 GiB and 83.106555 seconds
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:43:18 [gpu_model_runner.py:1624] Model loading took 31.4593 GiB and 83.011293 seconds
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:43:20 [gpu_model_runner.py:1978] Encoder cache will be initialized with a budget of 16384 tokens, and profiled with 1 image items of the maximum feature size.
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:43:20 [gpu_model_runner.py:1978] Encoder cache will be initialized with a budget of 16384 tokens, and profiled with 1 image items of the maximum feature size.
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:43:36 [backends.py:462] Using cache directory: /home/zzhang12/.cache/vllm/torch_compile_cache/ec3a6637cf/rank_1_0 for vLLM's torch.compile
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:43:36 [backends.py:472] Dynamo bytecode transform time: 12.45 s
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:43:36 [backends.py:462] Using cache directory: /home/zzhang12/.cache/vllm/torch_compile_cache/ec3a6637cf/rank_0_0 for vLLM's torch.compile
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:43:36 [backends.py:472] Dynamo bytecode transform time: 12.48 s
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:43:59 [backends.py:135] Directly load the compiled graph(s) for shape None from the cache, took 21.898 s
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:43:59 [backends.py:135] Directly load the compiled graph(s) for shape None from the cache, took 21.902 s
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:44:04 [monitor.py:34] torch.compile takes 12.48 s in total
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:44:04 [monitor.py:34] torch.compile takes 12.45 s in total
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:44:06 [gpu_worker.py:227] Available KV cache memory: 94.02 GiB
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:44:06 [gpu_worker.py:227] Available KV cache memory: 94.02 GiB
+INFO 07-25 06:44:06 [kv_cache_utils.py:715] GPU KV cache size: 770,176 tokens
+INFO 07-25 06:44:06 [kv_cache_utils.py:719] Maximum concurrency for 8,192 tokens per request: 94.02x
+INFO 07-25 06:44:06 [kv_cache_utils.py:715] GPU KV cache size: 770,176 tokens
+INFO 07-25 06:44:06 [kv_cache_utils.py:719] Maximum concurrency for 8,192 tokens per request: 94.02x
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:44:37 [custom_all_reduce.py:196] Registering 8576 cuda graph addresses
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:44:38 [custom_all_reduce.py:196] Registering 8576 cuda graph addresses
+[1;36m(VllmWorker rank=1 pid=682071)[0;0m INFO 07-25 06:44:38 [gpu_model_runner.py:2048] Graph capturing finished in 32 secs, took 1.14 GiB
+[1;36m(VllmWorker rank=0 pid=682065)[0;0m INFO 07-25 06:44:38 [gpu_model_runner.py:2048] Graph capturing finished in 32 secs, took 1.14 GiB
+INFO 07-25 06:44:38 [core.py:171] init engine (profile, create kv cache, warmup model) took 79.47 seconds
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+Unused or unrecognized kwargs: fps, return_tensors.
+[2025-07-25 06:44:46] [INFO] Running initial generation (VeritasLLM Steps 0-3)...
+2025-07-25 06:44:46,754 - INFO - Running initial generation (VeritasLLM Steps 0-3)...
+Text-only mode: Using standard sampling parameters.
+image_url is None
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 141.16it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+Processed prompts: 100%|██████████| 1/1 [00:15<00:00, 15.76s/it, est. speed input: 56.15 toks/s, output: 55.71 toks/s]Processed prompts: 100%|██████████| 1/1 [00:15<00:00, 15.76s/it, est. speed input: 56.15 toks/s, output: 55.71 toks/s]
+image_url is None
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 285.06it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:01<00:00,  1.95s/it, est. speed input: 557.95 toks/s, output: 72.37 toks/s]Processed prompts: 100%|██████████| 1/1 [00:01<00:00,  1.95s/it, est. speed input: 557.95 toks/s, output: 72.37 toks/s]
+image_url is None
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 313.29it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:01<00:00,  1.28s/it, est. speed input: 883.00 toks/s, output: 72.14 toks/s]Processed prompts: 100%|██████████| 1/1 [00:01<00:00,  1.28s/it, est. speed input: 883.00 toks/s, output: 72.14 toks/s]
+image_url is None
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests: 100%|██████████| 1/1 [00:00<00:00, 207.25it/s]
+Processed prompts:   0%|          | 0/1 [00:00<?, ?it/s, est. speed input: 0.00 toks/s, output: 0.00 toks/s]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.62s/it, est. speed input: 155.66 toks/s, output: 75.02 toks/s]Processed prompts: 100%|██████████| 1/1 [00:09<00:00,  9.62s/it, est. speed input: 155.66 toks/s, output: 75.02 toks/s]
+image_url is None
+Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]Adding requests:   0%|          | 0/1 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 631, in <module>
+    self_refine_main(sr_args)
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 320, in self_refine_main
+    data_df = run_initial_generation_step(data_df, args_main_py_style, llm, tokenizer, aspect_definitions_full_ums_def, temp_dir, DATA_TYPE)
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 143, in run_initial_generation_step
+    df = generate_llm_output(df, args_dict['json_sampling_params'], llm, tokenizer, prompt_column_name=prompt_col_3, output_column_name=output_col_3, verify_json=True, data_type=DATA_TYPE)
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/llm.py", line 109, in generate_llm_output
+    response = llm.generate(prompts, sampling_params)
+  File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/utils.py", line 1267, in inner
+    return fn(*args, **kwargs)
+  File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/entrypoints/llm.py", line 464, in generate
+    self._validate_and_add_requests(
+  File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/entrypoints/llm.py", line 1442, in _validate_and_add_requests
+    self._add_request(
+  File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/entrypoints/llm.py", line 1462, in _add_request
+    self.llm_engine.add_request(
+  File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/v1/engine/llm_engine.py", line 196, in add_request
+    prompt_str, request = self.processor.process_inputs(
+  File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/v1/engine/processor.py", line 221, in process_inputs
+    self._validate_params(params, lora_request)
+  File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/v1/engine/processor.py", line 143, in _validate_params
+    self._validate_sampling_params(params, lora_request)
+  File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/v1/engine/processor.py", line 84, in _validate_sampling_params
+    self._validate_structured_output(params)
+  File "/home/zzhang12/.local/lib/python3.9/site-packages/vllm/v1/engine/processor.py", line 165, in _validate_structured_output
+    raise ValueError(
+ValueError: Request-level structured output backend selection is no longer supported. The request specified 'outlines', but vLLM was initialised with 'auto'. This error can be resolved by removing backend selection from the request.

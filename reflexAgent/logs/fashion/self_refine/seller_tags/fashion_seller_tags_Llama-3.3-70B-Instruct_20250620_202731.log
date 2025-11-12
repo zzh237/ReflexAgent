@@ -1,0 +1,5 @@
+INFO 06-20 20:27:41 [__init__.py:244] Automatically detected platform cuda.
+Traceback (most recent call last):
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 35, in <module>
+    logger = logging.getLogger(__name__) # Assumes logging is configured in utils or here
+NameError: name 'logging' is not defined

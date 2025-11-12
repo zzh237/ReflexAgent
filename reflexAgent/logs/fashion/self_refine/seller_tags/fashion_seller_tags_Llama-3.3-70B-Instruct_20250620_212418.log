@@ -1,0 +1,10 @@
+INFO 06-20 21:24:28 [__init__.py:244] Automatically detected platform cuda.
+2025-06-20 21:24:32,503 - INFO - Starting Self-Refine Process...
+[GPU 0] Available memory: 139.55 GiB / 140.06 GiB
+[GPU 1] Available memory: 139.55 GiB / 140.06 GiB
+Traceback (most recent call last):
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 416, in <module>
+    self_refine_main(sr_args)
+  File "/data/ebay-slc-h200/notebooks/zzhang12/VeritasLLM/veritasllm/main_self_refine.py", line 133, in self_refine_main
+    temp_dir = create_temp_dir_for_eva(timestamp, NAMESPACE, MODEL_NAME, DATA_TYPE)
+NameError: name 'DATA_TYPE' is not defined
