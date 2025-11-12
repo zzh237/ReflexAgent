@@ -1,0 +1,19 @@
+Please review the "Current JSON Output" for the following product and provide feedback based on the "Original Product Data" and "UMS Definitions and UMS Examples".
+
+Original Product Data:
+- Title: {title}
+- Description: {description}
+- Category: {category}
+- Seller-Provided Aspects: {seller_aspects}
+
+UMS Definitions and UMS Examples (Note: Examples are illustrative, not exhaustive. N=Single Value, Y=Multiple Values allowed):
+{aspects_with_definitions_rules} 
+(Example Format: 
+ Brand (N): Definition of Brand. Common examples: ['Nike', 'Adidas']
+ Material (Y): Definition of Material. Common examples: ['Cotton', 'Polyester']
+)
+
+Current JSON Output:
+{current_json_output}
+
+Your Feedback:

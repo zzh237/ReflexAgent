@@ -1,0 +1,24 @@
+Use the following information to generate aspect values for the given list of aspects.
+
+Original Product Data:
+- Title: {title}
+- Description: {description}
+- Category: {category}
+- Seller-Provided Aspects: {seller_aspects}
+
+Inferred Output: {raw_output_text}
+
+Required Aspects (with Definitions and Illustrative Examples):
+{aspects_with_definitions} 
+(Note: Examples are for guidance and are not exhaustive.)
+
+Instructions:
+1. Carefully read the product title, description (if any), category and Seller-Provided Aspects to identify clues.
+2. Use the inferred information as additional support.
+3. For each listed aspect, determine the most appropriate value.
+4. Leave any aspect blank if the value cannot be confidently determined. 
+
+Return only the aspect values in this format:
+Aspect 1: Value  
+Aspect 2: Value  
+...

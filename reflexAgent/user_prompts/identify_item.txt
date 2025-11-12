@@ -1,0 +1,45 @@
+Given the following product data:
+
+Title: {title}
+Description: {description}
+Category: {category}
+Seller-Provided Aspects and Values: {seller_aspects}
+
+Step 1: Analyze the IMAGE to identify key visual attributes (e.g., Color, Skirt Length). Note what you see.
+
+Step 2: Analyze the title and description to infer what the product is.
+
+Step 3: Use the seller-provided aspects to refine your understanding of the item.
+
+Step 4: Clearly identify the core product. Think about what kind of product this is, and express it as a concise label (e.g., "men's running shoes", "wireless gaming mouse", etc.).
+
+Step 5: Based on your knowledge and the product type, state the **unreliable** Category and Seller-Provided Aspects and Values and **ignored** in all subsequent analysis.
+
+Step 6: Generate a list of relevant aspects and the most probable values for them. For each aspect, you MUST specify the source of your information. If the value is not explicitly stated anywhere, label its source as `Inference (reason)` **You MUST replace `reason` with a brief explanation of how you inferred the value.**.
+
+Return your output in this exact format:
+
+Generated Aspects and Values:
+- <Aspect 1>: <Value> (Source: [Source Type 1])
+- <Aspect 2>: <Value 2> (Source: [Source Type 2], [Source Type 3])
+...
+
+**Allowed "Source Type" values are ONLY**:
+- `Image`
+- `Title`
+- `Description`
+- `Seller Aspects`
+- `Category`
+- `Inference (reason)`: **You MUST replace `reason` with a brief explanation of how you inferred the value.**
+
+**The final section of your output must strictly follow this format:**
+
+Identified Item: <final product name>
+
+Generated Aspects and Values:
+- <Aspect 1>: <Value 1> (Source: Image, Title)
+- <Aspect 2>: <Value 2> (Source: Seller Aspects, Description)
+- <Aspect 3>: <Value 3> (Source: Image, Category)
+- <Aspect 4>: <Value 3> (Source: Inference (based on product type))
+- <Aspect 5>: <Value 4> (Source: Inference (common knowledge))
+...

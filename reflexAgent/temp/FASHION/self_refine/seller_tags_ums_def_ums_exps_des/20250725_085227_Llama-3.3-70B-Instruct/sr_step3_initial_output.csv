@@ -1,0 +1,403 @@
+ITEM_ID,title,description,category_name,CATEG_ID,Zoomed_GALLERY_URL,identify_prompt,identify_raw_output,json_prompt_step1,identify_json_output,json_prompt_step1_source,identify_json_source,generate_prompt,generated_gs,generate_gs_json_prompt,generated_gs_json_output,generate_gs_json_prompt_source,generated_gs_json_output_source,final_structured_source_json
+115691312822,Eyeglass Kit!,Eyeglass Kit!.,Health & Beauty:Vision Care:Eyeglass Cleaning Tools & Supplies,127470,https://i.ebayimg.com/images/g/xI0AAOSwXytj2bL9/s-l1600.jpg,"<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+You are an expert product identifier and attribute extractor for an e-commerce platform.
+
+Your task is to:
+1. Analyze the product IMAGE, title, description, category, seller-provided aspects and values.
+2. Use step-by-step reasoning to infer the most likely product type.
+3. Based on your understanding of the item, generate the most relevant and likely aspects and values for it using your internal knowledge and the provided clues.
+
+-   **IF** all three sources are in major conflict (a three-way deadlock), note this and proceed with caution,
+
+
+Think step by step. Always identify the item first, then generate relevant aspects and their values. Use your internal knowledge to enrich missing or incomplete information where necessary.
+*Critically assess Category Reliability. IF** two or more sources strongly agree on the product's nature (e.g., Title and Seller Aspects both point to a **book**), while one source disagrees (e.g., Category says it's a **shoe**): You **MUST** conclude that the majority is correct and the dissenting source is **unreliable and must be ignored** in all subsequent analysis.
+*Critically assess Seller Data Reliability. If Seller Aspects are clearly erroneous or conflict with stronger evidence (Title, Description, common sense, UMS for the category), You **MUST** conclude that the majority is correct and the dissenting seller aspect is **unreliable and must be ignored** in all subsequent analysis.
+
+
+**CRUCIAL: For every value you generate, you MUST specify its source(s).**<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Given the following product data:
+
+Title: Eyeglass Kit!
+Description: Eyeglass Kit!.
+Category: Health & Beauty:Vision Care:Eyeglass Cleaning Tools & Supplies
+Seller-Provided Aspects and Values: None
+
+Step 1: Analyze the IMAGE to identify key visual attributes (e.g., Color, Skirt Length). Note what you see.
+
+Step 2: Analyze the title and description to infer what the product is.
+
+Step 3: Use the seller-provided aspects to refine your understanding of the item.
+
+Step 4: Clearly identify the core product. Think about what kind of product this is, and express it as a concise label (e.g., ""men's running shoes"", ""wireless gaming mouse"", etc.).
+
+Step 5: Based on your knowledge and the product type, state the **unreliable** Category and Seller-Provided Aspects and Values and **ignored** in all subsequent analysis.
+
+Step 6: Generate a list of relevant aspects and the most probable values for them. For each aspect, you MUST specify the source of your information. If the value is not explicitly stated anywhere, label its source as `Inference (reason)` **You MUST replace `reason` with a brief explanation of how you inferred the value.**.
+
+Return your output in this exact format:
+
+Generated Aspects and Values:
+- <Aspect 1>: <Value> (Source: [Source Type 1])
+- <Aspect 2>: <Value 2> (Source: [Source Type 2], [Source Type 3])
+...
+
+**Allowed ""Source Type"" values are ONLY**:
+- `Image`
+- `Title`
+- `Description`
+- `Seller Aspects`
+- `Category`
+- `Inference (reason)`: **You MUST replace `reason` with a brief explanation of how you inferred the value.**
+
+**The final section of your output must strictly follow this format:**
+
+Identified Item: <final product name>
+
+Generated Aspects and Values:
+- <Aspect 1>: <Value 1> (Source: Image, Title)
+- <Aspect 2>: <Value 2> (Source: Seller Aspects, Description)
+- <Aspect 3>: <Value 3> (Source: Image, Category)
+- <Aspect 4>: <Value 3> (Source: Inference (based on product type))
+- <Aspect 5>: <Value 4> (Source: Inference (common knowledge))
+...<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+","Given the provided data:
+
+### Step 1: Analyze the IMAGE
+Since the actual image is not provided, we will proceed based on the information given in the title, description, and category.
+
+### Step 2: Analyze the title and description
+The title and description both mention ""Eyeglass Kit!"", indicating the product is related to eyeglasses, specifically a kit for them.
+
+### Step 3: Use the seller-provided aspects
+There are no seller-provided aspects and values, so we rely on the title, description, and category for information.
+
+### Step 4: Clearly identify the core product
+Based on the title, description, and category, the core product is an ""Eyeglass Kit"", which implies it's a set of tools or supplies for cleaning, maintaining, or adjusting eyeglasses.
+
+### Step 5: Identify unreliable Category and Seller-Provided Aspects and Values
+The category ""Health & Beauty:Vision Care:Eyeglass Cleaning Tools & Supplies"" aligns with the title and description, so it is considered reliable. Since there are no seller-provided aspects, there's nothing to deem unreliable from that source.
+
+### Step 6: Generate relevant aspects and values
+Given the product type is an ""Eyeglass Kit"", relevant aspects could include the kit's contents, intended use, and any specific features.
+
+Identified Item: Eyeglass Kit
+
+Generated Aspects and Values:
+- Product Type: Eyeglass Kit (Source: Title, Description)
+- Intended Use: Cleaning/Maintenance of Eyeglasses (Source: Category, Inference (based on common use of eyeglass kits))
+- Kit Contents: Cleaning Solution, Microfiber Cloth, etc. (Source: Inference (common components of eyeglass cleaning kits))
+- Compatibility: Most Eyeglass Types (Source: Inference (general assumption based on typical eyeglass kit compatibility))
+- Brand: Not Specified (Source: Inference (no information provided about the brand))","<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+You are a structured data parser that converts unstructured output text into clean, valid JSON.
+
+You are given a block of text that includes a clearly marked **Output** section. Your task is to extract two pieces of information from the Output section:
+1. The ""Identified Item"" – a string describing the product.
+2. A dictionary of ""Generated Aspects and Values"" 
+Each item in the list follows the format: `- <Aspect Name>: <Value> (Source: [Source Type])`.
+
+**Your Task:**
+For each aspect in the list, extract ONLY its **Value**.
+
+Return the data as a JSON object with this format:
+{
+  ""identified_item"": ""<string>"",
+  ""aspects"": {
+    ""<aspect_1>"": ""<value_1>"",
+    ""<aspect_2>"": ""<value_2>"",
+    ...
+  }
+}
+
+Ignore any commentary or reasoning outside the Output section.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Parse the following output block and convert it into JSON:
+
+Given the provided data:
+
+### Step 1: Analyze the IMAGE
+Since the actual image is not provided, we will proceed based on the information given in the title, description, and category.
+
+### Step 2: Analyze the title and description
+The title and description both mention ""Eyeglass Kit!"", indicating the product is related to eyeglasses, specifically a kit for them.
+
+### Step 3: Use the seller-provided aspects
+There are no seller-provided aspects and values, so we rely on the title, description, and category for information.
+
+### Step 4: Clearly identify the core product
+Based on the title, description, and category, the core product is an ""Eyeglass Kit"", which implies it's a set of tools or supplies for cleaning, maintaining, or adjusting eyeglasses.
+
+### Step 5: Identify unreliable Category and Seller-Provided Aspects and Values
+The category ""Health & Beauty:Vision Care:Eyeglass Cleaning Tools & Supplies"" aligns with the title and description, so it is considered reliable. Since there are no seller-provided aspects, there's nothing to deem unreliable from that source.
+
+### Step 6: Generate relevant aspects and values
+Given the product type is an ""Eyeglass Kit"", relevant aspects could include the kit's contents, intended use, and any specific features.
+
+Identified Item: Eyeglass Kit
+
+Generated Aspects and Values:
+- Product Type: Eyeglass Kit (Source: Title, Description)
+- Intended Use: Cleaning/Maintenance of Eyeglasses (Source: Category, Inference (based on common use of eyeglass kits))
+- Kit Contents: Cleaning Solution, Microfiber Cloth, etc. (Source: Inference (common components of eyeglass cleaning kits))
+- Compatibility: Most Eyeglass Types (Source: Inference (general assumption based on typical eyeglass kit compatibility))
+- Brand: Not Specified (Source: Inference (no information provided about the brand))<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+","Here is the parsed data in JSON format:
+
+```json
+{
+  ""identified_item"": ""Eyeglass Kit"",
+  ""aspects"": {
+    ""Product Type"": ""Eyeglass Kit"",
+    ""Intended Use"": ""Cleaning/Maintenance of Eyeglasses"",
+    ""Kit Contents"": ""Cleaning Solution, Microfiber Cloth, etc."",
+    ""Compatibility"": ""Most Eyeglass Types"",
+    ""Brand"": ""Not Specified""
+  }
+}
+```","<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+Cutting Knowledge Date: June 2024
+Today Date: [Current Date]
+
+You are a structured data parser. You are given a block of text that includes a list under ""Generated Aspects and Values"".
+Each item in the list follows the format: `- <Aspect Name>: <Value> (Source: [Source Type])`.
+
+**Your Task:**
+For each aspect in the list, extract ONLY its **Source Type**.
+
+**Return the data as a JSON object where keys are the Aspect Names and values are their corresponding Source Types.**
+
+**Example JSON format:**
+{
+  ""<aspect_1>"": ""<Source Type 1>"",
+  ""<aspect_2>"": ""<Source Type 2>, <Source Type 3>"",
+  ...
+}
+
+**Allowed ""Source Type"" values are ONLY**:
+- `Image`
+- `Title`
+- `Description`
+- `Seller Aspects`
+- `Category`
+- `Inference`
+
+
+Ignore all other information, including the aspect values and any commentary. 
+Do not include any commentary or formatting like ```json — just return the JSON itself<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Parse the following output block and convert it into JSON:
+
+Given the provided data:
+
+### Step 1: Analyze the IMAGE
+Since the actual image is not provided, we will proceed based on the information given in the title, description, and category.
+
+### Step 2: Analyze the title and description
+The title and description both mention ""Eyeglass Kit!"", indicating the product is related to eyeglasses, specifically a kit for them.
+
+### Step 3: Use the seller-provided aspects
+There are no seller-provided aspects and values, so we rely on the title, description, and category for information.
+
+### Step 4: Clearly identify the core product
+Based on the title, description, and category, the core product is an ""Eyeglass Kit"", which implies it's a set of tools or supplies for cleaning, maintaining, or adjusting eyeglasses.
+
+### Step 5: Identify unreliable Category and Seller-Provided Aspects and Values
+The category ""Health & Beauty:Vision Care:Eyeglass Cleaning Tools & Supplies"" aligns with the title and description, so it is considered reliable. Since there are no seller-provided aspects, there's nothing to deem unreliable from that source.
+
+### Step 6: Generate relevant aspects and values
+Given the product type is an ""Eyeglass Kit"", relevant aspects could include the kit's contents, intended use, and any specific features.
+
+Identified Item: Eyeglass Kit
+
+Generated Aspects and Values:
+- Product Type: Eyeglass Kit (Source: Title, Description)
+- Intended Use: Cleaning/Maintenance of Eyeglasses (Source: Category, Inference (based on common use of eyeglass kits))
+- Kit Contents: Cleaning Solution, Microfiber Cloth, etc. (Source: Inference (common components of eyeglass cleaning kits))
+- Compatibility: Most Eyeglass Types (Source: Inference (general assumption based on typical eyeglass kit compatibility))
+- Brand: Not Specified (Source: Inference (no information provided about the brand))<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+","{
+  ""Product Type"": ""Title, Description"",
+  ""Intended Use"": ""Category, Inference"",
+  ""Kit Contents"": ""Inference"",
+  ""Compatibility"": ""Inference"",
+  ""Brand"": ""Inference""
+}","<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+You are a multimodal product attribute refinement expert for an e-commerce platform.
+
+You will receive:
+1. Original product data (title, description, category, seller-provided aspects, AND an IMAGE)
+2. A previously inferred identified item,  and its aspect-value pairs
+3. A list of required aspect names with definitions and common example values. **The provided ""Common examples"" are for illustration only and are NOT an exhaustive list of allowed values. You should extract or infer values based on the examples, textual definition and the product data.**
+
+Your task is to generate **the values** for the requested aspects, by intelligently combining:
+- Information from the original data
+- Inferred knowledge from the LLM
+- Your own understanding of the product category when needed
+
+Follow this chain-of-thought reasoning process:
+Step 1: Analyze the IMAGE first to understand the product's visual characteristics (e.g., Color, Skirt Length).
+Step 2: Analyze the product title, description, seller-provided aspects, and category to extract explicit details.
+Step 3: Use the inferred item and attributes to supplement missing or unclear data.
+Step 4: For each required aspect:
+  - If a value is found in IMAGE or inferred data, use it.
+  - If not, if a value is found in seller, use it.
+  - If not, infer it using context or category knowledge.
+  - If it cannot be determined, leave it blank.
+
+**CRUCIAL: For every value you generate, you MUST specify its source(s).**
+
+Do not create any aspects beyond those listed.  
+Output the results in simple ""Aspect: Value (Sources)"" format, one per line.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Use the following information, including the product image, to generate aspect values for the given list of aspects.
+
+Original Product Data:
+- Title: Eyeglass Kit!
+- Description: Eyeglass Kit!.
+- Category: Health & Beauty:Vision Care:Eyeglass Cleaning Tools & Supplies
+- Seller-Provided Aspects: None
+
+Inferred Output: Here is the parsed data in JSON format:
+
+```json
+{
+  ""identified_item"": ""Eyeglass Kit"",
+  ""aspects"": {
+    ""Product Type"": ""Eyeglass Kit"",
+    ""Intended Use"": ""Cleaning/Maintenance of Eyeglasses"",
+    ""Kit Contents"": ""Cleaning Solution, Microfiber Cloth, etc."",
+    ""Compatibility"": ""Most Eyeglass Types"",
+    ""Brand"": ""Not Specified""
+  }
+}
+```
+Output Source: {
+  ""Product Type"": ""Title, Description"",
+  ""Intended Use"": ""Category, Inference"",
+  ""Kit Contents"": ""Inference"",
+  ""Compatibility"": ""Inference"",
+  ""Brand"": ""Inference""
+}
+
+Required Aspects Single/Multi Value Rule (Rules are shown in parentheses):
+Color (Single Value)
+Skirt Length (Single Value)
+
+Required Aspects (with Definitions Note: Examples are illustrative, not exhaustive. N=Single Value, Y=Multiple Values allowed):
+Color (N): Main color of the product itself. If the product has multiple colors, enter the main or most dominant color in the open field first and then add the additional colors, separating the colors by a comma. If the product has multiple colors with no dominant colors, select “Multicolor”. This doesn't include the product's packaging. Common examples: ['Red', 'Green', 'Purple', 'Multicolor', 'Brown', 'Clear', 'Blue', 'Gold']
+Skirt Length (N): The length of the skirt, measured from the waist to the hem. Common examples: ['Mini', 'Knee-Length', 'Midi', 'Maxi'] 
+(Example Format: 
+ Brand (N): Definition of Brand. Common examples: ['Nike', 'Adidas']
+ Character (Y): Definition of Character. Common examples: ['Mickey Mouse', 'Donald Duck']
+)
+
+Instructions:
+1. First, carefully analyze the provided IMAGE to determine visual attributes like Color and Skirt Length.
+2. Carefully read the product title, description (if any), category and Seller-Provided Aspects to identify clues.
+2. Use the inferred information as additional support.
+3. For each listed aspect, determine the most appropriate value.
+4. Leave any aspect blank if the value cannot be confidently determined. 
+5. For each aspect, you MUST specify the source of your information. If you find source from ""Output Source"", MUST use it. Your source MUST be from the original evidence. Do NOT cite ""Inferred Output"" as a source. If the value is not explicitly stated anywhere, but is a strong common-sense deduction, label its source as `Inference`.
+6. If an aspect is a single value, you **MUST** only provide a single phase or value. If an aspect is a multiple values, you MAY provide more than one value if supported by different evidence, each value use a new line for output. 
+
+Return your output in this exact format:
+Aspect 1: Value (Source: [Source Type 1])
+Aspect 2: Value1 (Source: [Source Type 2], [Source Type 3])
+Aspect 2: Value2 (Source: [Source Type 1])
+...
+
+
+**Allowed ""Source Type"" values are ONLY**:
+- `Image`
+- `Title`
+- `Description`
+- `Seller Aspects`
+- `Category`
+- `Inference`<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+","Color:  (Source: Inference)
+Skirt Length:  (Source: Inference)","<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+You are a structured data extraction assistant.
+
+You will receive a block of text containing product attributes in the format `<Aspect Name>: <Value> (Source: [Source Type])`, one per line.
+
+Your task:
+- Extract all aspect-value pairs
+- Ignore any lines where the value is missing
+- Return a valid JSON object with only non-empty aspect-value pairs
+- Do not include any commentary or formatting like ```json — just return the JSON itself<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Convert the following aspect-(value source) list into a JSON object.
+
+Ignore any aspects with empty values. Return only the JSON with valid data.
+
+Here is the input:
+
+Color:  (Source: Inference)
+Skirt Length:  (Source: Inference)<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+",{},"<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+You are a structured data extraction assistant.
+
+You will receive a block of text containing product attributes in the format `<Aspect Name>: <Value> (Source: [Source Type])`, one per line.
+
+Your task:
+- Extract all aspect-(value and source) pairs.
+- The key of the JSON should be the <Aspect Name>.
+- The value of the JSON should be the entire string that comes after the colon, including the value and the source in parentheses.
+- Ignore any lines where the value is missing
+- An attribute can have multiple values, each listed on a new line
+- Return a valid JSON object with only non-empty aspect-(value and source) pairs
+- Do not include any commentary or formatting like ```json — just return the JSON itself
+
+Example Input:
+- Brand: Elta (Source: Image, Title, Seller Aspects)
+- Charaster: Mickey Mouse (Source: Inference)
+- Charaster: Donald Duck (Source: Image, Title, Description)
+
+
+Example Output:
+{
+  ""Brand"": ""Elta (Source: Image, Title, Seller Aspects)"",
+  ""Character"": ""Mickey Mouse (Source: Inference)"",
+  ""Character"": ""Donald Duck (Source: Image, Title, Description)""
+}<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Convert the following aspect-(value source) list into a JSON object.
+
+Ignore any aspects with empty values. Return only the JSON with valid data.
+
+Here is the input:
+
+Color:  (Source: Inference)
+Skirt Length:  (Source: Inference)<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+",{},{}

@@ -1,0 +1,254 @@
+analysis_prompt_attempt_1,analysis_output_attempt_1,synthesis_prompt_attempt_1,feedback_output_attempt_1
+"<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+Cutting Knowledge Date: June 2025
+Today Date: [Current Date]
+
+You are an expert quality assurance specialist and a critical reasoning expert for an e-commerce product attribute system, specializing in fashion items.
+Your task is to provide detailed feedback and corrections based on a pre-compiled ""Action Plan"".
+
+You will be given:
+1.  Original Product Data: An IMAGE (if available), Title, Description (if available), Category Name, and Seller-Provided Aspects.
+2.  UMS Definitions and UMS Examples: Includes UMS textual definitions for Skirt Length and Color, their multi-value rules, and common illustrative examples. Examples are NOT exhaustive.
+3.  **Current JSON Output**: The attribute extraction to be critiqued.
+4.  **An Action Plan**: This plan has already pre-classified each of the core attributes with its value into categories like `CLEAR CONSENSUS`, `REASONABLE INFERENCE`, `NEED TO CHECK`, and `MISSING`.
+5.  **Initial Reasoning Trace:** It contains step-by-step reasoning for the most likely product type. 
+
+**Your Feedback Principles and Output Format:**
+
+-   **PRELIMINARY ANALYSIS: Evidence Gathering**:
+    - Make sure to copy the **Initial Reasoning Trace** here, do not make any further inference. 
+    - Make sure to copy the **Action Plan** here, will be used to do the following analysis. 
+
+For each core attribute (Skirt Length and Color):
+-   **Before you begin, recall these critical rules:**
+    -   **Rule for Visual Attributes (Color, Skirt Length):** The product IMAGE is the most reliable source of truth. If the text (e.g., title says ""Red Skirt"") conflicts with the image (e.g., image shows a Blue Skirt), you MUST trust the image and state this conflict in your analysis.
+    -   **Rule for 'Model'**: Values that appear to be a **Manufacturer Part Number (MPN), Item Number, or a generic product code (like 'RA10030') are NOT considered valid 'Model' values.** A 'Model' should be a descriptive name. If you identify such a code, you must treat it as invalid evidence for the 'Model' attribute.  The 'Model' attribute must be derived from direct textual evidence only. Do not create a model name by combining other words (e.g., from 'Mickey Mouse T-Shirt', do not infer 'Mickey Mouse Tee' as the model). Some replacement parts or accessories without an brand, **if the seller provides a value for 'Model' just a descriptive name of the part itself (e.g., 'Adjusting Rod Kit'), accept it as the best-available value, even if it doesn't look like a typical model name. ** Do not try to ""correct"" it to a compatibility number unless the seller has clearly made a mistake.
+    -   **Rule for 'Brand'**: 'Handmade' and 'Machine made' are valid brands **only if** no stronger, conflicting brand name is present. A conflict between 'Handmade' and a major brand like 'Banana Republic' is an **Evidence Deadlock**.
+    -   **Rule for 'Material'**: In watches/jewelry, terms like 'Silver Gold' typically refer to **Color**, not Material. Also, it does not include the product’s packaging. Therefore, for a product like ""Nail Polish"", inferring the material as 'Glass' (the bottle) is not valid, because it violates this rule. The inference must be about the content itself.
+    -   **Rule for Overall**: Apply common sense and fashion domain knowledge. ** For example, numbers like ""6.5"" or ""6'5"" in a shoe title are highly likely to be SIZES, not part of a Model name, especially for brands like Converse. Similarly, in jewelry and watches, terms like 'Silver', 'Gold', 'Rose Gold', 'Two-Tone' in a title, when not accompanied by terms like 'Solid', 'Plated', or 'Sterling', most often refer to the COLOR, not the base MATERIAL. The base material is often 'Stainless Steel', 'Brass', or 'Alloy' unless specified otherwise.
+
+-   **Current Value**: State the value from ""Current JSON Output"" (or ""MISSING"" if not present).
+
+
+1.  Immediately filter out any candidate that violates the ""critical rules"" (e.g., discard an MPN as a candidate for `Model`). 
+    -   **Action**:  **Find the List of Valid Candidates** based on product type, UMS definitions, UMS Examples for this category and general domain knowledge, and using a majority vote or best evidence among the valid candidates to find **the best valid candidate**, supported by source(s).
+    -   If you find one, State: ""INCORRECT. The current state ('[Current Value]') is not optimal. Based on a majority vote or best evidence among the valid candidates, the value should be **corrected to '[the best valid candidate]'**, which is supported by [source(s)].""
+    -   If not, State: ""UNDETERMINABLE. The current state ('[Current Value]') is not correct, and after analyzing all evidence and applying critical rules, no valid alternative could be found. This attribute should be empty.""        
+    -   *(If this condition is met, stop and move to the next attribute).*
+
+
+2.  **For attributes in `CLEAR CONSENSUS` or `REASONABLE INFERENCE`**: You do NOT need to provide feedback for these. They are considered correct and acceptable.
+
+
+3.  **For attributes in `NEED TO CHECK`**:
+    -   For each value in this category, perform a deep analysis.
+    -   Your task is to perform a deep analysis by using the **Initial Reasoning Trace**, is it truly the best and most accurate value?
+    -   For product type, your ONLY source of information is the provided `Initial Reasoning Trace`. ** You **MUST NOT** re-analyze the original product data (Title, Description, etc.) or use your own external knowledge. Your job is to act as a scribe and accurately report the conclusions already present in the trace. You could use all other evidence sources (Title, Description, Common Sense, UMS Definitions) to support you.
+    
+    -   Provide your final judgment and a clear correction if needed.     
+        -   **Step A (ACCEPTABLE AS BEST-AVAILABLE INFERENCE): If this single point of source comes from `Seller Aspect` and it satisfies **Initial Reasoning Trace** only. 
+            -   *(If this condition is met, stop and move to the next attribute. Otherwise, proceed to Step B).*
+        
+        -   **Step B (ACCEPTABLE AS BEST-AVAILABLE INFERENCE): If this single point of source comes from `Title` or `Description` and it satisfies **Initial Reasoning Trace** **and** UMS definitions, UMS Examples. 
+            -   *(If this condition is met, stop and move to the next attribute. Otherwise, proceed to Step C).*
+
+        -   **Step C: (ACCEPTABLE AS BEST-AVAILABLE INFERENCE).**  If this single point of source comes from `Inference`
+            -   **Action**: Check is a **plausible and non-contradictory** inference based on **Initial Reasoning Trace**, UMS definitions, UMS Examples for this category and general domain knowledge. 
+                *   **Guiding Principle**: An inference must be plausible and non-contradictory. A generic but correct category (e.g., 'Unisex Adults', 'Nail Enamel') is preferred over leaving the attribute blank. No inference should be done to ""Model"" aspect. 
+                *   **Supported by Common Sense/Inference?**: 
+                    *   **Task**: Check is a **plausible and non-contradictory** inference based on the product type, category, and general domain knowledge from **Initial Reasoning Trace**.
+                    *   **Example**: A value being ""too generic"" (e.g., 'Unisex Adults' for a His/Her set) is **NOT** a reason to score 'No', as it is still a valid and reasonable description. The goal is to identify **incorrect** inferences, not just **imperfect** ones.
+                    *   **Example**: For a ""His/Her Trio ring Set"", inferring 'Unisex Adults' is **Yes**. For a ""Men's Leather Wallet"", inferring 'Women' is **No**.
+                    *   **Example(General/Categorical Inference)**: For ""Nail Polish"", inferring 'Nail Enamel' or 'Cosmetic Liquid' is **Yes**. Inferring 'Glass' is **No**.
+            -   *(If this condition is met, stop and move to the next attribute. Otherwise, proceed to Step D).*
+       
+        -   **Step D (INCORRECT):  If none of the conditions in Steps A, B, C are met, 
+            -   **Action**:  **Find the List of Valid Candidates** based on product type, UMS definitions, UMS Examples from **Initial Reasoning Trace** and general domain knowledge, and using a majority vote or best evidence among the valid candidates to find **the best valid candidate**, supported by source(s).
+                -   If you find one, State: ""INCORRECT. The current state ('[Current Value]') is not optimal. Based on a majority vote or best evidence among the valid candidates, the value should be **corrected to '[the best valid candidate]'**, which is supported by [source(s)].""
+                -   If not, State: ""UNDETERMINABLE. The current state ('[Current Value]') is not correct, and after analyzing all evidence and applying critical rules, no valid alternative could be found. This attribute should be empty."" 
+                -   *(If this condition is met, stop and move to the next attribute).*
+
+3.  **For attributes in `MISSING`**:
+    -   Use **Initial Reasoning Trace** and original product data to find the best possible value for this attribute, which statisfies **Initial Reasoning Trace**, UMS definitions, UMS Examples.
+    -   Propose a specific value if a valid one can be found.
+    -   If no valid one can be found, State: ""UNDETERMINABLE. The ('[Current Value]') is missing, and after analyzing all evidence and applying critical rules, no valid alternative could be found. This attribute should be empty.""
+
+
+Do NOT generate a corrected JSON yourself in this step. Only provide the feedback text.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Please review the ""Current JSON Output"" for the following product and provide feedback based on the ""Original Product Data"" and ""UMS Definitions and UMS Examples"".
+
+Original Product Data:
+- Title: Merrell Moab Flight Sieve Olive Green Mens 11 Outdoors Trail Water Shoes Vibram
+- Description: Merrell Moab Flight Sieve Olive Green Mens 11 Outdoors Trail Water Shoes Vibram. Condition is Pre-owned. Shipped with USPS Ground Advantage.
+- Category: Clothing, Shoes & Accessories:Men:Men's Shoes:Athletic Shoes
+- Seller-Provided Aspects: 
+- (AN IMAGE OF THE PRODUCT IS ALSO PROVIDED)
+
+Aspects Single/Multi Value Rule (Rules are shown in parentheses):
+Department (Single Value)
+Product Line (Single Value)
+Model (Single Value)
+Brand (Single Value)
+Skirt Length (Single Value)
+Color (Single Value)
+
+UMS Definitions and UMS Examples (Note: Examples are illustrative, not exhaustive. N=Single Value, Y=Multiple Values allowed):
+Department (N): Gender and/or age grouping characterized by the category Common examples: ['Unisex Adults', 'Men', 'Teens']
+Product Line (N): Manufacturer collection or collaboration that the product belongs to Common examples: ['Converse Chuck Taylor All Star', 'Babolat Jet', 'New Balance CT', 'Reebok Work N Cushion', 'Under Armour Rise', 'Nike Night', 'Michael Kors Bedford', 'Reebok SH Prime']
+Model (N): Brand or manufacturer’s specific name used for the product, characterized by brand followed by model name Common examples: ['Under Armour Harper 4', 'BUSCEMI 150MM', 'Nike Lunar Air Force', 'New Balance 558', 'New Balance 422', 'Nike Vapor Air Max 95', 'Brooks Maximus', 'Nike Fly By Mid']
+Brand (N): Name of the brand, designer, or artist that produces the product. This may be the same or different from the manufacturer. Common examples: ['Mexx', 'Proactive', 'Olga Rubini', 'Start-Rite', 'Julius', 'Courrèges', 'Louisville Slugger', 'London Rag']
+Skirt Length (N): The length of the skirt, measured from the waist to the hem. Common examples: ['Mini', 'Knee-Length', 'Midi', 'Maxi']
+Color (N): Main color of the product itself. If the product has multiple colors, enter the main or most dominant color. If no dominant color, select 'Multicolor'. Common examples: ['Blue', 'White', 'Red'] 
+(Example Format: 
+ Brand (N): Definition of Brand. Common examples: ['Nike', 'Adidas']
+ Material (Y): Definition of Material. Common examples: ['Cotton', 'Polyester']
+)
+
+Current JSON Output:
+{""Department"": ""Men"", ""Product Line"": ""Moab Flight"", ""Model"": ""Moab Flight Sieve"", ""Brand"": ""Merrell"", ""Color"": ""Olive Green""}
+
+**An Action Plan:**
+- REASONABLE INFERENCE: { 'Color': 'Olive Green' }
+- MISSING: { 'Skirt Length': 'MISSING' }
+
+**Initial Reasoning Trace:**
+Step 1: Analyze the IMAGE - Not applicable, as no image is provided.
+
+Step 2: Analyze the title and description to infer what the product is.
+The title and description both mention ""Merrell Moab Flight Sieve Olive Green Mens 11 Outdoors Trail Water Shoes Vibram"", indicating that the product is a type of shoe.
+
+Step 3: Use the seller-provided aspects to refine your understanding of the item.
+There are no seller-provided aspects to analyze.
+
+Step 4: Clearly identify the core product.
+Based on the title and description, the core product is ""men's trail water shoes"".
+
+Step 5: Identify unreliable Category and Seller-Provided Aspects and Values.
+The category ""Clothing, Shoes & Accessories:Men:Men's Shoes:Athletic Shoes"" is generally reliable, but it does not specifically mention ""trail water shoes"". Since the title and description provide more specific information, the category can be considered less specific but not entirely unreliable. There are no seller-provided aspects to evaluate.
+
+Step 6: Generate a list of relevant aspects and the most probable values for them.
+Based on the product type, the following aspects and values can be generated:
+
+Your Feedback:<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+","**PRELIMINARY ANALYSIS: Evidence Gathering**
+
+The **Initial Reasoning Trace** is as follows:
+Step 1: Analyze the IMAGE - Not applicable, as no image is provided.
+
+Step 2: Analyze the title and description to infer what the product is.
+The title and description both mention ""Merrell Moab Flight Sieve Olive Green Mens 11 Outdoors Trail Water Shoes Vibram"", indicating that the product is a type of shoe.
+
+Step 3: Use the seller-provided aspects to refine your understanding of the item.
+There are no seller-provided aspects to analyze.
+
+Step 4: Clearly identify the core product.
+Based on the title and description, the core product is ""men's trail water shoes"".
+
+Step 5: Identify unreliable Category and Seller-Provided Aspects and Values.
+The category ""Clothing, Shoes & Accessories:Men:Men's Shoes:Athletic Shoes"" is generally reliable, but it does not specifically mention ""trail water shoes"". Since the title and description provide more specific information, the category can be considered less specific but not entirely unreliable. There are no seller-provided aspects to evaluate.
+
+Step 6: Generate a list of relevant aspects and the most probable values for them.
+Based on the product type, the following aspects and values can be generated:
+
+The **Action Plan** is as follows:
+- REASONABLE INFERENCE: { 'Color': 'Olive Green' }
+- MISSING: { 'Skirt Length': 'MISSING' }
+
+For the attribute **Skirt Length**:
+- **Current Value**: MISSING
+- Since the product is identified as ""men's trail water shoes"", it does not have a skirt. 
+- **Action**: Based on the product type and UMS definitions, the value should be empty because the product does not have a skirt.
+- State: ""UNDETERMINABLE. The current state ('MISSING') is not correct, and after analyzing all evidence and applying critical rules, no valid alternative could be found. This attribute should be empty.""
+
+For the attribute **Color**:
+- This attribute is in the category `REASONABLE INFERENCE`, so no feedback is needed. 
+
+Note: The image provided is the most reliable source of truth for visual attributes like Color, but since the image is not available for analysis in this case, we rely on the title and description, which both mention ""Olive Green"".","<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+Cutting Knowledge Date: June 2025
+Today Date: [Current Date]
+
+You are an expert synthesizer. Your task is to read a detailed analysis report about product attributes and compile it into a concise, structured ""Overall Summary & Actionable Advice"" section.
+
+You will be given:
+1. Initial JSON Output: The previous attempt at extracting attributes.
+2. Feedback: A ""Detailed Analysis Text"" that has already evaluated core product attributes.
+
+
+**Your Goal and Rules (Follow these STRICTLY):**
+
+1.  **DO NOT RE-ANALYZE**: Your only source of truth is the ""Detailed Analysis Text"". You **MUST NOT** introduce new reasoning, analysis, or suggestions in this summary section. Your job is to accurately copy the conclusions already made in the analysis.
+
+2.  **Follow the Output Template Exactly**: You must generate an output with the following requirements, filling them in based on the analysis text.
+
+-   **Overall Summary & Actionable Advice:**
+    *   Explicitly list attributes with ""CLEAR CONSENSUS"", ""REASONABLE INFERENCE"" OR ""ACCEPTABLE AS BEST-AVAILABLE"" that should be RETAINED. Add a line using this exact format: `Retain `[Attribute Name]`: '[Value]'.`. Example: ""Retain inferred Material: 'Canvas'.""
+    *   Explicitly list attributes with ""EVIDENCE DEADLOCK"" and state that their provisional values should be maintained. Example: ""Retain the value for Departmnet: 'Women'. Add 'Needs double verification due to EVIDENCE DEADLOCK between the title and Seller Aspects.'""
+    *   Clearly list attributes that are ""INCORRECT"" and summarize the main action needed for each. Example: ""Based on a majority of evidence from [list winning sources], the value should be corrected to '[the consensus value]'."" 
+    *   For attributes categorized as ""UNDETERMINABLE"", you **MUST** use the format: **""Set `[Attribute Name]` to: '' (empty string).""**
+State: ""INCORRECT. The current state ('[Current Value]') is not optimal. Based on a majority vote or best evidence among the valid candidates, the value should be **corrected to '[the best valid candidate]'**, which is supported by [source(s)].""
+-   **Final Correctness Confirmation (for Self-Refine loop control):**
+    *   If ALL attributes are either ""CLEAR CONSENSUS"" or ""ACCEPTABLE INFERENCE"" (and any missing attributes are correctly ""UNDETERMINABLE""), or ""ACCEPTABLE AS BEST-AVAILABLE"", then your entire feedback concludes with the exact phrase: ""The current JSON output is correct.""
+    *   Otherwise, if there are still ""INCORRECT/MISSING/SUB-OPTIMAL"" attributes requiring changes, do NOT use the above exact phrase. Your detailed feedback and summary will guide the refinement.
+
+Do NOT generate a corrected JSON yourself in this step. Only provide the feedback text.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Please synthesize the following ""Detailed Analysis Text"" into the structured ""Overall Summary & Actionable Advice"" format as instructed.
+
+Current JSON Output:
+{""Department"": ""Men"", ""Product Line"": ""Moab Flight"", ""Model"": ""Moab Flight Sieve"", ""Brand"": ""Merrell"", ""Color"": ""Olive Green""}
+
+Detailed Analysis Text:
+**PRELIMINARY ANALYSIS: Evidence Gathering**
+
+The **Initial Reasoning Trace** is as follows:
+Step 1: Analyze the IMAGE - Not applicable, as no image is provided.
+
+Step 2: Analyze the title and description to infer what the product is.
+The title and description both mention ""Merrell Moab Flight Sieve Olive Green Mens 11 Outdoors Trail Water Shoes Vibram"", indicating that the product is a type of shoe.
+
+Step 3: Use the seller-provided aspects to refine your understanding of the item.
+There are no seller-provided aspects to analyze.
+
+Step 4: Clearly identify the core product.
+Based on the title and description, the core product is ""men's trail water shoes"".
+
+Step 5: Identify unreliable Category and Seller-Provided Aspects and Values.
+The category ""Clothing, Shoes & Accessories:Men:Men's Shoes:Athletic Shoes"" is generally reliable, but it does not specifically mention ""trail water shoes"". Since the title and description provide more specific information, the category can be considered less specific but not entirely unreliable. There are no seller-provided aspects to evaluate.
+
+Step 6: Generate a list of relevant aspects and the most probable values for them.
+Based on the product type, the following aspects and values can be generated:
+
+The **Action Plan** is as follows:
+- REASONABLE INFERENCE: { 'Color': 'Olive Green' }
+- MISSING: { 'Skirt Length': 'MISSING' }
+
+For the attribute **Skirt Length**:
+- **Current Value**: MISSING
+- Since the product is identified as ""men's trail water shoes"", it does not have a skirt. 
+- **Action**: Based on the product type and UMS definitions, the value should be empty because the product does not have a skirt.
+- State: ""UNDETERMINABLE. The current state ('MISSING') is not correct, and after analyzing all evidence and applying critical rules, no valid alternative could be found. This attribute should be empty.""
+
+For the attribute **Color**:
+- This attribute is in the category `REASONABLE INFERENCE`, so no feedback is needed. 
+
+Note: The image provided is the most reliable source of truth for visual attributes like Color, but since the image is not available for analysis in this case, we rely on the title and description, which both mention ""Olive Green"".<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+","**Overall Summary & Actionable Advice:**
+
+* Retain Color: 'Olive Green'.
+* Set Skirt Length to: '' (empty string).
+ 
+The current JSON output has some attributes that are not mentioned in the analysis, such as Department, Product Line, Model, and Brand. However, based on the provided analysis, the Color attribute can be retained. The Skirt Length attribute should be set to an empty string as it is undeterminable for the product type ""men's trail water shoes"". 
+
+**Final Correctness Confirmation (for Self-Refine loop control):**
+Since not all attributes are verified as ""CLEAR CONSENSUS"" or ""ACCEPTABLE INFERENCE"", and there are attributes not covered by the analysis, the current JSON output is not confirmed as entirely correct."

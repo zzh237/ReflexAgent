@@ -1,0 +1,7 @@
+Please synthesize the following "Detailed Analysis Text" into the structured "Overall Summary & Actionable Advice" format as instructed.
+
+Current JSON Output:
+{current_json_output}
+
+Detailed Analysis Text:
+{detailed_analysis_text}

@@ -1,0 +1,32 @@
+Use the following information to generate aspect values for the given list of aspects.
+
+Original Product Data:
+- Title: {title}
+- Description: {description}
+- Category: {category}
+- Seller-Provided Aspects: {seller_aspects}
+
+Inferred Output: {raw_output_text}
+
+Required Aspects (with Definitions):
+{aspects_with_definitions}
+
+Instructions:
+1. Carefully read the product title, description (if any), category and Seller-Provided Aspects to identify clues.
+2. Use the inferred information as additional support.
+3. For each listed aspect, determine the most appropriate value.
+4. Leave any aspect blank if the value cannot be confidently determined.
+5. For each aspect, you MUST specify the source of your information. Your source MUST be from the original evidence. Do NOT cite "Inferred Output" as a source. If the value is not explicitly stated anywhere, but is a strong common-sense deduction, label its source as `Inference`.
+
+Return your output in this exact format:
+Aspect 1: Value (Source: [Source Type 1])
+Aspect 2: Value (Source: [Source Type 2], [Source Type 3])
+...
+
+
+**Allowed "Source Type" values are ONLY**:
+- `Title`
+- `Description`
+- `Seller Aspects`
+- `Category`
+- `Inference`

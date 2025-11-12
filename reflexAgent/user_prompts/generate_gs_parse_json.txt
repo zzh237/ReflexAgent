@@ -1,0 +1,7 @@
+Convert the following aspect-(value source) list into a JSON object.
+
+Ignore any aspects with empty values. Return only the JSON with valid data.
+
+Here is the input:
+
+{raw_output_text}

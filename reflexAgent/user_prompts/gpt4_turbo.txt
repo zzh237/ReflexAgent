@@ -1,0 +1,19 @@
+The information provided by the item is below:
+
+a. ITEM CATEGORY: {categ}
+
+b. TITLE: {title}
+
+Use the following instructions to extract the values:
+
+INSTRUCTIONS:
+1. You have to extract the ***{aspect_name}*** information of the item.
+2. The definition and examples for this field is as follows (may or may not be correct): {definition}. eg: {examples}
+3. Extract the information of the {aspect_name} from the TITLE ONLY. It might happen that TITLE doesn't have this information which is fine.
+4. All of the provided information to you might not be correct. Use your knowledge to determine the correct value of the {aspect_name} based on your previous information and the provided context.
+5. Don't hallucinate the value on your own until it can be inferred. Give reasoning for the inference.
+6. It is also possible that there are multiple correct values for this field ({aspect_name}). In that case provide all such values seperated by "," (eg. Color: ["Gold","Pink"])
+7. If information is not present and cannot be inferred, write "Not specified" and give a brief explanation.
+8. Provide clear reasoning for each extraction or non-extraction, based on the aspect's definition and the item title.
+9. Retain measurement units exactly as they appear; do not convert or modify units.
+10. For the "Features" aspect, don't extract the sentences, keep it concise and to the point and within few words only.

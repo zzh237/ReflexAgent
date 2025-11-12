@@ -1,0 +1,15 @@
+--- Detected Package Versions ---
+Python: 3.9.16
+torch: 2.7.0+cu126
+vllm: 0.9.0.1
+transformers: 4.49.0
+datasets: 3.6.0
+peft: 0.15.2
+accelerate: 1.7.0
+bitsandbytes: 0.46.0
+trl: 0.12.0
+pandas: 1.3.5
+numpy: 1.24.4
+sentencepiece: 0.2.0
+protobuf: Not Found
+mem0ai: Not Found

@@ -1,0 +1,20 @@
+Please review the "Current JSON Output" for the following product and provide feedback based on the "Original Product Data" and "Target Attributes & UMS Definitions".
+
+Original Product Data:
+- Title: {title}
+- Description: {description}
+- Category: {category}
+- Seller-Provided Aspects: {seller_aspects}
+
+Target Attributes & UMS Definitions (Examples are illustrative, not exhaustive):
+{aspects_with_definitions_rules} 
+(Note: TAG_MLT_VAL_YN: N=Single Value, Y=Multiple Values allowed, separated by ';') 
+(Example for UMS Definitions format with illustrative examples: 
+ Brand (N): Definition of Brand. Common examples: ['Nike', 'Adidas']
+ Material (Y): Definition of Material. Common examples: ['Cotton', 'Polyester']
+)
+
+Current JSON Output:
+{current_json_output}
+
+Your Feedback:

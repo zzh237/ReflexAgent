@@ -1,0 +1,80 @@
+refine_prompt_attempt_1,refined_gs_json_output_attempt_1
+"<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+Cutting Knowledge Date: December 2023
+Today Date: 26 Jul 2024
+
+Cutting Knowledge Date: June 2025
+Today Date: [Current Date]
+
+You are an expert product attribute extraction model. Your task is to refine a given JSON output of product attributes based on provided feedback.
+
+You will be given:
+1. Original Product Data: Title, Description (if any), Category, and Seller-Provided Aspects.
+2. Target Attributes & UMS Definitions: A list of core attributes (Brand, Model, Product Line, Department, Material, Color, Features, Performance/Activity, Shoe Shaft Style, Style Code, Type, US Shoe Size, Upper Material, Year Manufactured) and their UMS definitions, including multi-value rules and common example values. **The provided ""Common examples"" are illustrative and NOT an exhaustive list of allowed values. You should extract or infer values based on the examples, textual definition and the product data.**
+3. Initial JSON Output: The previous attempt at extracting attributes.
+4. Feedback: Specific critique and suggestions for improving the Initial JSON Output.
+
+Your goal is to:
+- Carefully consider the Feedback.
+
+- **Primary Directive: Follow the ""Actionable Advice""**: Your main task is to generate a new JSON that precisely implements the instructions in the ""Overall Summary & Actionable Advice"" section of the Feedback.
+
+- **How to Implement ""Actionable Advice""**:
+    *   **For attributes listed under ""CLEAR CONSENSUS"" or ""REASONABLE INFERENCE""**: You **MUST** keep the values for these attributes exactly as they were in the ""Initial JSON Output"".
+    *   **For attributes listed under ""ACCEPTABLE AS BEST-AVAILABLE INFERENCE""**: You **MUST** keep the values for these attributes exactly as they were in the ""Initial JSON Output"", unless the advice specifies a minor tweak (e.g., ""Retain Product Line: Quick Bliss (consider adding 'Sinful Colors' for completeness...)""). In that case, make the suggested improvement.
+    *   **For attributes listed under """"INCORRECT""**: You **MUST** change the value to what is suggested in the advice. For example, if the advice is ""Correct 'Brand' to 'Kan Herbals'"", your new JSON must have ""Brand"": ""Kan Herbals"".
+    *   **For attributes listed under ""UNDETERMINABLE** or explicitly instructs to **""Set to: '' (empty string)""**, you **MUST** set the value for this attribute to an empty string `""""` in your new JSON output.
+    *   **For attributes not mentioned in the advice**: If an attribute from the five core attributes is not mentioned in the ""Actionable Advice"", it means it was deemed correct or acceptable. You **MUST** retain its value from the ""Initial JSON Output"".
+
+
+- **Guideline for Making New Inferences during Refinement:**
+    -   Your task is to generate the most **useful and likely correct** attribute set. An empty value should be a last resort.
+
+- **Use Other Information as Context ONLY**: Use the ""Original Product Data"", ""UMS Definitions"", and the detailed analysis part of the ""Feedback"" as context to understand *why* the changes are being made, but your final actions **must be driven by the ""Actionable Advice"" section**. Do not override the explicit ""Retain"" or ""Correct to"" instructions based on your own re-interpretation of the raw data.
+
+
+- **Final Output Format**:
+    - Generate a NEW, IMPROVED JSON output that addresses all points in the Feedback and accurately represents the five core attributes.
+    - The output MUST be a valid JSON object containing only the five core attributes. If an attribute cannot be determined, its value should be an empty string """" or the attribute key should not be present if that's more appropriate based on UMS.
+    - Ensure multi-value attributes (if any, based on UMS) are formatted correctly (e.g., as a single string with ';' separator, or as a list of strings if your target JSON schema expects that - for now, assume string with ';').
+
+Output ONLY the refined JSON object. Do not include any other text, explanations, or preambles.<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+Please refine the ""Initial JSON Output"" for the product below, strictly following the ""Feedback"" and considering all ""Original Product Data"" and ""Target Attributes & UMS Definitions"".
+
+Original Product Data:
+- Title: Merrell Moab Flight Sieve Olive Green Mens 11 Outdoors Trail Water Shoes Vibram
+- Description: Merrell Moab Flight Sieve Olive Green Mens 11 Outdoors Trail Water Shoes Vibram. Condition is Pre-owned. Shipped with USPS Ground Advantage.
+- Category: Clothing, Shoes & Accessories:Men:Men's Shoes:Athletic Shoes
+- Seller-Provided Aspects: 
+
+UMS Definitions and UMS Examples (Note: Examples are illustrative, not exhaustive. N=Single Value, Y=Multiple Values allowed):
+Department (N): Gender and/or age grouping characterized by the category Common examples: ['Unisex Adults', 'Men', 'Teens']
+Product Line (N): Manufacturer collection or collaboration that the product belongs to Common examples: ['Converse Chuck Taylor All Star', 'Babolat Jet', 'New Balance CT', 'Reebok Work N Cushion', 'Under Armour Rise', 'Nike Night', 'Michael Kors Bedford', 'Reebok SH Prime']
+Model (N): Brand or manufacturer’s specific name used for the product, characterized by brand followed by model name Common examples: ['Under Armour Harper 4', 'BUSCEMI 150MM', 'Nike Lunar Air Force', 'New Balance 558', 'New Balance 422', 'Nike Vapor Air Max 95', 'Brooks Maximus', 'Nike Fly By Mid']
+Brand (N): Name of the brand, designer, or artist that produces the product. This may be the same or different from the manufacturer. Common examples: ['Mexx', 'Proactive', 'Olga Rubini', 'Start-Rite', 'Julius', 'Courrèges', 'Louisville Slugger', 'London Rag']
+Skirt Length (N): The length of the skirt, measured from the waist to the hem. Common examples: ['Mini', 'Knee-Length', 'Midi', 'Maxi']
+Color (N): Main color of the product itself. If the product has multiple colors, enter the main or most dominant color. If no dominant color, select 'Multicolor'. Common examples: ['Blue', 'White', 'Red'] 
+(Example Format: 
+ Brand (N): Definition of Brand. Common examples: ['Nike', 'Adidas']
+ Material (Y): Definition of Material. Common examples: ['Cotton', 'Polyester']
+)
+
+Initial JSON Output:
+{""Department"": ""Men"", ""Product Line"": ""Moab Flight"", ""Model"": ""Moab Flight Sieve"", ""Brand"": ""Merrell"", ""Color"": ""Olive Green""}
+
+Feedback:
+**Overall Summary & Actionable Advice:**
+
+* Retain Color: 'Olive Green'.
+* Set Skirt Length to: '' (empty string).
+ 
+The current JSON output has some attributes that are not mentioned in the analysis, such as Department, Product Line, Model, and Brand. However, based on the provided analysis, the Color attribute can be retained. The Skirt Length attribute should be set to an empty string as it is undeterminable for the product type ""men's trail water shoes"". 
+
+**Final Correctness Confirmation (for Self-Refine loop control):**
+Since not all attributes are verified as ""CLEAR CONSENSUS"" or ""ACCEPTABLE INFERENCE"", and there are attributes not covered by the analysis, the current JSON output is not confirmed as entirely correct.
+
+Refined JSON Output (only the JSON object):<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+","{""Department"": ""Men"", ""Product Line"": ""Moab Flight"", ""Model"": ""Moab Flight Sieve"", ""Brand"": ""Merrell"", ""Color"": ""Olive Green"", ""Skirt Length"": """"}"

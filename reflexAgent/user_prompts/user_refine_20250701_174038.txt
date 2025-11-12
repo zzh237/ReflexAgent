@@ -1,0 +1,22 @@
+Please refine the "Initial JSON Output" for the product below, strictly following the "Feedback" and considering all "Original Product Data" and "Target Attributes & UMS Definitions".
+
+Original Product Data:
+- Title: {title}
+- Description: {description}
+- Category: {category}
+- Seller-Provided Aspects: {seller_aspects}
+
+UMS Definitions and UMS Examples (Note: Examples are illustrative, not exhaustive. N=Single Value, Y=Multiple Values allowed):
+{aspects_with_definitions_rules} 
+(Example Format: 
+ Brand (N): Definition of Brand. Common examples: ['Nike', 'Adidas']
+ Material (Y): Definition of Material. Common examples: ['Cotton', 'Polyester']
+)
+
+Initial JSON Output:
+{initial_json_output}
+
+Feedback:
+{feedback_text}
+
+Refined JSON Output (only the JSON object):

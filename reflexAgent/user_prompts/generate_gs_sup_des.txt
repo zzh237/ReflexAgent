@@ -1,0 +1,44 @@
+Use the following information, including the product image, to generate aspect values for the given list of aspects.
+
+Original Product Data:
+- Title: {title}
+- Description: {description}
+- Category: {category}
+- Seller-Provided Aspects: {seller_aspects}
+
+Inferred Output: {raw_output_text}
+Output Source: {raw_source_text}
+
+Required Aspects Single/Multi Value Rule (Rules are shown in parentheses):
+{aspect_rules_only}
+
+Required Aspects (with Definitions Note: Examples are illustrative, not exhaustive. N=Single Value, Y=Multiple Values allowed):
+{aspects_with_definitions} 
+(Example Format: 
+ Brand (N): Definition of Brand. Common examples: ['Nike', 'Adidas']
+ Character (Y): Definition of Character. Common examples: ['Mickey Mouse', 'Donald Duck']
+)
+
+Instructions:
+1. First, carefully analyze the provided IMAGE to determine visual attributes like Color and Skirt Length.
+2. Carefully read the product title, description (if any), category and Seller-Provided Aspects to identify clues.
+2. Use the inferred information as additional support.
+3. For each listed aspect, determine the most appropriate value.
+4. Leave any aspect blank if the value cannot be confidently determined. 
+5. For each aspect, you MUST specify the source of your information. If you find source from "Output Source", MUST use it. Your source MUST be from the original evidence. Do NOT cite "Inferred Output" as a source. If the value is not explicitly stated anywhere, but is a strong common-sense deduction, label its source as `Inference`.
+6. If an aspect is a single value, you **MUST** only provide a single phase or value. If an aspect is a multiple values, you MAY provide more than one value if supported by different evidence, each value use a new line for output. 
+
+Return your output in this exact format:
+Aspect 1: Value (Source: [Source Type 1])
+Aspect 2: Value1 (Source: [Source Type 2], [Source Type 3])
+Aspect 2: Value2 (Source: [Source Type 1])
+...
+
+
+**Allowed "Source Type" values are ONLY**:
+- `Image`
+- `Title`
+- `Description`
+- `Seller Aspects`
+- `Category`
+- `Inference`
